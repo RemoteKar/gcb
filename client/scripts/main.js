@@ -53,9 +53,9 @@ list($('home-recent-games'), recent, g => {
     </a>`;
 }, '게임 기록 없음');
 
-// 테스트 서버가 열려 있을 때만 배너 (testserver.html 과 같은 주소)
+// 테스트 서버(폰)가 열려 있을 때만 배너 (testserver.html 과 같은 주소)
 try {
-    const d = await (await fetch(`https://api.mcsrvstat.us/3/${encodeURIComponent('gcbpbe.duckdns.org:25565')}`, { cache: 'no-store' })).json();
+    const d = await (await fetch(`https://api.mcsrvstat.us/3/${encodeURIComponent('gcbpbe.duckdns.org:25566')}`, { cache: 'no-store' })).json();
     if (d?.online === true) {
         const pl = d.players || {};
         $('ts-banner-players').textContent = `${pl.online ?? 0}/${pl.max ?? 0}`;
