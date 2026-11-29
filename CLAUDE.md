@@ -634,3 +634,8 @@ model CharacterComment {
 - 공용 스크립트: `common.js`(상단 메뉴 주입·`window.GCB` 함수: esc/json(같은 주소 한 번만)/mc 색코드/초상화·아바타/닉네임/툴팁/탭/페이지 번호/카드·타일/성향 그래프), `catalog.js`(캐릭터·증강·코어 목록, `<body data-catalog>`), `stats.js`(통계 표, `<body data-stats>`), `skill-pages.js`(무기·타이탄, `<body data-page>`), `stats-table.js`(정렬 표). 페이지 스크립트는 `type="module"`.
 - 모든 페이지 `<body>` 맨 앞에 `character-config.js` → `common.js` 순서로 넣는다(헤더가 깜빡이지 않게 동기 로드). 툴팁은 `data-tip` 속성만 달면 된다.
 - `client/styles/main.css` 전면 교체(변수 기반 디자인 체계, 2896줄 → 약 600줄). 패치노트 렌더러 클래스(pn-h·pn-portrait·pn-sh·pn-old/arrow/new)는 그대로.
+
+## 2026-11-29 캐릭터 상세에 데스매치 모드 보정 칸
+- `Data/deathmatch_balance.yml` = 게임 서버 `plugins/Skript/scripts/Data/deathmatch_balance.yml` 사본(그대로 복사). **서버 표가 바뀌면 사이트에도 다시 복사**해야 반영됨.
+- 빌드(`build-static-data.js`)가 `characters/{id}.json` 에 `deathmatch: { dealt, taken, haste }`(가하는피해·받는피해 배율, 시작 스킬가속) 를 붙임. 표에 없는 캐릭터 = 1/1/0.
+- `character_detail` 오른쪽 열 맨 위 `데스매치 모드` 카드(타일 3칸: 가하는 피해 % · 받는 피해 % · 시작 스킬가속 ±n). 셋 다 기본값이면 카드 자체를 숨김.

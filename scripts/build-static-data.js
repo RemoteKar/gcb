@@ -1,7 +1,7 @@
 // 빌드 시 Data/ 를 읽어 클라이언트가 바로 fetch 하는 정적 JSON 을 client/data/ 에 만든다 (gitignore)
 //   names.json                  { characters: {id: 이름}, augments: {id: 이름}, cores: {key: 이름} }
 //   augments.json · cores.json  증강·코어 설명 (목록·팝업)
-//   characters/{id}.json        스탯(정식 캐릭터 중 순위)·스킬 설명 + 기간별 실전 통계 + 성향 6축 + 많이 하는 유저
+//   characters/{id}.json        스탯(정식 캐릭터 중 순위)·스킬 설명 + 데스매치 보정 + 기간별 실전 통계 + 성향 6축 + 많이 하는 유저
 //   weapons/{id}.json · titans.json · titans/{id}.json   스킬에서 이어지는 무기·타이탄 설명
 //   character-stats.json · augment-stats.json · core-stats.json   기간별(recent60/recent200/all) 통계 표
 //   home.json · badges.json
@@ -90,6 +90,15 @@ function readDescriptions() {
     }).filter(Boolean).sort((a, b) => a.id - b.id);
 
     return { augments, cores, weapons, titans, smartPistol: titanRoot.smartpistol || null, titanPassive: titanRoot['잭0-2'] || null, characters };
+}
+
+// 데스매치 모드 캐릭터 보정 (Data/deathmatch_balance.yml = 게임 서버 표 사본) → id => { dealt, taken, haste }, 없으면 1/1/0
+function deathmatchOf() {
+    const table = loadYaml(path.join(root, 'Data', 'deathmatch_balance.yml')) || {};
+    return id => {
+        const d = table[id] || {};
+        return { dealt: Number(d['가하는피해'] ?? 1), taken: Number(d['받는피해'] ?? 1), haste: Number(d['스킬가속'] ?? 0) };
+    };
 }
 
 function readBadges() {
@@ -259,6 +268,7 @@ function main() {
     writeJson('core-stats.json', Object.fromEntries(Object.entries(periods).map(([p, agg]) => [p, agg.coreTable])));
 
     const statRanksOf = statRanker(desc.characters);
+    const deathmatch = deathmatchOf();
     const characterStyleOf = styleScorer(new Map(Object.entries(periods.all.characters)));
     for (const c of desc.characters) {
         const live = Object.fromEntries(Object.entries(periods).map(([p, agg]) => {
@@ -271,7 +281,7 @@ function main() {
             } : null];
         }));
         const all = periods.all.characters[c.id];
-        writeJson(`characters/${c.id}.json`, { ...c, statRanks: statRanksOf(c), style: all ? characterStyleOf(all) : null, live, mains: mains[c.id] || [] });
+        writeJson(`characters/${c.id}.json`, { ...c, statRanks: statRanksOf(c), deathmatch: deathmatch(c.id), style: all ? characterStyleOf(all) : null, live, mains: mains[c.id] || [] });
     }
 
     for (const g of games) {

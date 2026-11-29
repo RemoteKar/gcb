@@ -1,4 +1,4 @@
-// 캐릭터 상세: 스탯(정식 캐릭터 중 순위) · 실전 통계(기간별 요약·순위 분포·자주 고른 증강/코어) · 성향 · 많이 하는 유저 · 스킬 · 댓글
+// 캐릭터 상세: 스탯(정식 캐릭터 중 순위) · 데스매치 보정 · 실전 통계(기간별 요약·순위 분포·자주 고른 증강/코어) · 성향 · 많이 하는 유저 · 스킬 · 댓글
 const { esc, json, mc, portrait, num, avatar, nicknames, nameOf, userHref, bindTabs, cardHead, tile, styleView, pager } = GCB;
 const $ = id => document.getElementById(id);
 const id = Number(location.pathname.split('/').pop());
@@ -50,6 +50,15 @@ function renderLive(c) {
             ${picks('자주 쓴 코어', s.cores, x => `data-core-key="${esc(x.id)}"`, x => `<img src="/Resource/core/${esc(x.id)}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/core/0.png'">`)}`;
     };
     show(bindTabs($('live-tabs'), show));
+}
+
+// 기본값(1 · 1 · 0)과 하나라도 다를 때만 보인다
+function renderDeathmatch(dm) {
+    if (!dm || (dm.dealt === 1 && dm.taken === 1 && dm.haste === 0)) return;
+    const pct = v => `${Math.round(v * 100)}%`;
+    $('dm-card').innerHTML = cardHead('데스매치 모드', '데스매치 모드에서만 적용되는 캐릭터 보정') + `<div class="tiles">
+        ${tile('가하는 피해', pct(dm.dealt))}${tile('받는 피해', pct(dm.taken))}${tile('시작 스킬가속', dm.haste > 0 ? `+${dm.haste}` : dm.haste)}</div>`;
+    $('dm-card').hidden = false;
 }
 
 function renderStyle(c) {
@@ -132,6 +141,7 @@ if (!data) {
     renderHero(data);
     $('char-layout').hidden = false;
     renderSkills(data.skills);
+    renderDeathmatch(data.deathmatch);
     renderLive(data);
     renderStyle(data);
     renderMains(data.mains);
