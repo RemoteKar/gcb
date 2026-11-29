@@ -1,4 +1,6 @@
 badge:
     List:
     - doner
+    - wrath_1
+    - chain
     current: doner

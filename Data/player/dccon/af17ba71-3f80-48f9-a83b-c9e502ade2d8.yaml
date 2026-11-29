@@ -1,2 +1,10 @@
 emote:
-    manual: kyaru:5
+    death: weird_cat:5
+    end: weird_cat:2
+    kill: weird_cat:1
+    win: weird_cat:3
+    manual: weird_cat:1
+
+dccon:
+    List:
+    - weird_cat

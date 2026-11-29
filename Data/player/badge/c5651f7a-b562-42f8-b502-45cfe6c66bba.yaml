@@ -5,4 +5,5 @@ badge:
     - wrath_1
     - chain
     - clutch
-    current: wrath_1
+    - wrath_2
+    current: wrath_2

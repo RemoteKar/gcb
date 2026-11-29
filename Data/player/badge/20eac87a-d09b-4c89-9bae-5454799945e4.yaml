@@ -1,4 +1,6 @@
 badge:
     List:
     - clutch
-    current: clutch
+    - chain
+    - wrath_1
+    current: wrath_1

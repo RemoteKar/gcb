@@ -1,0 +1,6 @@
+character62:
+    selected:
+        ==: org.bukkit.inventory.ItemStack
+        id: minecraft:air
+        schema_version: 1
+        DataVersion: 5023

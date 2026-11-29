@@ -1,0 +1,1345 @@
+---
+Game:
+  mode: "데스매치"
+  version: "26.3"
+  joinedPlayers: "7e401735-70fa-474b-97e7-1517b8346142,7005bd95-62f1-4ad2-8683-183c49b0c7f8,20eac87a-d09b-4c89-9bae-5454799945e4,ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f,42e30471-f805-47e1-b6ac-bde4bfc8085a,c4cf943b-beb2-4d6e-8be1-7ca250eebfe7,77b01ec5-214e-454a-997f-b5e352680da0,ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8,62ca1922-ab84-41ec-9966-31f032ef552b,fdf39b77-650f-4ad4-8ad4-271bf12e41d1,bcb16c70-6973-4f79-9bbc-c278f6ceb75f,c4967a2f-f9d4-4882-9ebc-92be79773de5,ed570f08-4268-4160-a967-b48547dc8663,d2bf22f3-ba0f-4217-9502-666e0c72ddb2,c5651f7a-b562-42f8-b502-45cfe6c66bba,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2,a7876980-f0bc-4da8-a314-26a78e075517,3542a486-7ac6-4a1a-9263-df3282bb5f8f,c4f5f041-1617-43ce-8b9b-49bfd3b6a2d0,af17ba71-3f80-48f9-a83b-c9e502ade2d8,88ab4f4b-bed0-45ac-a1ce-befcd67fd548,273809c6-04c9-4fc8-a67c-a345f4cf9a6e,7c5b95a1-d0ff-4b17-a125-26a357a91f09,829af0d3-0f33-404d-aa26-5e56117ac210,9937b375-a6cb-497d-a3c0-1395207ce7ed,9cb11ed6-16b6-4eb3-b2d7-79f5e224280e"
+  amountOfPlayers: 26
+  totalTime: 282
+  timeZone: "UTC+09:00"
+Player:
+  "7e401735-70fa-474b-97e7-1517b8346142":
+    Character: 8
+    Augment:
+      "1": 18
+      "2": 13
+      "3": 37
+      "4": 41
+    Core: "gearengine"
+    Damage:
+      Taken: 4974.661873608828
+      Dealt: 13990.840438842773
+      BaseAttack: 3617.8446102142334
+      Skill: 2948.269926071167
+    Heal:
+      Taken: 5196.0
+      Done: 135.0
+    assist: 3
+    kill: 15
+    death: 3
+    deaths:
+      "1":
+        t: 42
+        by: "d2bf22f3-ba0f-4217-9502-666e0c72ddb2"
+        dist: 3.7
+        near: 2
+        combat: 33.4
+      "2":
+        t: 165
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 0.8
+        near: 1
+        combat: 5.5
+      "3":
+        t: 256
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 24.3
+        combat: 4.5
+    killedBy:
+      d2bf22f3-ba0f-4217-9502-666e0c72ddb2: 1
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+    Ranking: 2
+  "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
+    Character: 75
+    Core: "realengine"
+    Augment:
+      "1": 17
+      "2": 37
+      "3": 33
+      "4": 1
+    Damage:
+      Dealt: 2623.432159423828
+      BaseAttack: 1567.4000244140625
+      Skill: 853.8721008300781
+      Taken: 6355.749984741211
+    Heal:
+      Taken: 506.25
+    kill: 3
+    death: 9
+    deaths:
+      "1":
+        t: 11
+        by: "88ab4f4b-bed0-45ac-a1ce-befcd67fd548"
+        dist: 3.0
+        near: 1
+        combat: 2.2
+      "2":
+        t: 50
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 9.2
+        near: 1
+        combat: 4.1
+      "3":
+        t: 99
+        by: "20eac87a-d09b-4c89-9bae-5454799945e4"
+        dist: 33.3
+        combat: 0.0
+      "4":
+        t: 122
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 19.0
+        combat: 3.8
+      "5":
+        t: 142
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 12.1
+        near: 1
+        combat: 0.9
+      "6":
+        t: 179
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 33.9
+        near: 1
+        combat: 2.5
+      "7":
+        t: 211
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 28.3
+        combat: 0.2
+      "8":
+        t: 236
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 105.3
+        combat: 0.0
+      "9":
+        t: 280
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 118.9
+        combat: 1.0
+    killedBy:
+      "88ab4f4b-bed0-45ac-a1ce-befcd67fd548": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "20eac87a-d09b-4c89-9bae-5454799945e4": 1
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 2
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 2
+    Ranking: 16
+  "20eac87a-d09b-4c89-9bae-5454799945e4":
+    Character: 11
+    Core: "poro"
+    Augment:
+      "1": 38
+      "2": 40
+      "3": 16
+      "4": 4
+    Damage:
+      Taken: 4.0
+      Dealt: 2011.4658508300781
+      Skill: 1705.8388671875
+      BaseAttack: 7.7769775390625
+    death: 4
+    deaths:
+      "1":
+        t: 7
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 73.2
+        combat: 0.0
+      "2":
+        t: 132
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 4.9
+        near: 1
+        combat: 0.0
+      "3":
+        t: 193
+        by: "d2bf22f3-ba0f-4217-9502-666e0c72ddb2"
+        dist: 2.3
+        near: 1
+        combat: 0.0
+      "4":
+        t: 227
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 5.1
+        near: 1
+        combat: 0.0
+    killedBy:
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      d2bf22f3-ba0f-4217-9502-666e0c72ddb2: 1
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+    kill: 3
+    quit: true
+    Ranking: 25
+  ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f:
+    Character: 42
+    Augment:
+      "1": 31
+      "2": 23
+      "3": 38
+      "4": 3
+    Damage:
+      Dealt: 12926.839004516602
+      Skill: 10786.118087768555
+      BaseAttack: 171.8709716796875
+      Taken: 4065.999969482422
+    Heal:
+      Taken: 2800.0
+    kill: 14
+    death: 4
+    deaths:
+      "1":
+        t: 42
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 3.4
+        near: 1
+        combat: 6.3
+      "2":
+        t: 77
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.4
+        near: 1
+        combat: 6.6
+      "3":
+        t: 165
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 100.1
+        combat: 1.5
+      "4":
+        t: 208
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 2.1
+        near: 1
+        combat: 1.0
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 1
+    assist: 2
+    Ranking: 1
+  "42e30471-f805-47e1-b6ac-bde4bfc8085a":
+    Character: 2
+    Augment:
+      "1": 40
+      "2": 31
+      "3": 7
+      "4": 3
+    Core: "uncoloredcube"
+    Damage:
+      Dealt: 5529.730255126953
+      Skill: 5529.730255126953
+      Taken: 2367.6000366210938
+    Heal:
+      Taken: 1168.75
+    kill: 7
+    death: 2
+    deaths:
+      "1":
+        t: 32
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 16.5
+        combat: 5.1
+      "2":
+        t: 201
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 74.0
+        combat: 0.3
+    killedBy:
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+    assist: 3
+    Ranking: 9
+  c4cf943b-beb2-4d6e-8be1-7ca250eebfe7:
+    Character: 49
+    Core: "luckydice"
+    Augment:
+      "1": 37
+      "2": 28
+      "3": 17
+      "4": 8
+    Damage:
+      Dealt: 1242.3430480957031
+      Skill: 626.384027004242
+      BaseAttack: 341.8399963378906
+      Taken: 3101.9368591308594
+    Heal:
+      Taken: 344.99620849609374
+    kill: 1
+    death: 5
+    deaths:
+      "1":
+        t: 40
+        by: "d2bf22f3-ba0f-4217-9502-666e0c72ddb2"
+        dist: 4.0
+        near: 1
+        combat: 3.4
+      "2":
+        t: 101
+        by: "fdf39b77-650f-4ad4-8ad4-271bf12e41d1"
+        dist: 21.0
+        combat: 2.2
+      "3":
+        t: 156
+        by: "a7876980-f0bc-4da8-a314-26a78e075517"
+        dist: 4.4
+        near: 1
+        combat: 15.0
+      "4":
+        t: 209
+        by: "77b01ec5-214e-454a-997f-b5e352680da0"
+        dist: 3.2
+        near: 1
+        combat: 3.7
+      "5":
+        t: 273
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 9.9
+        near: 1
+        combat: 6.5
+    killedBy:
+      d2bf22f3-ba0f-4217-9502-666e0c72ddb2: 1
+      fdf39b77-650f-4ad4-8ad4-271bf12e41d1: 1
+      a7876980-f0bc-4da8-a314-26a78e075517: 1
+      "77b01ec5-214e-454a-997f-b5e352680da0": 1
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+    assist: 2
+    Ranking: 19
+  "77b01ec5-214e-454a-997f-b5e352680da0":
+    Character: 1
+    Core: "uncoloredcube"
+    Damage:
+      Taken: 5502.5
+      Dealt: 1890.1781005859375
+      Skill: 1701.778076171875
+    death: 8
+    deaths:
+      "1":
+        t: 5
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.6
+        near: 1
+        combat: 1.1
+      "2":
+        t: 58
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.6
+        near: 1
+        combat: 0.7
+      "3":
+        t: 87
+        by: "d2bf22f3-ba0f-4217-9502-666e0c72ddb2"
+        dist: 8.5
+        near: 1
+        combat: 1.3
+      "4":
+        t: 130
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.3
+        near: 1
+        combat: 0.2
+      "5":
+        t: 149
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 126.1
+        combat: 0.5
+      "6":
+        t: 186
+        by: "fdf39b77-650f-4ad4-8ad4-271bf12e41d1"
+        dist: 2.4
+        near: 1
+        combat: 5.1
+      "7":
+        t: 216
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 0.8
+        near: 1
+        combat: 2.6
+      "8":
+        t: 267
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 15.4
+        combat: 0.0
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 2
+      d2bf22f3-ba0f-4217-9502-666e0c72ddb2: 1
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      fdf39b77-650f-4ad4-8ad4-271bf12e41d1: 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 1
+    Augment:
+      "1": 31
+      "2": 38
+      "3": 3
+      "4": 23
+    assist: 3
+    Heal:
+      Taken: 462.5
+    kill: 1
+    Ranking: 18
+  ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8:
+    Character: 9
+    Augment:
+      "1": 37
+      "2": 15
+      "3": 17
+      "4": 8
+    Core: "electrovision"
+    Damage:
+      Taken: 5055.686813354492
+      Dealt: 6752.251876831055
+      BaseAttack: 4170.927978515625
+      Skill: 2115.9239044189453
+    Heal:
+      Taken: 3232.950375366211
+    death: 5
+    deaths:
+      "1":
+        t: 13
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 62.4
+        near: 1
+        combat: 2.6
+      "2":
+        t: 96
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 3.2
+        near: 1
+        combat: 1.4
+      "3":
+        t: 124
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 53.4
+        combat: 0.3
+      "4":
+        t: 219
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 9.3
+        near: 1
+        combat: 3.2
+      "5":
+        t: 239
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 135.1
+        combat: 0.0
+    killedBy:
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 2
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    kill: 9
+    assist: 2
+    Ranking: 6
+  "62ca1922-ab84-41ec-9966-31f032ef552b":
+    Character: 41
+    Core: "deepscope"
+    Augment:
+      "1": 12
+      "2": 6
+      "3": 39
+      "4": 23
+    Damage:
+      Dealt: 2242.5638732910156
+      Skill: 1914.5439147949219
+      BaseAttack: 138.5
+      Taken: 5253.320098876953
+    assist: 3
+    death: 4
+    deaths:
+      "1":
+        t: 36
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 47.5
+        combat: 3.0
+      "2":
+        t: 90
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 50.6
+        combat: 10.6
+      "3":
+        t: 170
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.4
+        near: 1
+        combat: 3.9
+      "4":
+        t: 237
+        by: "273809c6-04c9-4fc8-a67c-a345f4cf9a6e"
+        dist: 2.9
+        near: 1
+        combat: 6.5
+    killedBy:
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "273809c6-04c9-4fc8-a67c-a345f4cf9a6e": 1
+    Heal:
+      Taken: 375.0
+    kill: 1
+    quit: true
+    Ranking: 24
+  fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
+    Character: 78
+    Core: "bangboo"
+    Augment:
+      "1": 17
+      "2": 15
+      "3": 19
+      "4": 32
+    Damage:
+      Dealt: 3949.433473587036
+      Skill: 1622.986686706543
+      Taken: 3475.469970703125
+      BaseAttack: 81.9599552154541
+    Heal:
+      Taken: 528.75
+    death: 5
+    deaths:
+      "1":
+        t: 4
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 0.3
+        near: 2
+        combat: 2.0
+      "2":
+        t: 44
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 11.3
+        near: 2
+        combat: 4.4
+      "3":
+        t: 122
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 0.3
+        near: 1
+        combat: 4.5
+      "4":
+        t: 160
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.1
+        near: 1
+        combat: 3.5
+      "5":
+        t: 260
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 13.3
+        near: 1
+        combat: 0.0
+    killedBy:
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 2
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 2
+    assist: 4
+    kill: 3
+    Ranking: 12
+  bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
+    Character: 60
+    Core: "deepscope"
+    Augment:
+      "1": 40
+      "2": 31
+      "3": 44
+      "4": 3
+    Damage:
+      Dealt: 6096.665130615234
+      Skill: 5520.456174850464
+      BaseAttack: 166.66500854492188
+      Taken: 3237.7198486328125
+    assist: 1
+    Heal:
+      Taken: 1462.5
+    kill: 7
+    death: 2
+    deaths:
+      "1":
+        t: 55
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 4.0
+        near: 1
+        combat: 1.7
+      "2":
+        t: 121
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 8.1
+        near: 1
+        combat: 4.9
+    killedBy:
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    Ranking: 8
+  c4967a2f-f9d4-4882-9ebc-92be79773de5:
+    Character: 24
+    Core: "goldenbough"
+    Augment:
+      "1": 3
+      "2": 38
+      "3": 16
+      "4": 31
+    Damage:
+      Dealt: 4089.1022720336914
+      Skill: 3435.487236022949
+      Taken: 1228.0
+    Heal:
+      Taken: 300.0
+    kill: 4
+    death: 5
+    deaths:
+      "1":
+        t: 46
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 15.9
+        combat: 0.0
+      "2":
+        t: 144
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 176.9
+        combat: 0.0
+      "3":
+        t: 181
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 1.6
+        near: 1
+        combat: 0.4
+      "4":
+        t: 230
+        by: "20eac87a-d09b-4c89-9bae-5454799945e4"
+        dist: 120.3
+        combat: 2.0
+      "5":
+        t: 264
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 38.9
+        combat: 0.0
+    killedBy:
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 2
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "20eac87a-d09b-4c89-9bae-5454799945e4": 1
+    assist: 6
+    Ranking: 11
+  ed570f08-4268-4160-a967-b48547dc8663:
+    Character: 52
+    Augment:
+      "1": 27
+      "2": 10
+      "3": 16
+      "4": 8
+    Damage:
+      Dealt: 1002.9139442443848
+      Skill: 942.603946685791
+      Taken: 3140.0
+      BaseAttack: 37.5
+    Heal:
+      Taken: 290.582788848877
+    death: 6
+    deaths:
+      "1":
+        t: 36
+        by: "88ab4f4b-bed0-45ac-a1ce-befcd67fd548"
+        dist: 11.6
+        near: 1
+        combat: 0.6
+      "2":
+        t: 75
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 43.2
+        combat: 0.5
+      "3":
+        t: 112
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 39.7
+        near: 1
+        combat: 0.5
+      "4":
+        t: 186
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 3.2
+        near: 2
+        combat: 18.6
+      "5":
+        t: 237
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 5.7
+        near: 1
+        combat: 0.7
+      "6":
+        t: 278
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 3.8
+        near: 1
+        combat: 0.5
+    killedBy:
+      "88ab4f4b-bed0-45ac-a1ce-befcd67fd548": 1
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+    assist: 1
+    Ranking: 20
+  d2bf22f3-ba0f-4217-9502-666e0c72ddb2:
+    Character: 14
+    Core: "uncoloredcube"
+    Augment:
+      "1": 15
+      "2": 28
+      "3": 33
+      "4": 1
+    Damage:
+      Dealt: 3442.5044026374817
+      Skill: 2587.668339252472
+      BaseAttack: 638.5430024862289
+      Taken: 3857.040069580078
+    Heal:
+      Taken: 750.0
+    kill: 5
+    assist: 2
+    death: 6
+    deaths:
+      "1":
+        t: 45
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 10.3
+        near: 1
+        combat: 2.3
+      "2":
+        t: 70
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 6.5
+        near: 1
+        combat: 1.2
+      "3":
+        t: 92
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 1.6
+        near: 1
+        combat: 5.3
+      "4":
+        t: 143
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 4.8
+        near: 1
+        combat: 6.3
+      "5":
+        t: 197
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 3.5
+        near: 1
+        combat: 1.8
+      "6":
+        t: 253
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 1.5
+        near: 2
+        combat: 1.2
+    killedBy:
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 1
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 2
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+    Ranking: 10
+  c5651f7a-b562-42f8-b502-45cfe6c66bba:
+    Character: 50
+    Augment:
+      "1": 40
+      "2": 31
+      "3": 3
+      "4": 7
+    Core: "paimon"
+    Damage:
+      Dealt: 12064.456796646118
+      Skill: 11463.49680519104
+      BaseAttack: 600.9599914550781
+      Taken: 8028.305397033691
+    assist: 7
+    Heal:
+      Taken: 6039.375
+    kill: 10
+    death: 4
+    deaths:
+      "1":
+        t: 53
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 10.3
+        near: 1
+        combat: 3.2
+      "2":
+        t: 132
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 88.7
+        combat: 0.5
+      "3":
+        t: 190
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 1.7
+        near: 1
+        combat: 1.8
+      "4":
+        t: 272
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 1.9
+        near: 1
+        combat: 7.4
+    killedBy:
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 1
+    Ranking: 5
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 14
+    Augment:
+      "1": 22
+      "2": 8
+      "3": 41
+      "4": 39
+    Core: "patchworkheart"
+    Damage:
+      Taken: 8249.01596069336
+      Dealt: 4216.139678955078
+      Skill: 3463.219680786133
+      BaseAttack: 752.9199981689453
+    Heal:
+      Taken: 3072.8108073425306
+    assist: 3
+    death: 6
+    deaths:
+      "1":
+        t: 17
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 3.8
+        near: 1
+        combat: 0.4
+      "2":
+        t: 81
+        by: "a7876980-f0bc-4da8-a314-26a78e075517"
+        dist: 4.5
+        near: 1
+        combat: 14.6
+      "3":
+        t: 150
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 7.7
+        near: 1
+        combat: 1.9
+      "4":
+        t: 194
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 31.6
+        combat: 0.0
+      "5":
+        t: 222
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.9
+        near: 1
+        combat: 7.8
+      "6":
+        t: 257
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 9.8
+        near: 1
+        combat: 4.6
+    killedBy:
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 1
+      a7876980-f0bc-4da8-a314-26a78e075517: 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 2
+    kill: 3
+    Ranking: 14
+  a7876980-f0bc-4da8-a314-26a78e075517:
+    Character: 47
+    Core: "netherreactorcore"
+    Augment:
+      "1": 3
+      "2": 11
+      "3": 38
+      "4": 31
+    Damage:
+      Dealt: 1834.1364402770996
+      Skill: 1136.364543914795
+      Taken: 3859.4000091552734
+      BaseAttack: 95.6719970703125
+    Heal:
+      Taken: 1137.5
+    kill: 3
+    death: 4
+    deaths:
+      "1":
+        t: 103
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 112.9
+        combat: 0.5
+      "2":
+        t: 190
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 1.6
+        near: 1
+        combat: 3.3
+      "3":
+        t: 239
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 5.1
+        near: 1
+        combat: 0.8
+      "4":
+        t: 264
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 7.3
+        near: 1
+        combat: 5.2
+    killedBy:
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+    assist: 1
+    Ranking: 13
+  "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
+    Character: 73
+    Augment:
+      "1": 17
+      "2": 32
+      "3": 42
+      "4": 29
+    Core: "bangboo"
+    Damage:
+      Taken: 6389.069923400879
+      Dealt: 6845.042610168457
+      Skill: 3752.6116256713867
+      BaseAttack: 536.8110656738281
+    death: 5
+    deaths:
+      "1":
+        t: 3
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 37.1
+        combat: 2.7
+      "2":
+        t: 138
+        by: "d2bf22f3-ba0f-4217-9502-666e0c72ddb2"
+        dist: 7.2
+        near: 1
+        combat: 5.2
+      "3":
+        t: 161
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 74.2
+        combat: 6.6
+      "4":
+        t: 194
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 60.9
+        combat: 2.4
+      "5":
+        t: 269
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 19.3
+        combat: 6.2
+    killedBy:
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 4
+      d2bf22f3-ba0f-4217-9502-666e0c72ddb2: 1
+    Heal:
+      Taken: 2820.0
+    kill: 12
+    assist: 2
+    Ranking: 3
+  c4f5f041-1617-43ce-8b9b-49bfd3b6a2d0:
+    Character: 42
+    Augment:
+      "1": 33
+      "2": 17
+      "3": 16
+      "4": 38
+    Core: "uncoloredcube"
+    Damage:
+      Dealt: 1583.5099639892578
+      Skill: 1102.2099609375
+      Taken: 1982.0
+    Heal:
+      Taken: 162.5
+    kill: 1
+    assist: 1
+    death: 3
+    deaths:
+      "1":
+        t: 51
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 156.1
+        combat: 1.0
+      "2":
+        t: 72
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 4.9
+        near: 1
+        combat: 3.3
+      "3":
+        t: 100
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 114.0
+        combat: 2.1
+    killedBy:
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+    quit: true
+    Ranking: 26
+  af17ba71-3f80-48f9-a83b-c9e502ade2d8:
+    Character: 67
+    Core: "paimon"
+    Damage:
+      Taken: 2791.3950729370117
+    Heal:
+      Taken: 316.875
+    death: 4
+    deaths:
+      "1":
+        t: 6
+        by: "c4f5f041-1617-43ce-8b9b-49bfd3b6a2d0"
+        dist: 68.6
+        combat: 1.5
+      "2":
+        t: 31
+        by: "88ab4f4b-bed0-45ac-a1ce-befcd67fd548"
+        dist: 17.4
+        combat: 2.6
+      "3":
+        t: 130
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 23.0
+        combat: 2.2
+      "4":
+        t: 231
+        by: "88ab4f4b-bed0-45ac-a1ce-befcd67fd548"
+        dist: 21.7
+        combat: 1.9
+    killedBy:
+      c4f5f041-1617-43ce-8b9b-49bfd3b6a2d0: 1
+      "88ab4f4b-bed0-45ac-a1ce-befcd67fd548": 2
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+    Ranking: 21
+  "88ab4f4b-bed0-45ac-a1ce-befcd67fd548":
+    Character: 9
+    Augment:
+      "1": 15
+      "2": 5
+      "3": 37
+      "4": 28
+    Core: "beacon"
+    Damage:
+      Dealt: 4777.005813598633
+      BaseAttack: 2361.743869781494
+      Taken: 4722.529968261719
+      Skill: 1317.4280548095703
+    Heal:
+      Taken: 1112.0
+    kill: 4
+    death: 8
+    deaths:
+      "1":
+        t: 66
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 13.1
+        near: 1
+        combat: 0.0
+      "2":
+        t: 99
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 12.0
+        near: 1
+        combat: 7.5
+      "3":
+        t: 134
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 12.2
+        near: 2
+        combat: 5.8
+      "4":
+        t: 172
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 2.4
+        near: 1
+        combat: 7.9
+      "5":
+        t: 201
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 21.0
+        combat: 0.2
+      "6":
+        t: 235
+        by: "fdf39b77-650f-4ad4-8ad4-271bf12e41d1"
+        dist: 27.2
+        combat: 2.4
+      "7":
+        t: 264
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 0.5
+        near: 1
+        combat: 1.3
+      "8":
+        t: 282
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 61.2
+        combat: 0.3
+    killedBy:
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 2
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 2
+      fdf39b77-650f-4ad4-8ad4-271bf12e41d1: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+    assist: 4
+    Ranking: 15
+  "273809c6-04c9-4fc8-a67c-a345f4cf9a6e":
+    Character: 29
+    Augment:
+      "1": 12
+      "2": 22
+      "3": 39
+      "4": 25
+    Core: "patchworkheart"
+    Damage:
+      Taken: 4832.6824951171875
+      Dealt: 2515.92897605896
+      Skill: 1761.109962463379
+      BaseAttack: 693.8980159759521
+    Heal:
+      Taken: 907.1237678527832
+    death: 2
+    deaths:
+      "1":
+        t: 23
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 0.7
+        near: 2
+        combat: 4.6
+      "2":
+        t: 97
+        by: "20eac87a-d09b-4c89-9bae-5454799945e4"
+        dist: 1.4
+        near: 1
+        combat: 1.5
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      "20eac87a-d09b-4c89-9bae-5454799945e4": 1
+    assist: 1
+    kill: 1
+    Ranking: 17
+  "7c5b95a1-d0ff-4b17-a125-26a357a91f09":
+    Character: 62
+    Augment:
+      "1": 19
+      "2": 8
+      "3": 39
+      "4": 34
+    Core: "uncoloredcube"
+    Damage:
+      Taken: 11605.212097167969
+      Dealt: 6579.606121063232
+      Skill: 4699.278167724609
+      BaseAttack: 1533.9599647521973
+    Heal:
+      Taken: 7405.999976396561
+    kill: 10
+    death: 6
+    deaths:
+      "1":
+        t: 12
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 0.7
+        near: 2
+        combat: 11.6
+      "2":
+        t: 51
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.8
+        near: 1
+        combat: 16.8
+      "3":
+        t: 69
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 6.4
+        near: 1
+        combat: 1.8
+      "4":
+        t: 105
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 11.3
+        near: 1
+        combat: 4.0
+      "5":
+        t: 185
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 5.7
+        near: 1
+        combat: 3.6
+      "6":
+        t: 214
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 20.5
+        combat: 10.8
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 2
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+    assist: 1
+    Ranking: 4
+  "829af0d3-0f33-404d-aa26-5e56117ac210":
+    Character: 31
+    Core: "uncoloredcube"
+    Augment:
+      "1": 32
+      "2": 31
+      "3": 27
+      "4": 7
+    Damage:
+      Taken: 3621.750045776367
+      Dealt: 6915.8476431667805
+      Skill: 3670.619539529085
+      BaseAttack: 224.1840057373047
+    death: 5
+    deaths:
+      "1":
+        t: 15
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 20.1
+        combat: 0.0
+      "2":
+        t: 81
+        by: "ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8"
+        dist: 12.9
+        near: 1
+        combat: 0.2
+      "3":
+        t: 103
+        by: "7c5b95a1-d0ff-4b17-a125-26a357a91f09"
+        dist: 0.6
+        near: 1
+        combat: 3.3
+      "4":
+        t: 156
+        by: "62ca1922-ab84-41ec-9966-31f032ef552b"
+        dist: 65.4
+        combat: 8.8
+      "5":
+        t: 225
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.3
+        near: 1
+        combat: 0.8
+    killedBy:
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+      ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8: 1
+      "7c5b95a1-d0ff-4b17-a125-26a357a91f09": 1
+      "62ca1922-ab84-41ec-9966-31f032ef552b": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+    Heal:
+      Taken: 1500.0
+    kill: 8
+    assist: 3
+    Ranking: 7
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 70
+    Core: "unity"
+    Augment:
+      "1": 15
+      "2": 42
+      "3": 39
+      "4": 6
+    Damage:
+      Taken: 6213.3099365234375
+      Dealt: 493.9779510498047
+      BaseAttack: 247.19000244140625
+      Skill: 86.0
+    death: 5
+    deaths:
+      "1":
+        t: 25
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 4.1
+        near: 1
+        combat: 1.3
+      "2":
+        t: 91
+        by: "42e30471-f805-47e1-b6ac-bde4bfc8085a"
+        dist: 82.3
+        combat: 0.8
+      "3":
+        t: 133
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 0.8
+        near: 2
+        combat: 7.9
+      "4":
+        t: 166
+        by: "c5651f7a-b562-42f8-b502-45cfe6c66bba"
+        dist: 1.7
+        near: 1
+        combat: 5.9
+      "5":
+        t: 256
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 48.8
+        near: 1
+        combat: 1.6
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      "42e30471-f805-47e1-b6ac-bde4bfc8085a": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      c5651f7a-b562-42f8-b502-45cfe6c66bba: 1
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+    Heal:
+      Taken: 750.0
+    assist: 2
+    Ranking: 22
+  "9cb11ed6-16b6-4eb3-b2d7-79f5e224280e":
+    Character: 78
+    Core: "geovision"
+    Augment:
+      "1": 42
+      "2": 39
+      "3": 43
+      "4": 2
+    Damage:
+      Dealt: 1330.4406051635742
+      Skill: 1054.1933822631836
+      Taken: 3032.0
+      BaseAttack: 144.42498779296875
+    assist: 6
+    death: 5
+    deaths:
+      "1":
+        t: 37
+        by: "c4cf943b-beb2-4d6e-8be1-7ca250eebfe7"
+        dist: 20.1
+        near: 1
+        combat: 6.2
+      "2":
+        t: 73
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 11.6
+        near: 2
+        combat: 3.5
+      "3":
+        t: 139
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 8.2
+        near: 1
+        combat: 3.0
+      "4":
+        t: 181
+        by: "a7876980-f0bc-4da8-a314-26a78e075517"
+        dist: 5.0
+        near: 2
+        combat: 14.4
+      "5":
+        t: 232
+        by: "bcb16c70-6973-4f79-9bbc-c278f6ceb75f"
+        dist: 28.0
+        combat: 5.5
+    killedBy:
+      c4cf943b-beb2-4d6e-8be1-7ca250eebfe7: 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 2
+      a7876980-f0bc-4da8-a314-26a78e075517: 1
+      bcb16c70-6973-4f79-9bbc-c278f6ceb75f: 1
+    Ranking: 23
+title: "데스매치"

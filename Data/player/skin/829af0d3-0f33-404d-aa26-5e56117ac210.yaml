@@ -5,9 +5,9 @@ character1:
 character40:
     selected:
         ==: org.bukkit.inventory.ItemStack
-        DataVersion: 5023
         id: minecraft:air
         schema_version: 1
+        DataVersion: 5023
 
 character47:
     ownedSkins:
