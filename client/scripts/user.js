@@ -1,5 +1,6 @@
 // 유저 전적: 프로필 · 종합 · 플레이 성향(육각) · 선호 · 상대 · 누적 우승 · 최근 폼 · 전적/캐릭터별 · 게임 상세
-const { esc, json, portrait, charName, isOfficial, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, augmentIcons, coreIcon, bindTabs, hyphen, cardHead, tile, styleView } = GCB;
+// 두 모드 이상 플레이했으면 프로필 오른쪽 모드 탭(기본 전체)으로 누적 우승 말고 전부 그 모드 판만으로 다시 그린다
+const { esc, json, portrait, charName, isOfficial, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, byMode, modeTabs, modeTag, augmentIcons, coreIcon, bindTabs, hyphen, cardHead, tile, styleView } = GCB;
 const $ = id => document.getElementById(id);
 const PAGE = 15;
 const FORM_GAMES = 20;
@@ -53,7 +54,8 @@ function renderStyle(style, s) {
 
 function renderPrefs(data, names) {
     const card = $('prefs-card');
-    if (!data.augments.length && !data.cores.length) { card.hidden = true; return; }
+    card.hidden = !data.augments.length && !data.cores.length;
+    if (card.hidden) return;
     const pick = (attrs, img, name, x) => `<button type="button" class="pick" ${attrs} data-tip="${esc(name)} · ${x.games}판 · 승률 ${x.winRate}%">${img}<small>${x.games}판</small></button>`;
     card.innerHTML = cardHead('자주 고른 증강') + `<div class="pick-grid">${data.augments.map(a => pick(`data-augment-id="${a.id}"`,
         `<img src="/Resource/augment/icon/${a.id}.png" alt="" onerror="this.src='/Resource/augment/icon/0.png'">`, names?.augments?.[a.id] || `증강 ${a.id}`, a)).join('')}</div>`
@@ -65,7 +67,8 @@ async function renderPeople(people) {
     const card = $('people-card');
     const groups = { nemesis: ['천적', '나를 가장 많이 처치', '회'], prey: ['먹잇감', '내가 가장 많이 처치', '회'], mates: ['자주 만난 유저', '같은 게임 참가', '판'] };
     const keys = Object.keys(groups).filter(k => people[k].length);
-    if (!keys.length) { card.hidden = true; return; }
+    card.hidden = !keys.length;
+    if (card.hidden) return;
     const nick = await nicknames(keys.flatMap(k => people[k].map(p => p.uuid)));
     card.innerHTML = `<div class="card-head"><div class="tabs tabs-sm" id="people-tabs">${keys.map((k, i) => `<button data-period="${k}" class="${i ? '' : 'active'}" data-tip="${groups[k][1]}">${groups[k][0]}</button>`).join('')}</div></div><div class="list" id="people-list"></div>`;
     const show = key => {
@@ -86,7 +89,8 @@ function renderLifetimeWins(wins, names) {
 function renderForm(games, names) {
     const card = $('form-card');
     const recent = games.slice(0, FORM_GAMES);
-    if (!recent.length) { card.hidden = true; return; }
+    card.hidden = !recent.length;
+    if (card.hidden) return;
     const wins = recent.filter(g => g.rank === 1).length;
     const top = recent.filter(g => g.rank != null && g.rank / g.players <= 0.5).length;
     const ranked = recent.filter(g => g.rank != null);
@@ -133,7 +137,7 @@ function gameRow(g, names) {
     return `<button type="button" class="game-row tone-${tone(g.rank, g.players)}${g.character >= 900 ? ' is-admin' : ''}" data-game="${esc(g.id)}">
         <span class="game-rank"><b>${g.rank != null ? `#${g.rank}` : '-'}</b><small>${g.players}명</small></span>
         <img class="portrait" src="${portrait(g.character)}" alt="">
-        <span class="game-main"><b>${esc(charName(g.character, names))}</b><small data-tip="${esc(t.short)}">${esc(t.ago)}${g.duration ? ` · ${duration(g.duration)}` : ''}</small></span>
+        <span class="game-main"><b>${esc(charName(g.character, names))}</b><small data-tip="${esc(t.short)}">${modeTag(g.mode)}${esc(t.ago)}${g.duration ? ` · ${duration(g.duration)}` : ''}</small></span>
         <span class="game-kda"><b>${g.kills} / ${g.deaths}</b><small>처치 / 사망</small></span>
         <span class="game-dmg"><span><i>가한</i>${num(g.dealt)}</span><span><i>받은</i>${num(g.taken)}</span><span><i>회복</i>${num(g.heal)}</span></span>
         <span class="game-build">${augmentIcons(g.augments)}${coreIcon(g.core)}</span>
@@ -151,18 +155,20 @@ function renderGames(games, names, uuid) {
         more.hidden = shown >= games.length;
         more.textContent = `더보기 (${games.length - shown}판 남음)`;
     };
+    listEl.innerHTML = '';
+    more.hidden = true;
     if (!games.length) listEl.innerHTML = '<div class="empty">플레이 기록이 없습니다.</div>';
     else next();
-    more.addEventListener('click', next);
-    listEl.addEventListener('click', e => {
+    more.onclick = next;
+    listEl.onclick = e => {
         const row = e.target.closest('.game-row');
         if (row) openGame(row.dataset.game, uuid, names);
-    });
+    };
 }
 
-function renderCharacters(characters, names) {
+function characterTable(names) {
     const { createSortableTable, bar } = StatsTable;
-    createSortableTable($('tab-characters'), [
+    return createSortableTable($('tab-characters'), [
         {
             key: 'name', label: '캐릭터', defaultDir: 'asc', value: r => charName(r.id, names),
             render: r => {
@@ -177,7 +183,7 @@ function renderCharacters(characters, names) {
         { key: 'avgKills', label: '처치', numeric: true, render: r => r.avgKills },
         { key: 'avgDeaths', label: '사망', numeric: true, defaultDir: 'asc', render: r => r.avgDeaths },
         { key: 'avgDamage', label: '가한 피해', numeric: true, render: r => num(r.avgDamage) },
-    ], { defaultSort: 'games', rank: false, emptyText: '캐릭터 기록이 없습니다.' }).setRows(characters);
+    ], { defaultSort: 'games', rank: false, emptyText: '캐릭터 기록이 없습니다.' });
 }
 
 async function openGame(id, me, names) {
@@ -191,7 +197,7 @@ async function openGame(id, me, names) {
     const maxDealt = Math.max(1, ...game.rows.map(r => r.dealt));
     const t = gameTime(id);
     body.innerHTML = `
-        <div class="game-modal-head"><h2>${esc(t.short)}</h2><span>${game.players}명${game.duration ? ` · ${duration(game.duration)}` : ''}</span></div>
+        <div class="game-modal-head"><h2>${esc(t.short)}</h2><span>${modeTag(game.mode)}${game.players}명${game.duration ? ` · ${duration(game.duration)}` : ''}</span></div>
         <div class="table-wrap"><table class="data-table game-table">
             <thead><tr><th class="num">순위</th><th>플레이어</th><th class="num">처치/사망</th><th>가한 피해</th><th class="num">받은 피해</th><th class="num">회복</th><th>증강 · 코어</th></tr></thead>
             <tbody>${game.rows.map(r => `<tr class="tone-${tone(r.rank, game.players)}${r.uuid === me ? ' is-me' : ''}">
@@ -220,18 +226,29 @@ async function main() {
     if (!data) return;
 
     $('user-layout').hidden = false;
-    renderSummary(data.stats);
-    renderStyle(data.style, data.stats);
-    renderPrefs(data, names);
     renderLifetimeWins(data.lifetimeWins, names);
-    renderForm(data.games, names);
-    renderGames(data.games, names, uuid);
-    renderCharacters(data.characters, names);
+    const characters = characterTable(names);
+    const render = mode => {
+        const view = byMode(data, mode);
+        const games = mode === 'all' ? data.games : data.games.filter(g => g.mode === mode);
+        renderSummary(view.stats);
+        renderStyle(view.style, view.stats);
+        renderPrefs(view, names);
+        renderForm(games, names);
+        renderGames(games, names, uuid);
+        characters.setRows(view.characters);
+        renderPeople(view.people);
+    };
+    const modes = Object.keys(data.modes || {});
+    if (modes.length > 1) {
+        $('profile').insertAdjacentHTML('beforeend', modeTabs('mode-tabs', ['all', ...modes]));
+        bindTabs($('mode-tabs'), render);
+    }
     bindTabs($('user-tabs'), tab => {
         $('tab-games').hidden = tab !== 'games';
         $('tab-characters').hidden = tab !== 'characters';
     });
-    renderPeople(data.people);
+    render('all');
 }
 
 main();

@@ -162,6 +162,8 @@ select.input { padding-right: 8px; }
 .tabs > :not(.active):hover { color: var(--text); }
 .tabs > .active { background: var(--surface-3); color: var(--text); }
 .tabs-sm > button { padding: 4px 10px; font-size: 12px; }
+.card-head > .mode-tabs { margin-right: auto; }
+.profile > .mode-tabs { margin-left: auto; align-self: flex-start; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); font-size: 12px; font-weight: 600; }
@@ -601,6 +603,7 @@ a.titan-card:hover { border-color: var(--brand); }
     .char-title h1 { margin-bottom: 14px; }
     .stat-bars { grid-template-columns: minmax(0, 1fr); text-align: left; }
     .profile-name { justify-content: center; }
+    .profile > .mode-tabs { margin: 0; align-self: center; }
     .badge-row { justify-content: center; }
     .entry { flex-direction: column; }
     .entry-img { width: 100%; max-height: 160px; }

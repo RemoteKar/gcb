@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { getProfileByUUID } = require('../server/services/mojang');
 const { getPrismaClientOrNull } = require('../server/services/prisma');
-const { readGameRecords } = require('./read-game-records');
+const { readGameRecords, splitByMode } = require('./read-game-records');
 const { gameRows, totals, add, summarize, isStatCharacter } = require('./game-stats');
 
 const outDir = path.resolve(__dirname, '..', 'client', 'data');
@@ -63,12 +63,16 @@ async function buildLeaderboard() {
     console.log(`🔍 [빌드] 게임 ${records.length}판 · 유저 ${everyone.length}명 · 랭킹 자격 ${players.length}명`);
 
     const names = await resolveNicknames(everyone);
-    const leaderboard = players.map(p => ({ uuid: p.uuid, nickname: names[p.uuid] || p.uuid, ...p }));
+    const named = list => list.map(p => ({ uuid: p.uuid, nickname: names[p.uuid] || p.uuid, ...p }));
+    const leaderboard = named(players);
+    // 모드별 랭킹 (같은 계산 · 같은 10판 컷을 그 모드 판만으로) → leaderboard-modes.json { 모드: [...] }
+    const byMode = Object.fromEntries(Object.entries(splitByMode(records)).map(([m, list]) => [m, named(rankPlayers(list))]));
 
     fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, 'leaderboard.json'), JSON.stringify(leaderboard));
+    fs.writeFileSync(path.join(outDir, 'leaderboard-modes.json'), JSON.stringify(byMode));
     fs.writeFileSync(path.join(outDir, 'nicknames.json'), JSON.stringify(names));
-    console.log(`✅ [빌드] leaderboard.json (${leaderboard.length}명) · nicknames.json (${Object.keys(names).length}/${everyone.length}명) 저장`);
+    console.log(`✅ [빌드] leaderboard.json (${leaderboard.length}명, 모드별 ${Object.entries(byMode).map(([m, l]) => `${m} ${l.length}`).join(' · ')}) · nicknames.json (${Object.keys(names).length}/${everyone.length}명) 저장`);
 
     const prisma = getPrismaClientOrNull();
     if (prisma) {

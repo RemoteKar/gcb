@@ -1,5 +1,5 @@
 // 메인: 검색 · 최근 게임 · 랭킹 TOP5 · 최근 60게임 승리 캐릭터 · 인기 증강
-const { esc, json, portrait, charName, avatar, nicknames, nameOf, userHref, num, gameTime, duration } = GCB;
+const { esc, json, portrait, charName, avatar, nicknames, nameOf, userHref, num, gameTime, duration, modeTag } = GCB;
 const $ = id => document.getElementById(id);
 
 const list = (el, items, render, empty) => {
@@ -48,7 +48,7 @@ list($('home-recent-games'), recent, g => {
     return `
     <a class="list-row" href="${w ? userHref(nick, w.uuid) : '#'}">
         <span class="duo"><img class="portrait" src="${portrait(w?.character)}" alt="">${w ? avatar(w.uuid, 22, 'duo-badge') : ''}</span>
-        <span class="list-main"><b><i class="crown" aria-label="우승"></i>${w ? esc(nameOf(nick, w.uuid)) : '-'}</b><small>${esc(charName(w?.character, names))} · ${w?.kills ?? 0}킬 ${w?.deaths ?? 0}데스</small></span>
+        <span class="list-main"><b><i class="crown" aria-label="우승"></i>${w ? esc(nameOf(nick, w.uuid)) : '-'}</b><small>${modeTag(g.mode)}${esc(charName(w?.character, names))} · ${w?.kills ?? 0}킬 ${w?.deaths ?? 0}데스</small></span>
         <span class="list-side"><b data-tip="${esc(t.short)}">${esc(t.ago)}</b><small>${g.players}명 · ${duration(g.duration)}</small></span>
     </a>`;
 }, '게임 기록 없음');

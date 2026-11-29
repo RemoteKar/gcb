@@ -1,5 +1,5 @@
-// 캐릭터 상세: 스탯(정식 캐릭터 중 순위) · 데스매치 보정 · 실전 통계(기간별 요약·순위 분포·자주 고른 증강/코어) · 성향 · 많이 하는 유저 · 스킬 · 댓글
-const { esc, json, mc, portrait, num, avatar, nicknames, nameOf, userHref, bindTabs, cardHead, tile, styleView, pager } = GCB;
+// 캐릭터 상세: 스탯(정식 캐릭터 중 순위) · 데스매치 보정 · 실전 통계(모드·기간별 요약·순위 분포·자주 고른 증강/코어) · 성향 · 많이 하는 유저 · 스킬 · 댓글
+const { esc, json, mc, portrait, num, avatar, nicknames, nameOf, userHref, bindTabs, byMode, modeName, modeTabs, cardHead, tile, styleView, pager } = GCB;
 const $ = id => document.getElementById(id);
 const id = Number(location.pathname.split('/').pop());
 const PERIODS = [['recent60', '최근 60게임'], ['recent200', '최근 200게임'], ['all', '전체']];
@@ -32,11 +32,13 @@ function renderLive(c) {
         card.innerHTML = cardHead('실전 통계') + '<div class="empty">아직 플레이 기록이 없습니다.</div>';
         return;
     }
-    card.innerHTML = `<div class="card-head"><h2>실전 통계</h2><div class="tabs tabs-sm" id="live-tabs">${PERIODS.map(([p, label], i) =>
+    card.innerHTML = `<div class="card-head"><h2>실전 통계</h2>${modeTabs('live-mode-tabs', ['all', ...Object.keys(c.modes || {})])}<div class="tabs tabs-sm" id="live-tabs">${PERIODS.map(([p, label], i) =>
         `<button data-period="${p}"${i ? '' : ' class="active"'}>${label}</button>`).join('')}</div></div><div id="live-body"></div>`;
-    const show = p => {
-        const s = c.live[p];
-        $('live-body').innerHTML = !s ? `<div class="empty">${PERIODS.find(x => x[0] === p)[1]} 동안 기록이 없습니다.</div>` : `
+    let mode = 'all';
+    let p;
+    const show = () => {
+        const s = byMode(c, mode)?.live?.[p];
+        $('live-body').innerHTML = !s ? `<div class="empty">${mode === 'all' ? '' : `${modeName(mode)} `}${PERIODS.find(x => x[0] === p)[1]} 동안 기록이 없습니다.</div>` : `
             <div class="tiles">
                 ${tile('픽', s.games, `픽률 ${s.pickRate}%`, '픽률 = 픽 수 / 기간 전체 참가자 수')}
                 ${tile('승률', `${s.winRate}%`, `${s.wins}승`)}
@@ -49,7 +51,9 @@ function renderLive(c) {
             ${picks('자주 고른 증강', s.augments, x => `data-augment-id="${x.id}"`, x => `<img src="/Resource/augment/icon/${x.id}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/augment/icon/0.png'">`)}
             ${picks('자주 쓴 코어', s.cores, x => `data-core-key="${esc(x.id)}"`, x => `<img src="/Resource/core/${esc(x.id)}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/core/0.png'">`)}`;
     };
-    show(bindTabs($('live-tabs'), show));
+    bindTabs($('live-mode-tabs'), m => { mode = m; show(); });
+    p = bindTabs($('live-tabs'), next => { p = next; show(); });
+    show();
 }
 
 // 기본값(1 · 1 · 0)과 하나라도 다를 때만 보인다

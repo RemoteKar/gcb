@@ -1,5 +1,5 @@
-// 캐릭터 · 증강 · 코어 통계 표 (<body data-stats="character|augment|core">) + 기간 탭
-const { esc, json, portrait, charName, num, bindTabs } = GCB;
+// 캐릭터 · 증강 · 코어 통계 표 (<body data-stats="character|augment|core">) + 기간 탭 + 모드 탭(기본 전체)
+const { esc, json, portrait, charName, num, bindTabs, byMode, modeName, modeTabs } = GCB;
 const { createSortableTable, bar } = StatsTable;
 const kind = document.body.dataset.stats;
 const tableEl = document.getElementById('stats-table');
@@ -7,7 +7,9 @@ const noteEl = document.getElementById('period-note');
 const PERIOD = { recent60: ['최근 60게임', 60], recent200: ['최근 200게임', 200], all: ['전체', Infinity] };
 const LOW_SAMPLE = 5;
 
-const [data, names] = await Promise.all([json(`/data/${kind}-stats.json`), json('/data/names.json')]);
+const [file, names] = await Promise.all([json(`/data/${kind}-stats.json`), json('/data/names.json')]);
+let data = file;
+let mode = 'all';
 
 const KINDS = {
     character: {
@@ -44,11 +46,18 @@ const table = createSortableTable(tableEl, [
     { key: 'avgDamage', label: '가한 피해', numeric: true, render: r => num(r.avgDamage) },
 ], { defaultSort: 'games', rowClass: r => (r.games < LOW_SAMPLE ? 'low-sample' : '') });
 
-function show(period) {
+let period = 'recent60';
+function show() {
     table.setRows(k.rows(period));
     const games = k.games ? ` · ${k.games(period)}판` : '';
-    noteEl.textContent = `${PERIOD[period][0]}${games} 기준 · 흐린 줄 = ${LOW_SAMPLE}픽 미만`;
+    noteEl.textContent = `${mode === 'all' ? '' : `${modeName(mode)} `}${PERIOD[period][0]}${games} 기준 · 흐린 줄 = ${LOW_SAMPLE}픽 미만`;
 }
 
 if (!data) tableEl.innerHTML = '<div class="empty">통계를 불러오지 못했습니다.</div>';
-else show(bindTabs(document.getElementById('period-tabs'), show) || 'recent60');
+else {
+    const periodTabs = document.getElementById('period-tabs');
+    periodTabs.insertAdjacentHTML('afterend', modeTabs('mode-tabs', ['all', ...Object.keys(file.modes || {})]));
+    bindTabs(document.getElementById('mode-tabs'), m => { mode = m; data = byMode(file, m); show(); });
+    period = bindTabs(periodTabs, p => { period = p; show(); }) || period;
+    show();
+}

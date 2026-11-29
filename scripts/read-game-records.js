@@ -21,7 +21,8 @@ function kstTime(instant) {
   return `${t.getUTCFullYear()}.${p(t.getUTCMonth() + 1)}.${p(t.getUTCDate())}-${p(t.getUTCHours())}.${p(t.getUTCMinutes())}.${p(t.getUTCSeconds())}`;
 }
 
-// Data/gameHistory 의 모든 기록을 실제 시간순으로 읽어 [{ fileName, time(KST), content }] 반환
+// Data/gameHistory 의 모든 기록을 실제 시간순으로 읽어 [{ fileName, time(KST), mode, content }] 반환
+// mode = Game.mode ("일반" = 배틀로얄, "데스매치"), 없으면 "일반"
 function readGameRecords() {
   if (!fs.existsSync(gameHistoryDir)) {
     console.warn(`[빌드] gameHistory 폴더가 없습니다: ${gameHistoryDir}`);
@@ -38,7 +39,14 @@ function readGameRecords() {
     .filter(record => record.content)
     .map(record => ({ record, instant: recordInstant(record.fileName, record.content.Game?.timeZone) }))
     .sort((a, b) => a.instant - b.instant)
-    .map(({ record, instant }) => ({ ...record, time: kstTime(instant) }));
+    .map(({ record, instant }) => ({ ...record, time: kstTime(instant), mode: record.content.Game?.mode || '일반' }));
 }
 
-module.exports = { readGameRecords, recordInstant, kstTime };
+// 모드별로 나누기: [{ mode, ... }] → { 모드: 그 모드 항목만 } (나온 순서대로)
+function splitByMode(list) {
+  const out = {};
+  for (const x of list) (out[x.mode] || (out[x.mode] = [])).push(x);
+  return out;
+}
+
+module.exports = { readGameRecords, recordInstant, kstTime, splitByMode };

@@ -7,10 +7,11 @@
 //   home.json · badges.json
 //   games/{id}.json             게임 하나의 참가자 전체 (전적 상세)
 //   user-statistics/{uuid}.json 유저 요약 · 플레이 성향 · 캐릭터별 · 상대 + 판별 한 줄
+// 게임 기록 통계는 기존 필드 = 전체 모드, modes: { 일반, 데스매치 } = 같은 모양을 그 모드 판만으로 (화면 모드 탭)
 const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
-const { readGameRecords } = require('./read-game-records');
+const { readGameRecords, splitByMode } = require('./read-game-records');
 const { gameRows, rankTier, totals, add, summarize, rate, isStatCharacter, isUserCharacter } = require('./game-stats');
 
 const root = path.resolve(__dirname, '..');
@@ -126,8 +127,22 @@ function readGames() {
         let id = r.time;
         for (let n = 2; ids.has(id); n++) id = `${r.time}_${n}`;
         ids.add(id);
-        return { id, duration: Number(r.content?.Game?.totalTime) || 0, rows: gameRows(r.content) };
+        return { id, mode: r.mode, duration: Number(r.content?.Game?.totalTime) || 0, rows: gameRows(r.content) };
     }).filter(g => g.rows.length);
+}
+
+const mapValues = (obj, f) => Object.fromEntries(Object.entries(obj).map(([k, v]) => [k, f(v, k)]));
+
+// 판 목록 하나(전체 또는 한 모드) → 기간별 집계 + 캐릭터별 기간 요약 { id: { 기간: 요약 } }
+function statSet(games) {
+    const periods = mapValues(PERIODS, n => aggregate(n === Infinity ? games : games.slice(-n)));
+    const characterStats = {};
+    for (const [p, agg] of Object.entries(periods)) {
+        for (const [id, c] of Object.entries(agg.characters)) {
+            (characterStats[id] || (characterStats[id] = {}))[p] = { ...summarize(c.t), pickRate: rate(c.t.games, agg.slots) };
+        }
+    }
+    return { games: games.length, periods, characterStats };
 }
 
 const bump = (map, key) => map[key] || (map[key] = totals());
@@ -253,83 +268,91 @@ function main() {
     writeJson('titans.json', { titans: desc.titans.map(({ skills, weapon, ...t }) => t), smartPistol: desc.smartPistol });
     for (const t of desc.titans) writeJson(`titans/${t.id}.json`, { ...t, passive: desc.titanPassive });
 
+    // 모드: 기존 필드 = 전체(모든 모드 섞음), modes = { 모드: 같은 모양을 그 모드 판만으로 } 를 덧붙인다
     const games = readGames();
-    const periods = Object.fromEntries(Object.entries(PERIODS).map(([p, n]) => [p, aggregate(n === Infinity ? games : games.slice(-n))]));
+    const gamesByMode = splitByMode(games);
+    const all = statSet(games);
+    const modeSets = mapValues(gamesByMode, statSet);
+    const withModes = f => ({ ...f(all), modes: mapValues(modeSets, f) });
     const mains = mainsOf(games);
 
-    const characterStats = {};
-    for (const [p, agg] of Object.entries(periods)) {
-        for (const [id, c] of Object.entries(agg.characters)) {
-            (characterStats[id] || (characterStats[id] = {}))[p] = { ...summarize(c.t), pickRate: rate(c.t.games, agg.slots) };
-        }
-    }
-    writeJson('character-stats.json', { games: games.length, characters: characterStats });
-    writeJson('augment-stats.json', Object.fromEntries(Object.entries(periods).map(([p, agg]) => [p, agg.augmentTable])));
-    writeJson('core-stats.json', Object.fromEntries(Object.entries(periods).map(([p, agg]) => [p, agg.coreTable])));
+    writeJson('character-stats.json', withModes(s => ({ games: s.games, characters: s.characterStats })));
+    writeJson('augment-stats.json', withModes(s => mapValues(s.periods, agg => agg.augmentTable)));
+    writeJson('core-stats.json', withModes(s => mapValues(s.periods, agg => agg.coreTable)));
 
     const statRanksOf = statRanker(desc.characters);
     const deathmatch = deathmatchOf();
-    const characterStyleOf = styleScorer(new Map(Object.entries(periods.all.characters)));
+    const characterStyleOf = styleScorer(new Map(Object.entries(all.periods.all.characters)));
+    const liveOf = (set, id) => mapValues(set.periods, (agg, p) => {
+        const s = agg.characters[id];
+        return s ? {
+            ...set.characterStats[id][p],
+            tiers: s.tiers,
+            augments: pick(Object.entries(s.augments), 10, Number).map(a => ({ ...a, name: names.augments[a.id] || null })),
+            cores: pick(Object.entries(s.cores), 5, String).map(a => ({ ...a, name: names.cores[a.id] || null })),
+        } : null;
+    });
     for (const c of desc.characters) {
-        const live = Object.fromEntries(Object.entries(periods).map(([p, agg]) => {
-            const s = agg.characters[c.id];
-            return [p, s ? {
-                ...characterStats[c.id][p],
-                tiers: s.tiers,
-                augments: pick(Object.entries(s.augments), 10, Number).map(a => ({ ...a, name: names.augments[a.id] || null })),
-                cores: pick(Object.entries(s.cores), 5, String).map(a => ({ ...a, name: names.cores[a.id] || null })),
-            } : null];
-        }));
-        const all = periods.all.characters[c.id];
-        writeJson(`characters/${c.id}.json`, { ...c, statRanks: statRanksOf(c), deathmatch: deathmatch(c.id), style: all ? characterStyleOf(all) : null, live, mains: mains[c.id] || [] });
+        const allTotals = all.periods.all.characters[c.id];
+        writeJson(`characters/${c.id}.json`, {
+            ...c, statRanks: statRanksOf(c), deathmatch: deathmatch(c.id), style: allTotals ? characterStyleOf(allTotals) : null,
+            ...withModes(s => ({ live: liveOf(s, c.id) })), mains: mains[c.id] || [],
+        });
     }
 
     for (const g of games) {
         const rows = g.rows.slice().sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity))
             .map(({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, quit }) => round({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, quit }));
-        writeJson(`games/${g.id}.json`, { id: g.id, players: g.rows[0].players, duration: g.duration, rows });
+        writeJson(`games/${g.id}.json`, { id: g.id, mode: g.mode, players: g.rows[0].players, duration: g.duration, rows });
     }
 
     const badges = readBadges();
     writeJson('badges.json', badges);
     const lifetimeWins = readLifetimeWins();
 
-    const users = aggregateUsers(games);
-    const styleOf = styleScorer(users);
+    const userSet = list => { const users = aggregateUsers(list); return { users, styleOf: styleScorer(users) }; };
+    const allUsers = userSet(games);
+    const modeUsers = mapValues(gamesByMode, userSet);
     const top = (map, n) => Object.entries(map).sort((a, b) => b[1] - a[1]).slice(0, n).map(([uuid, count]) => ({ uuid, count }));
-    for (const [uuid, u] of users) {
+    const userView = (u, styleOf) => {
         const characters = Object.entries(u.characters).sort(byGames).map(([id, t]) => ({ id: Number(id), ...summarize(t) }));
-        writeJson(`user-statistics/${uuid}.json`, {
-            uuid,
+        return {
             stats: { ...summarize(u.t), maxKills: u.t.maxKills, maxDealt: Math.round(u.t.maxDealt), maxTaken: Math.round(u.t.maxTaken), mostCharacter: characters[0]?.id ?? null },
             style: styleOf(u),
             characters,
             augments: pick(Object.entries(u.augments), 6, Number),
             cores: pick(Object.entries(u.cores), 4, String),
             people: { nemesis: top(u.nemesis, 3), prey: top(u.prey, 3), mates: top(u.mates, 3) },
+        };
+    };
+    for (const [uuid, u] of allUsers.users) {
+        writeJson(`user-statistics/${uuid}.json`, {
+            uuid,
+            ...userView(u, allUsers.styleOf),
+            modes: Object.fromEntries(Object.entries(modeUsers).filter(([, s]) => s.users.has(uuid)).map(([m, s]) => [m, userView(s.users.get(uuid), s.styleOf)])),
             badge: badges[uuid] || null,
             lifetimeWins: lifetimeWins[uuid] || [],
             games: u.games.slice().reverse().map(({ game, row }) => round({
-                id: game.id, players: row.players, duration: game.duration, character: row.character, rank: row.rank,
+                id: game.id, mode: game.mode, players: row.players, duration: game.duration, character: row.character, rank: row.rank,
                 kills: row.kills, deaths: row.deaths, dealt: row.dealt, taken: row.taken, heal: row.heal,
                 augments: row.augments, core: row.core, quit: row.quit,
             })),
         });
     }
 
-    const recent60 = periods.recent60.characters;
+    const recent60 = all.periods.recent60.characters;
     writeJson('home.json', {
         totalGames: games.length,
         recentGames: games.slice(-HOME_RECENT_GAMES).reverse().map(g => {
             const w = g.rows.find(r => r.win);
-            return { id: g.id, players: g.rows[0].players, duration: g.duration, winner: w ? { uuid: w.uuid, character: w.character, kills: w.kills, deaths: w.deaths } : null };
+            return { id: g.id, mode: g.mode, players: g.rows[0].players, duration: g.duration, winner: w ? { uuid: w.uuid, character: w.character, kills: w.kills, deaths: w.deaths } : null };
         }),
         topCharacters: Object.entries(recent60)
             .sort((a, b) => b[1].t.wins - a[1].t.wins || rate(b[1].t.wins, b[1].t.games) - rate(a[1].t.wins, a[1].t.games))
             .slice(0, 5).map(([id, c]) => ({ id: Number(id), games: c.t.games, wins: c.t.wins, winRate: rate(c.t.wins, c.t.games) })),
     });
 
-    console.log(`[빌드] 정적 데이터 생성 완료: ${users.size}명, ${games.length}경기, 캐릭터 ${desc.characters.length}명, 배지 ${Object.keys(badges).length}개`);
+    console.log(`[빌드] 정적 데이터 생성 완료: ${allUsers.users.size}명, ${games.length}경기 (${Object.entries(gamesByMode).map(([m, l]) => `${m} ${l.length}`).join(' · ')}), 캐릭터 ${desc.characters.length}명, 배지 ${Object.keys(badges).length}개`);
 }
 
 main();

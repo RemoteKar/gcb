@@ -1,9 +1,9 @@
-// 랭킹: TOP 3 단상 + 전체 정렬 표 (닉네임 검색)
-const { esc, json, portrait, charName, avatar, num } = GCB;
+// 랭킹: TOP 3 단상 + 전체 정렬 표 (닉네임 검색) + 모드 탭(기본 전체, 모드별 랭킹 = 그 모드 판만으로 같은 10판 컷)
+const { esc, json, portrait, charName, avatar, num, bindTabs, modeName, modeTabs } = GCB;
 const { createSortableTable, bar } = StatsTable;
 const $ = id => document.getElementById(id);
 
-const [leaderboard, badges, names] = await Promise.all([json('/data/leaderboard.json'), json('/data/badges.json'), json('/data/names.json')]);
+const [leaderboard, modeBoards, badges, names] = await Promise.all([json('/data/leaderboard.json'), json('/data/leaderboard-modes.json'), json('/data/badges.json'), json('/data/names.json')]);
 
 const badge = (uuid, cls) => {
     const b = badges?.[uuid]?.current;
@@ -16,10 +16,11 @@ if (!leaderboard?.length) {
     $('podium').innerHTML = '';
     $('ranking-table').innerHTML = '<div class="empty">랭킹 데이터를 찾을 수 없습니다.</div>';
 } else {
-    const ranked = leaderboard.map((p, i) => ({ ...p, rank: i + 1 }));
+    let mode = 'all';
+    let ranked = [];
 
     // 2등 · 1등 · 3등 순서로 배치
-    $('podium').innerHTML = [ranked[1], ranked[0], ranked[2]].filter(Boolean).map(p => `
+    const renderPodium = () => { $('podium').innerHTML = [ranked[1], ranked[0], ranked[2]].filter(Boolean).map(p => `
         <a class="podium-card r${p.rank}" href="${href(p)}">
             <span class="podium-rank">${p.rank}</span>
             ${avatar(p.uuid, 72)}
@@ -27,7 +28,7 @@ if (!leaderboard?.length) {
             <span class="podium-mmr" data-tip="${MMR_TIP}">${num(p.mmr)} <small>MMR</small></span>
             <span class="podium-meta">${p.games}판 · 승률 ${p.winRate}% · 순방 ${p.top50Rate}%</span>
             <img class="podium-main" src="${portrait(p.mostCharacter)}" alt="" data-tip="모스트 ${esc(charName(p.mostCharacter, names))}">
-        </a>`).join('');
+        </a>`).join(''); };
 
     const table = createSortableTable($('ranking-table'), [
         { key: 'rank', label: '순위', numeric: true, defaultDir: 'asc', render: r => `<span class="rank-num r${r.rank}">${r.rank}</span>` },
@@ -51,8 +52,19 @@ if (!leaderboard?.length) {
         const q = search.value.trim().toLowerCase();
         const rows = q ? ranked.filter(r => r.nickname.toLowerCase().includes(q)) : ranked;
         table.setRows(rows);
-        $('ranking-count').textContent = q ? `검색 결과 ${rows.length}명` : `전체 랭킹 ${ranked.length}명`;
+        if (!ranked.length) $('ranking-table').innerHTML = '<div class="empty">이 모드에서 10판 이상 플레이한 유저가 아직 없습니다.</div>';
+        $('ranking-count').textContent = q ? `검색 결과 ${rows.length}명` : `${modeName(mode)} 랭킹 ${ranked.length}명`;
     };
     search.addEventListener('input', apply);
-    apply();
+
+    const boards = { all: leaderboard, ...modeBoards };
+    $('ranking-count').insertAdjacentHTML('afterend', modeTabs('mode-tabs', Object.keys(boards)));
+    const showMode = m => {
+        mode = m;
+        ranked = (boards[m] || []).map((p, i) => ({ ...p, rank: i + 1 }));
+        renderPodium();
+        apply();
+    };
+    bindTabs($('mode-tabs'), showMode);
+    showMode('all');
 }

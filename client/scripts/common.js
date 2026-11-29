@@ -89,6 +89,15 @@
     // 결과 색: 1등 / 상위 25% / 하위 25% / 그 사이
     const tone = (rank, players) => (rank === 1 ? 'win' : rank == null ? 'mid' : rank / players < 0.25 ? 'top' : rank / players >= 0.75 ? 'low' : 'mid');
 
+    // 게임 모드 (기록 Game.mode). 'all' = 전체(기본, 모든 모드 섞음). 빌드 JSON 은 기존 필드 = 전체, modes[모드] = 같은 모양
+    const MODE_NAMES = { all: '전체', 일반: '배틀로얄', 데스매치: '데스매치' };
+    const modeName = m => MODE_NAMES[m] || m;
+    const byMode = (data, mode) => (mode === 'all' ? data : data?.modes?.[mode] ?? null);
+    // 모드 탭 (첫 키가 활성, bindTabs 로 묶음) · 판 메타 줄 앞머리 (배틀로얄은 표시 안 함)
+    const modeTabs = (id, keys) => `<div class="tabs tabs-sm mode-tabs" id="${id}" role="tablist" aria-label="게임 모드">${keys.map((m, i) =>
+        `<button data-period="${esc(m)}"${i ? '' : ' class="active"'}>${esc(modeName(m))}</button>`).join('')}</div>`;
+    const modeTag = m => (m && m !== '일반' ? `${esc(modeName(m))} · ` : '');
+
     const augmentIcons = augments => (augments || []).map(id => (id != null
         ? `<img class="aug-icon" src="/Resource/augment/icon/${id}.png" alt="" data-augment-id="${id}" loading="lazy" onerror="this.onerror=null;this.src='/Resource/augment/icon/0.png'">`
         : '<img class="aug-icon empty" src="/Resource/augment/icon/level.png" alt="">')).join('');
@@ -203,5 +212,5 @@
         if (overlay && (e.target === overlay || e.target.closest('.modal-close'))) overlay.style.display = 'none';
     });
 
-    window.GCB = { esc, json, mc, isCreative, isOfficial, portrait, charName, strip, hyphen, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, augmentIcons, coreIcon, bindTabs, pager, cardHead, tile, styleView };
+    window.GCB = { esc, json, mc, isCreative, isOfficial, portrait, charName, strip, hyphen, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, modeName, byMode, modeTabs, modeTag, augmentIcons, coreIcon, bindTabs, pager, cardHead, tile, styleView };
 })();

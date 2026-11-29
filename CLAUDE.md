@@ -639,3 +639,14 @@ model CharacterComment {
 - `Data/deathmatch_balance.yml` = 게임 서버 `plugins/Skript/scripts/Data/deathmatch_balance.yml` 사본(그대로 복사). **서버 표가 바뀌면 사이트에도 다시 복사**해야 반영됨.
 - 빌드(`build-static-data.js`)가 `characters/{id}.json` 에 `deathmatch: { dealt, taken, haste }`(가하는피해·받는피해 배율, 시작 스킬가속) 를 붙임. 표에 없는 캐릭터 = 1/1/0.
 - `character_detail` 오른쪽 열 맨 위 `데스매치 모드` 카드(타일 3칸: 가하는 피해 % · 받는 피해 % · 시작 스킬가속 ±n). 셋 다 기본값이면 카드 자체를 숨김.
+
+## 2026-11-29 게임 모드(배틀로얄·데스매치) 구분 보기
+- 기록 `Game.mode` = `"일반"`(배틀로얄) / `"데스매치"`, 없으면 `"일반"`. `read-game-records.js` 가 기록마다 `mode` 를 붙이고 `splitByMode()` 로 나눈다.
+- **기본 = 전체(모든 모드 섞음), 지금까지와 같은 값.** 빌드 JSON 의 기존 필드는 그대로 전체 기준이고, `modes: { 일반, 데스매치 }` 에 같은 모양을 그 모드 판만으로 덧붙인다(같은 집계 함수에 걸러 낸 판 목록만 넘김).
+  - `character-stats.json`·`augment-stats.json`·`core-stats.json`·`characters/{id}.json`(`modes[m].live`)·`user-statistics/{uuid}.json`(`modes[m]` = stats·style·characters·augments·cores·people)
+  - 랭킹: `leaderboard.json` 은 그대로(전체), `leaderboard-modes.json` = `{ 모드: [...] }`(같은 10판 컷을 모드마다).
+  - `games/{id}.json`·`home.json` 최근 게임·유저 판별 기록에 `mode`.
+- 화면: `GCB.modeTabs()`(전체/배틀로얄/데스매치, `bindTabs` 로 묶음)·`GCB.byMode(data, mode)`·`GCB.modeTag(mode)`.
+  - 캐릭터·증강·코어 통계 = 기간 탭 오른쪽, 랭킹 = '전체 랭킹 N명' 옆(단상도 바뀜), 캐릭터 상세 실전 통계 = 제목 옆, 유저 전적 = 프로필 카드 오른쪽(두 모드 이상 플레이한 유저만, 누적 우승 빼고 전부 다시 그림).
+  - 판 카드(유저 전적·게임 상세 창·메인 최근 게임)는 데스매치 판만 메타 줄 앞에 `데스매치 · ` (배틀로얄은 표시 안 함).
+- 전체 기준에서 데스매치 판이 섞이며 생기는 차이(그대로 둠): 데스매치는 사망·처치가 많아 평균 사망/처치·성향 '생존' 축이 커지고, 시작부터 증강 4개라 증강 픽 수 비중이 커짐(증강 픽률은 원래도 참가자 수 분모라 합이 100%가 아님).
