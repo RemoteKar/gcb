@@ -95,7 +95,7 @@
     const byMode = (data, mode) => (mode === 'all' ? data : data?.modes?.[mode] ?? null);
     // 모드 탭 (첫 키가 활성, bindTabs 로 묶음) · 판 메타 줄 앞머리 (배틀로얄은 표시 안 함)
     const modeTabs = (id, keys) => `<div class="tabs tabs-sm mode-tabs" id="${id}" role="tablist" aria-label="게임 모드">${keys.map((m, i) =>
-        `<button data-period="${esc(m)}"${i ? '' : ' class="active"'}>${esc(modeName(m))}</button>`).join('')}</div>`;
+        `<button data-period="${esc(m)}"${i ? '' : ' class="active"'}>${esc(m === 'all' ? '모든 모드' : modeName(m))}</button>`).join('')}</div>`;
     const modeTag = m => (m && m !== '일반' ? `${esc(modeName(m))} · ` : '');
 
     const augmentIcons = augments => (augments || []).map(id => (id != null
