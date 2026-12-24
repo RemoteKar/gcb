@@ -1,0 +1,9 @@
+id: lightbringer
+
+index: 31
+
+tier: 골드
+
+name: 빛의 인도자 결의
+
+description: "&f체력이 &a50%&f 아래로 내려가면 &75초&f에 걸쳐 &a최대체력의 30%&f를 회복합니다\n&7재사용대기시간: 45"

@@ -1,9 +1,9 @@
 // 빌드 시 Data/ 를 읽어 클라이언트가 바로 fetch 하는 정적 JSON 을 client/data/ 에 만든다 (gitignore)
 //   names.json                  { characters: {id: 이름}, augments: {id: 이름}, cores: {key: 이름} }
-//   augments.json · cores.json  증강·코어 설명 (목록·팝업)
+//   augments.json · wildcards.json   증강·와일드카드 설명 (목록·팝업) · cores.json  옛 기록의 코어 설명 (팝업)
 //   characters/{id}.json        스탯(정식 캐릭터 중 순위)·스킬 설명 + 데스매치 보정 + 기간별 실전 통계 + 성향 6축 + 많이 하는 유저
 //   weapons/{id}.json · titans.json · titans/{id}.json   스킬에서 이어지는 무기·타이탄 설명
-//   character-stats.json · augment-stats.json · core-stats.json   기간별(recent60/recent200/all) 통계 표
+//   character-stats.json · augment-stats.json   기간별(recent60/recent200/all) 통계 표
 //   home.json · badges.json
 //   games/{id}.json             게임 하나의 참가자 전체 (전적 상세)
 //   user-statistics/{uuid}.json 유저 요약 · 플레이 성향 · 캐릭터별 · 상대 + 판별 한 줄
@@ -60,6 +60,10 @@ function readDescriptions() {
         .filter(c => c.id != null && c.name)
         .map(c => ({ id: String(c.id), index: Number(c.index) || 0, name: text(c.name), description: text(c.description) }))
         .sort((a, b) => a.index - b.index);
+    const wildcards = yamlsIn(path.join(descriptionDir, 'wildcards')).map(x => x.data)
+        .filter(w => w.id != null && w.name)
+        .map(w => ({ id: String(w.id), index: Number(w.index) || 0, tier: text(w.tier), name: text(w.name), description: text(w.description) }))
+        .sort((a, b) => a.index - b.index);
 
     const weaponDir = path.join(descriptionDir, 'weapons');
     const weapons = Object.fromEntries(dirsIn(weaponDir).map(dir => [dir,
@@ -90,7 +94,7 @@ function readDescriptions() {
         return { id: Number(dir.slice(5)), name: text(name), stat, skills };
     }).filter(Boolean).sort((a, b) => a.id - b.id);
 
-    return { augments, cores, weapons, titans, smartPistol: titanRoot.smartpistol || null, titanPassive: titanRoot['잭0-2'] || null, characters };
+    return { augments, cores, wildcards, weapons, titans, smartPistol: titanRoot.smartpistol || null, titanPassive: titanRoot['잭0-2'] || null, characters };
 }
 
 // 데스매치 모드 캐릭터 보정 (Data/deathmatch_balance.yml = 게임 서버 표 사본) → id => { dealt, taken, haste }, 없으면 1/1/0
@@ -150,17 +154,15 @@ const byGames = (a, b) => b[1].games - a[1].games || b[1].wins - a[1].wins;
 const pick = (entries, n, idOf) => entries.sort(byGames).slice(0, n).map(([k, t]) => ({ id: idOf(k), games: t.games, winRate: rate(t.wins, t.games) }));
 const round = row => ({ ...row, dealt: Math.round(row.dealt), taken: Math.round(row.taken), heal: Math.round(row.heal) });
 
-// 기간 하나 → 캐릭터별 / 증강별 / 코어별 합계. 픽률 분모 = 기간 전체 참가자 수
+// 기간 하나 → 캐릭터별 / 증강별 합계. 픽률 분모 = 기간 전체 참가자 수
 function aggregate(games) {
     const characters = {};
     const augments = {};
-    const cores = {};
     let slots = 0;
     for (const { rows } of games) {
         for (const row of rows) {
             slots++;
             for (const a of row.augments) if (a != null) add(bump(augments, a), row);
-            if (row.core) add(bump(cores, row.core), row);
             if (!isStatCharacter(row.character)) continue;
             const c = characters[row.character] || (characters[row.character] = { t: totals(), augments: {}, cores: {}, tiers: [0, 0, 0, 0, 0] });
             add(c.t, row);
@@ -170,7 +172,7 @@ function aggregate(games) {
         }
     }
     const table = map => Object.entries(map).sort(byGames).map(([id, t]) => ({ id, ...summarize(t), pickRate: rate(t.games, slots) }));
-    return { characters, slots, augmentTable: table(augments).map(r => ({ ...r, id: Number(r.id) })), coreTable: table(cores) };
+    return { characters, slots, augmentTable: table(augments).map(r => ({ ...r, id: Number(r.id) })) };
 }
 
 // 캐릭터별 많이 하는 유저 (전체 기간, 2판 이상) → { characterId: [{ uuid, games, wins, winRate }] }
@@ -264,6 +266,7 @@ function main() {
     writeJson('names.json', names);
     writeJson('augments.json', desc.augments);
     writeJson('cores.json', desc.cores);
+    writeJson('wildcards.json', desc.wildcards);
     for (const [id, list] of Object.entries(desc.weapons)) writeJson(`weapons/${id}.json`, list);
     writeJson('titans.json', { titans: desc.titans.map(({ skills, weapon, ...t }) => t), smartPistol: desc.smartPistol });
     for (const t of desc.titans) writeJson(`titans/${t.id}.json`, { ...t, passive: desc.titanPassive });
@@ -278,7 +281,6 @@ function main() {
 
     writeJson('character-stats.json', withModes(s => ({ games: s.games, characters: s.characterStats })));
     writeJson('augment-stats.json', withModes(s => mapValues(s.periods, agg => agg.augmentTable)));
-    writeJson('core-stats.json', withModes(s => mapValues(s.periods, agg => agg.coreTable)));
 
     const statRanksOf = statRanker(desc.characters);
     const deathmatch = deathmatchOf();

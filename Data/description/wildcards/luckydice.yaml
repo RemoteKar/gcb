@@ -1,0 +1,9 @@
+id: luckydice
+
+index: 23
+
+tier: 실버
+
+name: 불운 보정 주사위
+
+description: "&f피해를 받을 때마다 주사위를 굴려 그 피해가 &76~36%&f 감소합니다"

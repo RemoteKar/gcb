@@ -1,0 +1,9 @@
+id: phantomweapon
+
+index: 32
+
+tier: 골드
+
+name: 환영 무기
+
+description: "&f스킬이 적중하면 기본공격 적중시 효과도 발동합니다"

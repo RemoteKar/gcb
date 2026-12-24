@@ -1,0 +1,9 @@
+id: magicmissile
+
+index: 36
+
+tier: 골드
+
+name: 마법 미사일
+
+description: "&f스킬이 적중하면 미사일 &73발&f이 쫓아가 각각 &6대상 최대체력의 1.5%&f의 고정 피해를 입힙니다\n&7재사용대기시간: 1"

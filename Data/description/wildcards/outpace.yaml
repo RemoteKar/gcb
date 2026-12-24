@@ -1,0 +1,9 @@
+id: outpace
+
+index: 8
+
+tier: 실버
+
+name: 속전속결
+
+description: "&f적보다 이동속도가 &b10%&f 빠를 때마다 주는 피해가 &64%&f 증가합니다\n&7최대 증가량: 40%"

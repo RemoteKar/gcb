@@ -1,0 +1,9 @@
+id: danteclock
+
+index: 91
+
+tier: 프리즘
+
+name: 되감는 시계
+
+description: "&f죽을 피해를 받으면 &74초&f 전 자리로 돌아가 &a잃은 체력의 30%&f를 회복합니다\n&7재사용대기시간: 60"

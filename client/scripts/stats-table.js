@@ -1,4 +1,4 @@
-// 공용 정렬 테이블 (캐릭터·증강·코어 통계, 랭킹)
+// 공용 정렬 테이블 (캐릭터·증강 통계, 랭킹)
 // columns: [{ key, label, tip, numeric, sortable(기본 true), defaultDir, value(row) -> 정렬값, render(row, i) -> HTML }]
 // options: { defaultSort, defaultDir, rank(순번 열, 기본 true), rowClass(row) -> class, emptyText, tableClass }
 (function (global) {

@@ -1,0 +1,9 @@
+id: celestialbody
+
+index: 30
+
+tier: 골드
+
+name: 천상의 신체
+
+description: "&f최대체력이 &a35%&f 증가합니다\n&f주는 피해가 &c10%&f 감소합니다 &7(고정 피해 제외)"

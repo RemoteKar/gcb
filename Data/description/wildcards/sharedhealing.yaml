@@ -1,0 +1,9 @@
+id: sharedhealing
+
+index: 46
+
+tier: 골드
+
+name: 우리의 치유
+
+description: "&f주변의 다른 사람이 회복하면 &a그 양의 50%&f만큼 나도 회복합니다\n&7범위: 12"

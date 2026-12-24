@@ -1,0 +1,9 @@
+id: closein
+
+index: 11
+
+tier: 실버
+
+name: 확보된 킬
+
+description: "&f체력이 &740%&f 이하인 적을 향해 갈 때 이동속도가 &b60%&f 증가합니다\n&7범위: 40"

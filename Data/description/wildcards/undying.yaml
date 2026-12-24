@@ -1,0 +1,9 @@
+id: undying
+
+index: 52
+
+tier: 골드
+
+name: 죽지 않아
+
+description: "&f체력을 잃을수록 공격속도가 최대 &e75%&f 증가하고\n&f가한 피해의 최대 &c25%&f만큼 회복합니다"

@@ -650,3 +650,9 @@ model CharacterComment {
   - 캐릭터·증강·코어 통계 = 기간 탭 오른쪽, 랭킹 = '전체 랭킹 N명' 옆(단상도 바뀜), 캐릭터 상세 실전 통계 = 제목 옆, 유저 전적 = 프로필 카드 오른쪽(두 모드 이상 플레이한 유저만, 누적 우승 빼고 전부 다시 그림).
   - 판 카드(유저 전적·게임 상세 창·메인 최근 게임)는 데스매치 판만 메타 줄 앞에 `데스매치 · ` (배틀로얄은 표시 안 함).
 - 전체 기준에서 데스매치 판이 섞이며 생기는 차이(그대로 둠): 데스매치는 사망·처치가 많아 평균 사망/처치·성향 '생존' 축이 커지고, 시작부터 증강 4개라 증강 픽 수 비중이 커짐(증강 픽률은 원래도 참가자 수 분모라 합이 100%가 아님).
+
+## 2026-12-25 코어 탭 → 와일드카드 탭
+- 게임에서 코어가 없어지고 와일드카드(실버 29 · 골드 34 · 프리즘 33장)로 바뀜. 상단 메뉴 `코어` → `와일드카드`(`client/wildcard.html`, `<body data-catalog="wildcard">`), 등급별 제목 + 이름 검색 + 설명 팝업만. 통계 탭 없음.
+- `Data/description/wildcards/*.yaml` = 게임 서버 `plugins/Skript/scripts/Data/description/wildcards/` 사본, `client/Resource/wildcard/{id}.png` = 리소스팩 `gcb/textures/item/wildcard/` 사본(`0.png` = 그림이 없을 때). 빌드가 `wildcards.json`(index 순)을 만듦. **카드가 바뀌면 사이트에도 다시 복사**해야 반영됨.
+- 화면에는 등급·이름·그림·설명만 보여 준다(제작자 결정).
+- `core.html`·`core_stats.html`·`core-stats.json` 삭제, 옛 주소는 `netlify.toml` 에서 `/wildcard.html` 로 넘김. 지난 전적의 코어 아이콘·팝업·'자주 쓴 코어'(`cores.json`, `Data/description/cores`, `client/Resource/core`)는 그대로 둠.

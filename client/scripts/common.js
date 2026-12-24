@@ -6,7 +6,7 @@
         ['/ranking.html', '랭킹', /^\/ranking/],
         ['/character.html', '캐릭터', /^\/(character|weapon|titan)/],
         ['/augment.html', '증강', /^\/augment/],
-        ['/core.html', '코어', /^\/core/],
+        ['/wildcard.html', '와일드카드', /^\/wildcard/],
         ['/patchnotes.html', '패치노트', /^\/patchnotes/],
         ['/feedback.html', '건의/버그', /^\/feedback/, 'nav-feedback'],
     ];

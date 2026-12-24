@@ -33,3 +33,14 @@
   from = "/titan/:skillId"
   to = "/titan_list.html"
   status = 200
+
+# 없앤 코어 페이지의 옛 링크
+[[redirects]]
+  from = "/core.html"
+  to = "/wildcard.html"
+  status = 301
+
+[[redirects]]
+  from = "/core_stats.html"
+  to = "/wildcard.html"
+  status = 301

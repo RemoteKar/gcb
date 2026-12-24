@@ -1,4 +1,4 @@
-// 증강·코어 설명 팝업. 페이지는 요소에 data-augment-id / data-core-key 만 달면 누를 때 열린다
+// 증강·코어·와일드카드 설명 팝업. 페이지는 요소에 data-augment-id / data-core-key / data-wildcard-id 만 달면 누를 때 열린다
 (function () {
     let overlay = null;
 
@@ -14,7 +14,7 @@
         const img = overlay.querySelector('.info-popup-icon');
         img.onerror = () => { img.onerror = null; img.src = fallback; };
         img.src = icon;
-        overlay.querySelector('.info-popup-name').textContent = item.name;
+        overlay.querySelector('.info-popup-name').innerHTML = GCB.esc(item.name) + (item.tier ? ` <span class="chip">${GCB.esc(item.tier)}</span>` : '');
         overlay.querySelector('.info-popup-desc').innerHTML = GCB.mc(item.description);
         overlay.style.display = 'flex';
     }
@@ -29,14 +29,19 @@
         const core = await find('/data/cores.json', key);
         if (core) open(`/Resource/core/${key}.png`, '/Resource/core/0.png', core);
     };
+    window.showWildcardPopup = async id => {
+        const card = await find('/data/wildcards.json', id);
+        if (card) open(`/Resource/wildcard/${id}.png`, '/Resource/wildcard/0.png', card);
+    };
 
     // 캡처 단계에서 받아 카드 클릭(상세 열기·이동)보다 먼저 팝업만 연다
     document.addEventListener('click', e => {
-        const el = e.target.closest('[data-augment-id], [data-core-key]');
+        const el = e.target.closest('[data-augment-id], [data-core-key], [data-wildcard-id]');
         if (!el) return;
         e.preventDefault();
         e.stopPropagation();
         if (el.dataset.coreKey) showCorePopup(el.dataset.coreKey);
+        else if (el.dataset.wildcardId) showWildcardPopup(el.dataset.wildcardId);
         else showAugmentPopup(el.dataset.augmentId);
     }, true);
 })();

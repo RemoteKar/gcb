@@ -1,4 +1,4 @@
-// 캐릭터 · 증강 · 코어 통계 표 (<body data-stats="character|augment|core">) + 기간 탭 + 모드 탭(기본 전체)
+// 캐릭터 · 증강 통계 표 (<body data-stats="character|augment">) + 기간 탭 + 모드 탭(기본 전체)
 const { esc, json, portrait, charName, num, bindTabs, byMode, modeName, modeTabs } = GCB;
 const { createSortableTable, bar } = StatsTable;
 const kind = document.body.dataset.stats;
@@ -24,12 +24,6 @@ const KINDS = {
         rows: p => data[p] || [],
         name: r => names?.augments?.[r.id] || `증강 ${r.id}`,
         cell: r => `<button type="button" class="entity" data-augment-id="${r.id}"><img class="aug-icon" src="/Resource/augment/icon/${r.id}.png" alt="" loading="lazy" onerror="this.src='/Resource/augment/icon/0.png'"><span>${esc(names?.augments?.[r.id] || `증강 ${r.id}`)}</span></button>`,
-    },
-    core: {
-        label: '코어',
-        rows: p => data[p] || [],
-        name: r => names?.cores?.[r.id] || r.id,
-        cell: r => `<button type="button" class="entity" data-core-key="${esc(r.id)}"><img class="core-icon" src="/Resource/core/${esc(r.id)}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/core/0.png'"><span>${esc(names?.cores?.[r.id] || r.id)}</span></button>`,
     },
 };
 const k = KINDS[kind];

@@ -1,0 +1,9 @@
+id: patchworkheart
+
+index: 24
+
+tier: 실버
+
+name: 응급 심장
+
+description: "&f받는 회복이 &a50%&f 증가합니다\n&f체력이 &a30%&f 이하면 대신 &a100%&f 증가합니다"
