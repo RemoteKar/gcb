@@ -8,9 +8,9 @@ const SOURCES = {
         .filter(([id]) => isOfficial(id)).sort((a, b) => a[0] - b[0])
         .map(([id, name]) => ({ name, tag: `a href="/character/${id}"`, img: portrait(id), fallback: '/Resource/character/0.png' })),
     augment: async () => ((await json('/data/augments.json')) || [])
-        .map(a => ({ name: a.name, tag: `button type="button" data-augment-id="${a.id}"`, img: `/Resource/augment/icon/${a.id}.png`, fallback: '/Resource/augment/icon/0.png' })),
+        .map(a => ({ name: a.name, tag: `button type="button" data-augment-id="${a.id}" data-mc-tip="${esc(a.description)}"`, img: `/Resource/augment/icon/${a.id}.png`, fallback: '/Resource/augment/icon/0.png' })),
     wildcard: async () => ((await json('/data/wildcards.json')) || [])
-        .map(w => ({ name: w.name, group: w.tier, tag: `button type="button" data-wildcard-id="${esc(w.id)}"`, img: `/Resource/wildcard/${esc(w.id)}.png`, fallback: '/Resource/wildcard/0.png' })),
+        .map(w => ({ name: w.name, group: w.tier, tag: `button type="button" data-wildcard-id="${esc(w.id)}" data-mc-tip="${esc(w.description)}"`, img: `/Resource/wildcard/${esc(w.id)}.png`, fallback: '/Resource/wildcard/0.png' })),
 };
 
 const items = await SOURCES[document.body.dataset.catalog]();

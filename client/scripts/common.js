@@ -173,19 +173,22 @@
             ${strong.length ? `<div class="chips">${strong.map(([k, label]) => `<span class="chip chip-brand">${label} 상위 ${top(k)}%</span>`).join('')}</div>` : ''}`;
     }
 
-    // data-tip 툴팁: 떠 있는 요소 하나를 옮겨 쓴다 (img 처럼 ::after 가 안 되는 요소에도 뜨게)
+    // data-tip 툴팁: 떠 있는 요소 하나를 옮겨 쓴다 (img 처럼 ::after 가 안 되는 요소에도 뜨게). data-mc-tip = 색코드가 든 게임 설명 글
     const tipEl = document.createElement('div');
     tipEl.className = 'tooltip';
     tipEl.hidden = true;
     document.body.appendChild(tipEl);
     let tipFor = null;
     function showTip(e) {
-        const el = e.target.closest?.('[data-tip]');
+        const el = e.target.closest?.('[data-tip], [data-mc-tip]');
         if (el === tipFor) return;
         tipFor = el;
-        tipEl.hidden = !el?.dataset.tip;
+        const { tip, mcTip } = el?.dataset ?? {};
+        tipEl.hidden = !tip && !mcTip;
         if (tipEl.hidden) return;
-        tipEl.textContent = el.dataset.tip;
+        tipEl.classList.toggle('tooltip-mc', !!mcTip);
+        if (mcTip) tipEl.innerHTML = mc(mcTip);
+        else tipEl.textContent = tip;
         const r = el.getBoundingClientRect();
         const x = Math.min(Math.max(8, r.left + r.width / 2 - tipEl.offsetWidth / 2), innerWidth - tipEl.offsetWidth - 8);
         const above = r.top - tipEl.offsetHeight - 8;
@@ -196,6 +199,7 @@
     document.addEventListener('focusin', showTip);
     document.addEventListener('mouseout', e => { if (!e.relatedTarget) hideTip(); });
     addEventListener('scroll', hideTip, { passive: true });
+    document.addEventListener('click', hideTip, true);
 
     document.addEventListener('submit', e => {
         const form = e.target.closest('form[data-user-search]');

@@ -197,6 +197,7 @@ select.input { padding-right: 8px; }
     padding: 6px 10px; border-radius: 6px; background: #000; border: 1px solid var(--line-strong);
     color: var(--text); font-size: 12px; line-height: 1.45; white-space: pre-line; box-shadow: var(--shadow);
 }
+.tooltip-mc { max-width: 440px; padding: 10px 14px; font-size: 13.5px; line-height: 1.7; }
 [data-tip] { cursor: help; }
 a[data-tip], button[data-tip], [data-tip] a, .entity [data-tip] { cursor: pointer; }
 
