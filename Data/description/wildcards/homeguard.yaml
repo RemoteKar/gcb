@@ -1,0 +1,9 @@
+id: homeguard
+
+index: 42
+
+tier: 실버
+
+name: 민병대
+
+description: "&76초&f 동안 싸우지 않으면 이동속도가 &b80%&f 증가합니다"

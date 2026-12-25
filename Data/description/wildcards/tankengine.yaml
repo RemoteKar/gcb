@@ -1,9 +1,9 @@
 id: tankengine
 
-index: 42
+index: 61
 
 tier: 골드
 
 name: 탱크 엔진
 
-description: "&f적을 처치할 때마다 몸이 커지고 최대체력이 &a6%&f 증가합니다"
+description: "&f적을 처치할 때마다 몸이 커지고 최대체력이 &a8%&f 증가합니다"

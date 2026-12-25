@@ -656,3 +656,7 @@ model CharacterComment {
 - `Data/description/wildcards/*.yaml` = 게임 서버 `plugins/Skript/scripts/Data/description/wildcards/` 사본, `client/Resource/wildcard/{id}.png` = 리소스팩 `gcb/textures/item/wildcard/` 사본(`0.png` = 그림이 없을 때). 빌드가 `wildcards.json`(index 순)을 만듦. **카드가 바뀌면 사이트에도 다시 복사**해야 반영됨.
 - 화면에는 등급·이름·그림·설명만 보여 준다(제작자 결정).
 - `core.html`·`core_stats.html`·`core-stats.json` 삭제, 옛 주소는 `netlify.toml` 에서 `/wildcard.html` 로 넘김. 지난 전적의 코어 아이콘·팝업·'자주 쓴 코어'(`cores.json`, `Data/description/cores`, `client/Resource/core`)는 그대로 둠.
+
+## 2026-12-25 와일드카드 129장으로 갱신
+- 실버 48 · 골드 46 · 프리즘 35장. 새 카드 35장 추가, 케르베로스·끈 삭제, 바뀐 수치와 등급 반영. 설명과 그림만 바꿨고 코드는 그대로.
+- 제작자가 목록을 보고 고르기 위해 먼저 올린 것이라 게임 서버보다 앞서 있다. 카드가 더 바뀌면 같은 두 폴더를 다시 복사한다.
