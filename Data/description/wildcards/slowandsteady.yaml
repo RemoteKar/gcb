@@ -1,9 +1,9 @@
 id: slowandsteady
 
-index: 82
+index: 48
 
-tier: 골드
+tier: 실버
 
 name: 천천히, 꾸준히
 
-description: "&e추가 공격속도&f가 모두 &e1%&f마다 &6공격력 1&f로 바뀝니다\n&f공격력이 &630&f 증가합니다"
+description: "&e추가 공격속도&f가 모두 &e1%&f마다 &6공격력 0.75&f로 바뀝니다\n&f공격력이 &620&f 증가합니다"
