@@ -1,9 +1,9 @@
 id: ultimaterevolution
 
-index: 113
+index: 112
 
 tier: 프리즘
 
 name: 궁극기 대변혁
 
-description: "&f궁극기를 쓰면 재사용대기시간이 곧바로 초기화됩니다\n&7재사용대기시간: 75"
+description: "&f궁극기를 쓰면 재사용대기시간이 곧바로 초기화됩니다\n&7초기화된 궁극기는 1초 뒤부터 쓸 수 있습니다\n&7재사용대기시간: 75"

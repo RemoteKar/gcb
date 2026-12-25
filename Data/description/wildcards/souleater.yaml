@@ -1,9 +1,9 @@
 id: souleater
 
-index: 70
+index: 69
 
 tier: 골드
 
 name: 영혼의 포식자
 
-description: "&f적을 움직이지 못하게 만들 때마다 최대체력이 판 끝까지 &a30&f 증가합니다"
+description: "&f적을 움직이지 못하게 만들 때마다 최대체력이 판 끝까지 &a30&f 증가합니다\n&7같은 적에게는 0.5초마다"
