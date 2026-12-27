@@ -9,7 +9,6 @@ Game:
 Player:
   "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
     Character: 71
-    Core: "electrovision"
     Damage:
       Dealt: 7536.422956943512
       Taken: 3414.959892272949
@@ -28,7 +27,6 @@ Player:
     Ranking: 5
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 3
-    Core: "superstar"
     Damage:
       Taken: 766.9340267181396
       Dealt: 1858.9840698242188
@@ -45,7 +43,6 @@ Player:
     Ranking: 2
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 70
-    Core: "aquilahelmet"
     Damage:
       Dealt: 1815.9009094238281
       Taken: 1501.8499450683594
@@ -63,7 +60,6 @@ Player:
     Ranking: 12
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 30
-    Core: "quiver"
     Damage:
       Taken: 885.8000030517578
       Dealt: 180.0999755859375
@@ -79,7 +75,6 @@ Player:
     Ranking: 13
   "9937b375-a6cb-497d-a3c0-1395207ce7ed":
     Character: 81
-    Core: "quiver"
     Augment:
       "1": 18
       "2": 9
@@ -93,7 +88,6 @@ Player:
     Ranking: 10
   "8781013f-23e8-4036-bd0d-d9d6ebc6b039":
     Character: 18
-    Core: "luckydice"
     Damage:
       Taken: 1451.2000122070312
       Dealt: 772.0
@@ -109,7 +103,6 @@ Player:
     Ranking: 6
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 13
-    Core: "aquilahelmet"
     Damage:
       Taken: 4330.752321720123
       Dealt: 3369.159996032715
@@ -128,7 +121,6 @@ Player:
     Ranking: 4
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 80
-    Core: "uncoloredcube"
     Damage:
       Dealt: 4292.175537109375
       Taken: 1445.3249816894531
@@ -146,7 +138,6 @@ Player:
     Ranking: 7
   "7e401735-70fa-474b-97e7-1517b8346142":
     Character: 18
-    Core: "gearengine"
     Damage:
       Taken: 2510.5799713134766
       Dealt: 2361.972496032715
@@ -165,7 +156,6 @@ Player:
     Ranking: 3
   a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
     Character: 14
-    Core: "paimon"
     Damage:
       Dealt: 1939.6064071655273
       Taken: 4393.51655960083
@@ -184,7 +174,6 @@ Player:
     Ranking: 9
   "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
     Character: 13
-    Core: "netherreactorcore"
     Augment:
       "1": 10
       "2": 38
@@ -200,7 +189,6 @@ Player:
     Ranking: 11
   "88ab4f4b-bed0-45ac-a1ce-befcd67fd548":
     Character: 9
-    Core: "quiver"
     Augment:
       "1": 37
       "2": 13
@@ -219,7 +207,6 @@ Player:
     Ranking: 14
   "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
     Character: 8
-    Core: "gearengine"
     Damage:
       Dealt: 889.4379577636719
       Taken: 2178.2363510131836
@@ -237,7 +224,6 @@ Player:
     Ranking: 8
   c5651f7a-b562-42f8-b502-45cfe6c66bba:
     Character: 20
-    Core: "trailblazercan"
     Augment:
       "1": 17
       "2": 8

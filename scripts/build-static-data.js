@@ -1,6 +1,6 @@
 // 빌드 시 Data/ 를 읽어 클라이언트가 바로 fetch 하는 정적 JSON 을 client/data/ 에 만든다 (gitignore)
-//   names.json                  { characters: {id: 이름}, augments: {id: 이름}, cores: {key: 이름} }
-//   augments.json · wildcards.json   증강·와일드카드 설명 (목록·팝업) · cores.json  옛 기록의 코어 설명 (팝업)
+//   names.json                  { characters: {id: 이름}, augments: {id: 이름} }
+//   augments.json · wildcards.json   증강·와일드카드 설명 (목록·팝업)
 //   characters/{id}.json        스탯(정식 캐릭터 중 순위)·스킬 설명 + 데스매치 보정 + 기간별 실전 통계 + 성향 6축 + 많이 하는 유저
 //   weapons/{id}.json · titans.json · titans/{id}.json   스킬에서 이어지는 무기·타이탄 설명
 //   character-stats.json · augment-stats.json   기간별(recent60/recent200/all) 통계 표
@@ -58,10 +58,6 @@ function readDescriptions() {
         .filter(a => a.id != null && a.name)
         .map(a => ({ id: Number(a.id), name: text(a.name), description: text(a.description) }))
         .sort((a, b) => a.id - b.id);
-    const cores = yamlsIn(path.join(descriptionDir, 'cores')).map(x => x.data)
-        .filter(c => c.id != null && c.name)
-        .map(c => ({ id: String(c.id), index: Number(c.index) || 0, name: text(c.name), description: text(c.description) }))
-        .sort((a, b) => a.index - b.index);
     const wildcards = yamlsIn(path.join(descriptionDir, 'wildcards')).map(x => x.data)
         .filter(w => w.id != null && w.name)
         .map(w => ({ id: String(w.id), index: Number(w.index) || 0, tier: text(w.tier), name: text(w.name), description: text(w.description) }))
@@ -96,7 +92,7 @@ function readDescriptions() {
         return { id: Number(dir.slice(5)), name: text(name), stat, skills };
     }).filter(Boolean).sort((a, b) => a.id - b.id);
 
-    return { augments, cores, wildcards, weapons, titans, smartPistol: titanRoot.smartpistol || null, titanPassive: titanRoot['잭0-2'] || null, characters };
+    return { augments, wildcards, weapons, titans, smartPistol: titanRoot.smartpistol || null, titanPassive: titanRoot['잭0-2'] || null, characters };
 }
 
 // 데스매치 모드 캐릭터 보정 (Data/deathmatch_balance.yml = 게임 서버 표 사본) → id => { dealt, taken, haste }, 없으면 1/1/0
@@ -166,11 +162,10 @@ function aggregate(games) {
             slots++;
             for (const a of row.augments) if (a != null) add(bump(augments, a), row);
             if (!isStatCharacter(row.character)) continue;
-            const c = characters[row.character] || (characters[row.character] = { t: totals(), augments: {}, cores: {}, tiers: [0, 0, 0, 0, 0] });
+            const c = characters[row.character] || (characters[row.character] = { t: totals(), augments: {}, tiers: [0, 0, 0, 0, 0] });
             add(c.t, row);
             c.tiers[rankTier(row)]++;
             for (const a of row.augments) if (a != null) add(bump(c.augments, a), row);
-            if (row.core) add(bump(c.cores, row.core), row);
         }
     }
     const table = map => Object.entries(map).sort(byGames).map(([id, t]) => ({ id, ...summarize(t), pickRate: rate(t.games, slots) }));
@@ -196,7 +191,7 @@ function aggregateUsers(games) {
     const users = new Map();
     for (const game of games) {
         for (const row of game.rows) {
-            if (!users.has(row.uuid)) users.set(row.uuid, { t: totals(), games: [], characters: {}, augments: {}, cores: {}, nemesis: {}, prey: {}, mates: {} });
+            if (!users.has(row.uuid)) users.set(row.uuid, { t: totals(), games: [], characters: {}, augments: {}, nemesis: {}, prey: {}, mates: {} });
             const u = users.get(row.uuid);
             u.games.push({ game, row });
             for (const [killer, n] of Object.entries(row.killedBy)) {
@@ -212,7 +207,6 @@ function aggregateUsers(games) {
             add(u.t, row);
             add(bump(u.characters, row.character), row);
             for (const a of row.augments) if (a != null) add(bump(u.augments, a), row);
-            if (row.core) add(bump(u.cores, row.core), row);
         }
     }
     return users;
@@ -263,11 +257,9 @@ function main() {
     const names = {
         characters: Object.fromEntries(desc.characters.map(c => [c.id, c.name])),
         augments: Object.fromEntries(desc.augments.map(a => [a.id, a.name])),
-        cores: Object.fromEntries(desc.cores.map(c => [c.id, c.name])),
     };
     writeJson('names.json', names);
     writeJson('augments.json', desc.augments);
-    writeJson('cores.json', desc.cores);
     writeJson('wildcards.json', desc.wildcards);
     for (const [id, list] of Object.entries(desc.weapons)) writeJson(`weapons/${id}.json`, list);
     writeJson('titans.json', { titans: desc.titans.map(({ skills, weapon, ...t }) => t), smartPistol: desc.smartPistol });
@@ -293,7 +285,6 @@ function main() {
             ...set.characterStats[id][p],
             tiers: s.tiers,
             augments: pick(Object.entries(s.augments), 10, Number).map(a => ({ ...a, name: names.augments[a.id] || null })),
-            cores: pick(Object.entries(s.cores), 5, String).map(a => ({ ...a, name: names.cores[a.id] || null })),
         } : null;
     });
     for (const c of desc.characters) {
@@ -310,8 +301,8 @@ function main() {
 
     for (const g of games) {
         const rows = g.rows.slice().sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity)).map(row => {
-            const { uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, quit } = row;
-            return round({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, cards: cardNames(row), quit });
+            const { uuid, character, rank, kills, deaths, dealt, taken, heal, augments, quit } = row;
+            return round({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, cards: cardNames(row), quit });
         });
         writeJson(`games/${g.id}.json`, { id: g.id, mode: g.mode, players: g.rows[0].players, duration: g.duration, rows });
     }
@@ -331,7 +322,6 @@ function main() {
             style: styleOf(u),
             characters,
             augments: pick(Object.entries(u.augments), 6, Number),
-            cores: pick(Object.entries(u.cores), 4, String),
             people: { nemesis: top(u.nemesis, 3), prey: top(u.prey, 3), mates: top(u.mates, 3) },
         };
     };
@@ -345,7 +335,7 @@ function main() {
             games: u.games.slice().reverse().map(({ game, row }) => round({
                 id: game.id, mode: game.mode, players: row.players, duration: game.duration, character: row.character, rank: row.rank,
                 kills: row.kills, deaths: row.deaths, dealt: row.dealt, taken: row.taken, heal: row.heal,
-                augments: row.augments, core: row.core, cards: cardNames(row), quit: row.quit,
+                augments: row.augments, cards: cardNames(row), quit: row.quit,
             })),
         });
     }

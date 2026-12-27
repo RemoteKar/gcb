@@ -13,7 +13,6 @@ Player:
     Character: 0
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 79
-    Core: "unity"
     Damage:
       Dealt: 1440.7879943847656
       Taken: 3108.938539505005
@@ -29,7 +28,6 @@ Player:
     Ranking: 11
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 81
-    Core: "quiver"
     Damage:
       Dealt: 988.3172607421875
       Taken: 811.0
@@ -45,7 +43,6 @@ Player:
     Ranking: 12
   "7e401735-70fa-474b-97e7-1517b8346142":
     Character: 65
-    Core: "quiver"
     Damage:
       Dealt: 1888.3170795440674
       Taken: 1099.0
@@ -64,7 +61,6 @@ Player:
     Ranking: 9
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 81
-    Core: "quiver"
     Augment:
       "1": 35
       "2": 13
@@ -79,7 +75,6 @@ Player:
     Ranking: 5
   "8781013f-23e8-4036-bd0d-d9d6ebc6b039":
     Character: 10
-    Core: "superstar"
     Augment:
       "1": 40
       "2": 16
@@ -93,7 +88,6 @@ Player:
     Ranking: 2
   "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
     Character: 71
-    Core: "nexusemblem"
     Damage:
       Dealt: 5046.771778106689
       Taken: 6717.492790222168
@@ -112,7 +106,6 @@ Player:
     Ranking: 7
   f90c005c-47f5-4c34-b74a-802ffa21d728:
     Character: 79
-    Core: "earthengine"
     Heal:
       Taken: 2519.076904296875
     Damage:
@@ -130,7 +123,6 @@ Player:
     Ranking: 10
   c5651f7a-b562-42f8-b502-45cfe6c66bba:
     Character: 40
-    Core: "trailblazercan"
     Augment:
       "1": 40
       "2": 6
@@ -148,7 +140,6 @@ Player:
     Ranking: 8
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 80
-    Core: "uncoloredcube"
     Damage:
       Dealt: 5259.0353174209595
       Taken: 1585.0633850097656
@@ -166,7 +157,6 @@ Player:
     Ranking: 1
   c06269d5-bac7-4260-9194-cf28e5f6170d:
     Character: 81
-    Core: "quiver"
     Damage:
       Dealt: 2808.133804321289
       Taken: 1382.863510131836
@@ -186,7 +176,6 @@ Player:
     Ranking: 6
   "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152":
     Character: 78
-    Core: "gearengine"
     Damage:
       Taken: 1567.7116394042969
       Dealt: 5665.504985809326
@@ -205,7 +194,6 @@ Player:
     Ranking: 13
   "88ab4f4b-bed0-45ac-a1ce-befcd67fd548":
     Character: 62
-    Core: "electrovision"
     Damage:
       Taken: 1789.6650390625
       Dealt: 522.9599609375
@@ -224,7 +212,6 @@ Player:
     Ranking: 14
   "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
     Character: 25
-    Core: "aquilahelmet"
     Damage:
       Dealt: 7656.700428009033
       Taken: 6299.921123504639
@@ -243,7 +230,6 @@ Player:
     Ranking: 4
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 25
-    Core: "geovision"
     Damage:
       Taken: 4596.876281738281
       Dealt: 5031.485801696777

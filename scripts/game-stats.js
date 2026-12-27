@@ -19,7 +19,6 @@ function gameRows(content) {
         return {
             uuid: uuidOf(u),
             character: p.Character ?? null,
-            core: p.Core || null,
             augments: [1, 2, 3, 4].map(i => (typeof p.Augment?.[i] === 'number' ? p.Augment[i] : null)),
             wildcards: [1, 2, 3].map(i => p.Wildcard?.[i]).filter(Boolean),
             dealt: num(p.Damage?.Dealt),

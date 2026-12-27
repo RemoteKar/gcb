@@ -115,8 +115,7 @@ a.list-row:hover, button.list-row:hover { background: var(--surface-2); }
 .avatar { flex: none; border-radius: 6px; background: var(--surface-3); image-rendering: pixelated; }
 .avatar-xl { border-radius: 16px; }
 .portrait { flex: none; width: 36px; height: 36px; border-radius: var(--radius-sm); object-fit: cover; background: var(--surface-3); }
-.aug-icon, .core-icon { flex: none; width: 28px; height: 28px; border-radius: 6px; background: #1d1d1d; vertical-align: middle; }
-.core-icon { border-radius: 50%; }
+.aug-icon { flex: none; width: 28px; height: 28px; border-radius: 6px; background: #1d1d1d; vertical-align: middle; }
 .aug-icon.empty { opacity: .25; padding: 0; }
 .badge-img { height: 22px; width: auto; vertical-align: middle; }
 .badge-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
@@ -221,7 +220,7 @@ a[data-tip], button[data-tip], [data-tip] a, .entity [data-tip] { cursor: pointe
 .data-table .rank-cell { width: 40px; text-align: center; color: var(--faint); }
 .data-table tr.low-sample td { opacity: .45; }
 .entity { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; text-align: left; vertical-align: middle; }
-.entity .portrait, .entity .aug-icon, .entity .core-icon { width: 28px; height: 28px; }
+.entity .portrait, .entity .aug-icon { width: 28px; height: 28px; }
 a.entity:hover > span, button.entity:hover > span, .player-link:hover { color: var(--brand); }
 
 /* ---------------------------------------------------------------- 팝업 */
@@ -479,7 +478,7 @@ a.titan-card:hover { border-color: var(--brand); }
 .game-dmg span { display: flex; justify-content: space-between; gap: 8px; }
 .game-dmg i { color: var(--faint); font-style: normal; }
 .game-build { display: flex; align-items: center; gap: 3px; }
-.game-build .aug-icon, .game-build .core-icon { width: 24px; height: 24px; }
+.game-build .aug-icon { width: 24px; height: 24px; }
 .game-modal { width: min(1000px, 100%); }
 .game-modal-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; padding-right: 36px; }
 .game-modal-head h2 { margin: 0; font-size: 18px; }
@@ -494,7 +493,7 @@ a.titan-card:hover { border-color: var(--brand); }
 .dmg i { position: absolute; inset: 0 auto 0 0; background: rgba(247, 164, 0, 0.32); }
 .dmg b { position: relative; padding: 0 7px; font-size: 12px; line-height: 22px; }
 .build img { margin-right: 2px; }
-.build .aug-icon, .build .core-icon { width: 22px; height: 22px; }
+.build .aug-icon { width: 22px; height: 22px; }
 
 /* ---------------------------------------------------------------- 패치노트 (렌더러 규칙: pn-h 헤더+초상화 · pn-sh 볼드 · A -> B 강조) */
 .board { overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }

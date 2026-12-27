@@ -8,7 +8,6 @@ Game:
 Player:
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 44
-    Core: "primogem"
     Damage:
       Dealt: 4055.8372888565063
       Taken: 2844.3007769584656
@@ -28,7 +27,6 @@ Player:
     Ranking: 2
   "7e9f5e9b-5008-471f-98eb-807dd3e63b8f":
     Character: 28
-    Core: "superstar"
     Damage:
       Dealt: 3676.620017051697
       Taken: 3803.89604139328
@@ -49,7 +47,6 @@ Player:
     Ranking: 6
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 31
-    Core: "nexusemblem"
     Damage:
       Taken: 2910.350107192993
       Dealt: 2285.2699999809265
@@ -68,7 +65,6 @@ Player:
     Ranking: 5
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 13
-    Core: "aquilahelmet"
     Damage:
       Taken: 5207.819959163666
       Dealt: 3523.885987997055
@@ -89,7 +85,6 @@ Player:
     Ranking: 4
   "273809c6-04c9-4fc8-a67c-a345f4cf9a6e":
     Character: 63
-    Core: "patchworkheart"
     Damage:
       Taken: 6505.766969680786
       Dealt: 2089.600772380829
@@ -108,7 +103,6 @@ Player:
     Ranking: 3
   "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
     Character: 71
-    Core: "gearengine"
     Damage:
       Taken: 2343.9999980926514
       Dealt: 371.2799987792969
@@ -125,7 +119,6 @@ Player:
     Ranking: 9
   e4ddc237-07aa-493d-a89c-35b308e094d2:
     Character: 77
-    Core: "aquilahelmet"
     Damage:
       Dealt: 8993.719323158264
       Taken: 2513.150824069977
@@ -144,7 +137,6 @@ Player:
     Ranking: 7
   "839e3db7-eb5c-4935-9b32-81094431e3db":
     Character: 47
-    Core: "patchworkheart"
     Augment:
       "1": 39
       "2": 6
@@ -163,7 +155,6 @@ Player:
     Ranking: 8
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 32
-    Core: "primogem"
     Augment:
       "1": 16
       "2": 38

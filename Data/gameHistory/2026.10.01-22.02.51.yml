@@ -8,7 +8,6 @@ Game:
 Player:
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 26
-    Core: "gearengine"
     Damage:
       Taken: 2156.0488205432894
       Dealt: 4388.170378518103
@@ -27,7 +26,6 @@ Player:
     Ranking: 6
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 17
-    Core: "controlward"
     Heal:
       Taken: 916.0
     Damage:
@@ -46,7 +44,6 @@ Player:
     Ranking: 17
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 6
-    Core: "bangboo"
     Damage:
       Dealt: 1020.7050045967103
       Taken: 1409.4000263214111
@@ -64,7 +61,6 @@ Player:
     Ranking: 14
   "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
     Character: 6
-    Core: "aquilahelmet"
     Damage:
       Dealt: 2589.6430599212645
       Taken: 3056.0305250883102
@@ -82,7 +78,6 @@ Player:
     Ranking: 5
   a3aabde4-22bd-4b08-8876-b3312c439d80:
     Character: 6
-    Core: "aquilahelmet"
     Augment:
       "1": 34
       "2": 4
@@ -98,7 +93,6 @@ Player:
     Ranking: 16
   "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
     Character: 45
-    Core: "trailblazercan"
     Augment:
       "1": 34
       "2": 22
@@ -116,7 +110,6 @@ Player:
     Ranking: 1
   "88ab4f4b-bed0-45ac-a1ce-befcd67fd548":
     Character: 62
-    Core: "electrovision"
     Damage:
       Dealt: 4075.9408363342286
       Taken: 3962.9890040159207
@@ -137,7 +130,6 @@ Player:
     Ranking: 4
   "273809c6-04c9-4fc8-a67c-a345f4cf9a6e":
     Character: 29
-    Core: "nexusemblem"
     Damage:
       Taken: 2642.5853867530827
       Dealt: 4663.986089706421
@@ -155,7 +147,6 @@ Player:
     Ranking: 10
   "62ca1922-ab84-41ec-9966-31f032ef552b":
     Character: 57
-    Core: "bangboo"
     Augment:
       "1": 41
       "2": 42
@@ -174,7 +165,6 @@ Player:
     Ranking: 12
   f08eacb0-f8d2-4924-980c-40811346ec5e:
     Character: 23
-    Core: "electrovision"
     Augment:
       "1": 34
       "2": 22
@@ -194,7 +184,6 @@ Player:
     Ranking: 8
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 32
-    Core: "bangboo"
     Augment:
       "1": 40
       "2": 44
@@ -212,7 +201,6 @@ Player:
     Ranking: 7
   "990807eb-eba9-45ef-8681-e69604cef1c9":
     Character: 31
-    Core: "controlward"
     Damage:
       Dealt: 1784.5419690132123
       Taken: 3361.824623465538
@@ -231,7 +219,6 @@ Player:
     Ranking: 13
   "839e3db7-eb5c-4935-9b32-81094431e3db":
     Character: 1
-    Core: "danteclock"
     Heal:
       Taken: 839.8667434692385
     Augment:
@@ -247,7 +234,6 @@ Player:
     Ranking: 3
   "25cad6d4-a8e2-4330-93c1-1e07b1d42f5e":
     Character: 72
-    Core: "earthengine"
     Heal:
       Taken: 9495.724192371355
     Damage:
@@ -265,7 +251,6 @@ Player:
     Ranking: 2
   "9cb11ed6-16b6-4eb3-b2d7-79f5e224280e":
     Character: 68
-    Core: "beacon"
     Augment:
       "1": 17
       "2": 19
@@ -284,7 +269,6 @@ Player:
     Ranking: 15
   "7665b02a-c7dd-43dc-9e66-9979e5d85ced":
     Character: 77
-    Core: "bangboo"
     Damage:
       Taken: 3207.5173766613007
       Dealt: 3659.974959373474
@@ -302,7 +286,6 @@ Player:
     Ranking: 9
   f2c91c24-4054-4176-967f-c2c0ee4324c3:
     Character: 4
-    Core: "electrovision"
     Damage:
       Taken: 2369.5699392557135
       Dealt: 1354.072000360489

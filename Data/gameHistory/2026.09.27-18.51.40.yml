@@ -8,7 +8,6 @@ Game:
 Player:
   "8781013f-23e8-4036-bd0d-d9d6ebc6b039":
     Character: 62
-    Core: "gearengine"
     Damage:
       Dealt: 2132.0514945983887
       Taken: 2634.2565762996674
@@ -27,7 +26,6 @@ Player:
     Ranking: 12
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 2
-    Core: "primogem"
     Damage:
       Dealt: 4475.164248466492
       Taken: 789.100772857666
@@ -46,7 +44,6 @@ Player:
     Ranking: 1
   "7e9f5e9b-5008-471f-98eb-807dd3e63b8f":
     Character: 12
-    Core: "earthengine"
     Heal:
       Taken: 6317.31643676756
     Augment:
@@ -66,7 +63,6 @@ Player:
     Ranking: 6
   "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
     Character: 76
-    Core: "nexusemblem"
     Damage:
       Dealt: 2471.2117717266087
       Taken: 3344.4543845653534
@@ -87,7 +83,6 @@ Player:
     Ranking: 7
   "4080672b-c6b6-4a57-a73e-6da3dbefc536":
     Character: 45
-    Core: "patchworkheart"
     Damage:
       Dealt: 1754.6317949295044
       Taken: 7846.995500564575
@@ -106,7 +101,6 @@ Player:
     Ranking: 9
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 11
-    Core: "superstar"
     Augment:
       "1": 31
       "2": 3
@@ -124,7 +118,6 @@ Player:
     Ranking: 8
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 5
-    Core: "superstar"
     Damage:
       Dealt: 3516.938903093338
       Taken: 2681.99999332428
@@ -143,7 +136,6 @@ Player:
     Ranking: 15
   "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
     Character: 40
-    Core: "luckydice"
     Damage:
       Dealt: 3608.8067169189453
       Taken: 4409.0002138987165
@@ -164,7 +156,6 @@ Player:
     Ranking: 21
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 74
-    Core: "realengine"
     Damage:
       Taken: 1615.0007009506226
     death: 5
@@ -174,7 +165,6 @@ Player:
     Ranking: 22
   f69709e0-cfcb-4912-aba8-0d8aa3a48bba:
     Character: 5
-    Core: "realengine"
     Augment:
       "1": 18
       "2": 37
@@ -192,7 +182,6 @@ Player:
     Ranking: 17
   "58f5c168-dec6-43f5-b3b2-125ca01a7f10":
     Character: 55
-    Core: "netherreactorcore"
     Damage:
       Taken: 6793.581085205078
       Dealt: 5755.5971255302375
@@ -212,7 +201,6 @@ Player:
     Ranking: 13
   "839e3db7-eb5c-4935-9b32-81094431e3db":
     Character: 41
-    Core: "deepscope"
     Damage:
       Dealt: 4246.283671379089
       Taken: 1526.9124871492386
@@ -232,7 +220,6 @@ Player:
     Ranking: 14
   "6f224a83-28b4-4d6e-b30c-c7785865fac6":
     Character: 23
-    Core: "superstar"
     Damage:
       Taken: 4370.9698441028595
       Dealt: 3914.058525085449
@@ -254,7 +241,6 @@ Player:
     Ranking: 2
   "9ca058e6-6c29-42d9-989a-ac96d722385c":
     Character: 15
-    Core: "deepscope"
     Augment:
       "1": 31
       "2": 38
@@ -274,7 +260,6 @@ Player:
     Ranking: 4
   "990807eb-eba9-45ef-8681-e69604cef1c9":
     Character: 31
-    Core: "poro"
     Damage:
       Dealt: 3829.122026276588
       Taken: 4880.160449028015
@@ -294,7 +279,6 @@ Player:
     Ranking: 16
   "273809c6-04c9-4fc8-a67c-a345f4cf9a6e":
     Character: 71
-    Core: "nexusemblem"
     Damage:
       Dealt: 2700.2499980926514
       Taken: 5490.159215927124
@@ -315,7 +299,6 @@ Player:
     Ranking: 18
   cf0babab-1db6-4ed1-b3c7-4ae626b7565e:
     Character: 41
-    Core: "deepscope"
     Damage:
       Dealt: 3323.339365005493
       Taken: 2523.289989233017
@@ -336,7 +319,6 @@ Player:
     Ranking: 20
   "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
     Character: 8
-    Core: "gearengine"
     Damage:
       Taken: 8914.204584598541
       Dealt: 18355.771576046962
@@ -356,7 +338,6 @@ Player:
     Ranking: 3
   c4861133-0fe0-48e2-9d0e-9831f79c7a47:
     Character: 28
-    Core: "electrovision"
     Damage:
       Dealt: 4929.8190360903745
       Taken: 4664.684055447578
@@ -375,7 +356,6 @@ Player:
     Ranking: 10
   "7665b02a-c7dd-43dc-9e66-9979e5d85ced":
     Character: 77
-    Core: "bangboo"
     Damage:
       Taken: 5076.086510777473
       Dealt: 3272.7892484664917
@@ -395,7 +375,6 @@ Player:
     Ranking: 5
   c4967a2f-f9d4-4882-9ebc-92be79773de5:
     Character: 40
-    Core: "deepanchor"
     Damage:
       Taken: 3258.935548391939
       Dealt: 1480.5555596351624
@@ -413,7 +392,6 @@ Player:
     Ranking: 11
   "9937b375-a6cb-497d-a3c0-1395207ce7ed":
     Character: 75
-    Core: "aquilahelmet"
     Damage:
       Dealt: 2145.395291686058
       Taken: 3044.0001190975304

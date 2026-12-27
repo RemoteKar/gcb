@@ -11,7 +11,6 @@ Player:
     Character: 0
   "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1":
     Character: 73
-    Core: "uncoloredcube"
     Damage:
       Dealt: 105.60000610351562
       Taken: 1095.0
@@ -28,7 +27,6 @@ Player:
     Ranking: 15
   c06269d5-bac7-4260-9194-cf28e5f6170d:
     Character: 81
-    Core: "bangboo"
     Damage:
       Dealt: 215.199951171875
       Taken: 1229.9999980926514
@@ -44,7 +42,6 @@ Player:
     Ranking: 12
   "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152":
     Character: 78
-    Core: "bangboo"
     Damage:
       Taken: 1735.8956909179688
       Dealt: 6434.935894012451
@@ -62,7 +59,6 @@ Player:
     Ranking: 7
   "20eac87a-d09b-4c89-9bae-5454799945e4":
     Character: 23
-    Core: "aquilahelmet"
     Damage:
       Taken: 5494.400695800781
       Dealt: 4419.8100662231445
@@ -81,7 +77,6 @@ Player:
     Ranking: 2
   f2c91c24-4054-4176-967f-c2c0ee4324c3:
     Character: 9
-    Core: "quiver"
     Augment:
       "1": 37
       "2": null
@@ -97,7 +92,6 @@ Player:
     Ranking: 16
   c5651f7a-b562-42f8-b502-45cfe6c66bba:
     Character: 30
-    Core: "gearengine"
     Damage:
       Taken: 1288.0
       Dealt: 379.3440628051758
@@ -114,7 +108,6 @@ Player:
     Ranking: 9
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 79
-    Core: "unity"
     Damage:
       Dealt: 1489.7386169433594
       Taken: 4932.412971496582
@@ -134,7 +127,6 @@ Player:
     Ranking: 4
   "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
     Character: 31
-    Core: "uncoloredcube"
     Damage:
       Dealt: 3885.271905899048
       Taken: 5341.453254699707
@@ -154,7 +146,6 @@ Player:
     Ranking: 3
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 81
-    Core: "quiver"
     Damage:
       Dealt: 4802.592712879181
       Taken: 1906.7332763671875
@@ -172,7 +163,6 @@ Player:
     Ranking: 10
   "7e401735-70fa-474b-97e7-1517b8346142":
     Character: 65
-    Core: "gearengine"
     Damage:
       Taken: 1093.0
       Dealt: 2996.724962234497
@@ -191,7 +181,6 @@ Player:
     Ranking: 8
   "7e9f5e9b-5008-471f-98eb-807dd3e63b8f":
     Character: 28
-    Core: "quiver"
     Damage:
       Dealt: 942.0079956054688
       Taken: 1664.1466827392578
@@ -212,7 +201,6 @@ Player:
     Ranking: 14
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 25
-    Core: "geovision"
     Damage:
       Dealt: 9496.656127929688
       Taken: 4746.1298904418945
@@ -230,7 +218,6 @@ Player:
     Ranking: 1
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 81
-    Core: "quiver"
     Damage:
       Taken: 917.0
       Dealt: 800.149169921875
@@ -246,7 +233,6 @@ Player:
     Ranking: 6
   f90c005c-47f5-4c34-b74a-802ffa21d728:
     Character: 73
-    Core: "earthengine"
     Heal:
       Taken: 2841.000000000001
     Damage:
@@ -264,7 +250,6 @@ Player:
     Ranking: 11
   "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
     Character: 71
-    Core: "nexusemblem"
     Damage:
       Dealt: 4436.160003662109
       Taken: 4520.9093708992
@@ -282,7 +267,6 @@ Player:
     Ranking: 13
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 80
-    Core: "uncoloredcube"
     Damage:
       Dealt: 1234.1889724731445
       Taken: 1486.0

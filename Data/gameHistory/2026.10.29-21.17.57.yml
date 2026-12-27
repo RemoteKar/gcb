@@ -14,7 +14,6 @@ Player:
     Character: 0
   "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
     Character: 62
-    Core: "patchworkheart"
     Damage:
       Dealt: 4406.779373168945
       Taken: 6469.677871704102
@@ -33,7 +32,6 @@ Player:
     Ranking: 15
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 80
-    Core: "uncoloredcube"
     Damage:
       Dealt: 4453.894424438477
       Taken: 584.7000122070312
@@ -51,7 +49,6 @@ Player:
     Ranking: 1
   "15d1d98f-5412-419b-a3f3-2cf7a4022af7":
     Character: 9
-    Core: "electrovision"
     Augment:
       "1": 37
       "2": 28
@@ -70,7 +67,6 @@ Player:
     Ranking: 16
   a3aabde4-22bd-4b08-8876-b3312c439d80:
     Character: 55
-    Core: "patchworkheart"
     Damage:
       Dealt: 3607.754207611084
       Taken: 5612.550216674805
@@ -89,7 +85,6 @@ Player:
     Ranking: 5
   f90c005c-47f5-4c34-b74a-802ffa21d728:
     Character: 79
-    Core: "geovision"
     Damage:
       Dealt: 3149.4650535583496
       Taken: 4901.091384887695
@@ -108,7 +103,6 @@ Player:
     Ranking: 9
   af17ba71-3f80-48f9-a83b-c9e502ade2d8:
     Character: 67
-    Core: "paimon"
     Damage:
       Dealt: 4856.755035400391
       Taken: 2253.193723678589
@@ -126,7 +120,6 @@ Player:
     Ranking: 7
   ba5920e6-1c0f-4b3e-8dad-5fedc8bc14e8:
     Character: 45
-    Core: "unity"
     Damage:
       Taken: 2356.4000549316406
       Dealt: 2332.321563720703
@@ -142,7 +135,6 @@ Player:
     Ranking: 19
   ea9505a5-2b26-4095-b47b-fa5bbde711e7:
     Character: 80
-    Core: "deepscope"
     Augment:
       "1": 40
       "2": 44
@@ -162,7 +154,6 @@ Player:
     Ranking: 20
   "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
     Character: 52
-    Core: "trailblazercan"
     Damage:
       Taken: 2167.889938354492
       Dealt: 2210.260986328125
@@ -181,7 +172,6 @@ Player:
     Ranking: 17
   a42cb4b4-4087-41e8-905c-0ffdac078793:
     Character: 37
-    Core: "aquilahelmet"
     Augment:
       "1": 39
       "2": 40
@@ -197,7 +187,6 @@ Player:
     Ranking: 11
   f08eacb0-f8d2-4924-980c-40811346ec5e:
     Character: 6
-    Core: "bangboo"
     Damage:
       Dealt: 289.2200012207031
       Taken: 791.0
@@ -212,7 +201,6 @@ Player:
     Ranking: 10
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 70
-    Core: "geovision"
     Augment:
       "1": 42
       "2": 39
@@ -231,7 +219,6 @@ Player:
     Ranking: 3
   "839e3db7-eb5c-4935-9b32-81094431e3db":
     Character: 3
-    Core: "superstar"
     Damage:
       Dealt: 1674.0998649597168
       Taken: 1086.0599822998047
@@ -250,7 +237,6 @@ Player:
     Ranking: 14
   "5630b156-10cb-4f67-a355-e0af27f7a58d":
     Character: 47
-    Core: "uncoloredcube"
     Damage:
       Taken: 4477.087585449219
       Dealt: 894.3793888092041
@@ -270,7 +256,6 @@ Player:
     Ranking: 6
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 79
-    Core: "patchworkheart"
     Damage:
       Taken: 3755.759635925293
       Dealt: 1592.6700134277344
@@ -288,7 +273,6 @@ Player:
     Ranking: 18
   "7e401735-70fa-474b-97e7-1517b8346142":
     Character: 18
-    Core: "quiver"
     Damage:
       Taken: 2148.3568115234375
       Dealt: 4764.833137512207
@@ -307,7 +291,6 @@ Player:
     Ranking: 4
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 26
-    Core: "gearengine"
     Augment:
       "1": 17
       "2": 39
@@ -326,7 +309,6 @@ Player:
     Ranking: 13
   "56808607-a42b-4a31-ba6b-bb460c776703":
     Character: 39
-    Core: "uncoloredcube"
     Damage:
       Taken: 3675.2344994544983
       Dealt: 3603.118522644043
@@ -346,7 +328,6 @@ Player:
     Ranking: 12
   "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152":
     Character: 78
-    Core: "uncoloredcube"
     Augment:
       "1": 19
       "2": 17
@@ -365,7 +346,6 @@ Player:
     Ranking: 8
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 59
-    Core: "windupbomb"
     Damage:
       Dealt: 1983.4966735839844
       Taken: 1453.8599891662598

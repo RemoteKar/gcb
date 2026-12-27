@@ -8,7 +8,6 @@ Game:
 Player:
   "273809c6-04c9-4fc8-a67c-a345f4cf9a6e":
     Character: 29
-    Core: "netherreactorcore"
     Damage:
       Taken: 5299.4536591768265
       Dealt: 3822.3324480056763
@@ -31,7 +30,6 @@ Player:
     Ranking: 19
   f90c005c-47f5-4c34-b74a-802ffa21d728:
     Character: 37
-    Core: "netherreactorcore"
     Damage:
       Taken: 2933.6371282041073
       Dealt: 641.8000030517578
@@ -52,7 +50,6 @@ Player:
     Ranking: 8
   "990807eb-eba9-45ef-8681-e69604cef1c9":
     Character: 31
-    Core: "patchworkheart"
     Damage:
       Dealt: 8035.472055041784
       Taken: 9684.674234032631
@@ -73,7 +70,6 @@ Player:
     Ranking: 12
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 5
-    Core: "nexusemblem"
     Damage:
       Taken: 2981.6058327555656
       Dealt: 843.9179339170455
@@ -94,7 +90,6 @@ Player:
     Ranking: 7
   "42e30471-f805-47e1-b6ac-bde4bfc8085a":
     Character: 2
-    Core: "deepscope"
     Damage:
       Taken: 1824.1903352737427
       Dealt: 3897.626242446903
@@ -115,7 +110,6 @@ Player:
     Ranking: 18
   e8f18e2b-6285-46b3-8acc-b2aae7c4dd09:
     Character: 31
-    Core: "electrovision"
     Damage:
       Taken: 5037.26064491272
       Dealt: 4017.260387468325
@@ -136,7 +130,6 @@ Player:
     Ranking: 21
   "14d29942-39ad-4772-b94f-0b9e35a94af9":
     Character: 55
-    Core: "netherreactorcore"
     Augment:
       "1": 40
       "2": 38
@@ -158,7 +151,6 @@ Player:
     Ranking: 11
   f69709e0-cfcb-4912-aba8-0d8aa3a48bba:
     Character: 37
-    Core: "deepscope"
     Augment:
       "1": 14
       "2": 31
@@ -179,7 +171,6 @@ Player:
     Ranking: 6
   f2c91c24-4054-4176-967f-c2c0ee4324c3:
     Character: 64
-    Core: "gearengine"
     Damage:
       Dealt: 2687.9301019385457
       Taken: 3297.2728424072266
@@ -201,7 +192,6 @@ Player:
     Ranking: 5
   c4967a2f-f9d4-4882-9ebc-92be79773de5:
     Character: 24
-    Core: "deepscope"
     Damage:
       Dealt: 5595.793828010572
       Taken: 991.3118944168091
@@ -222,7 +212,6 @@ Player:
     Ranking: 14
   "839e3db7-eb5c-4935-9b32-81094431e3db":
     Character: 33
-    Core: "deepscope"
     Augment:
       "1": 14
       "2": 4
@@ -243,7 +232,6 @@ Player:
     Ranking: 16
   "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
     Character: 31
-    Core: "goldenbough"
     Damage:
       Taken: 4950.701290130615
       Dealt: 4660.238813018798
@@ -265,7 +253,6 @@ Player:
     Ranking: 26
   "8781013f-23e8-4036-bd0d-d9d6ebc6b039":
     Character: 63
-    Core: "aquilahelmet"
     Damage:
       Dealt: 3173.1831537842754
       Taken: 4816.828925609589
@@ -286,7 +273,6 @@ Player:
     Ranking: 13
   "2527216f-7556-46a4-8e55-8db2ed74d40b":
     Character: 45
-    Core: "unity"
     Augment:
       "1": 17
       "2": 42
@@ -306,7 +292,6 @@ Player:
     Ranking: 9
   "58f5c168-dec6-43f5-b3b2-125ca01a7f10":
     Character: 72
-    Core: "gearengine"
     Augment:
       "1": 17
       "2": 8
@@ -327,7 +312,6 @@ Player:
     Ranking: 20
   "9937b375-a6cb-497d-a3c0-1395207ce7ed":
     Character: 41
-    Core: "deepscope"
     Damage:
       Taken: 2219.6641231775284
       Dealt: 5537.016599178314
@@ -349,7 +333,6 @@ Player:
     Ranking: 24
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 13
-    Core: "netherreactorcore"
     Augment:
       "1": 36
       "2": 10
@@ -372,7 +355,6 @@ Player:
     Ranking: 17
   c4861133-0fe0-48e2-9d0e-9831f79c7a47:
     Character: 28
-    Core: "patchworkheart"
     Damage:
       Dealt: 6291.578515052794
       Taken: 6531.390741348267
@@ -393,7 +375,6 @@ Player:
     Ranking: 1
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 26
-    Core: "uncoloredcube"
     Damage:
       Dealt: 5960.90966646671
       Taken: 4570.185769915581
@@ -415,7 +396,6 @@ Player:
     Ranking: 22
   "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
     Character: 52
-    Core: "electrovision"
     Damage:
       Taken: 4854.841965019703
       Dealt: 9876.551187229157
@@ -438,7 +418,6 @@ Player:
     Ranking: 10
   c5651f7a-b562-42f8-b502-45cfe6c66bba:
     Character: 50
-    Core: "deepscope"
     Damage:
       Dealt: 2128.0099935531616
       Taken: 4665.282627105713
@@ -459,7 +438,6 @@ Player:
     Ranking: 25
   c06269d5-bac7-4260-9194-cf28e5f6170d:
     Character: 37
-    Core: "nexusemblem"
     Augment:
       "1": 16
       "2": 14
@@ -480,7 +458,6 @@ Player:
     Ranking: 15
   "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
     Character: 5
-    Core: "beacon"
     Damage:
       Dealt: 3973.5745782852173
       Taken: 4879.265102267265
@@ -502,7 +479,6 @@ Player:
     Ranking: 3
   "7e9f5e9b-5008-471f-98eb-807dd3e63b8f":
     Character: 12
-    Core: "earthengine"
     Heal:
       Taken: 3029.699999999996
     Damage:
@@ -521,7 +497,6 @@ Player:
     Ranking: 27
   cf0babab-1db6-4ed1-b3c7-4ae626b7565e:
     Character: 37
-    Core: "deepscope"
     Damage:
       Dealt: 9236.21562757492
       Taken: 4171.518693424761
@@ -543,7 +518,6 @@ Player:
     Ranking: 2
   b053b02f-33ef-487e-a7e0-88bda770e30d:
     Character: 13
-    Core: "poro"
     Damage:
       Taken: 7081.094585704794
       Dealt: 2547.5754561424255
@@ -564,12 +538,10 @@ Player:
     Ranking: 4
   "4080672b-c6b6-4a57-a73e-6da3dbefc536":
     Character: 33
-    Core: "deepscope"
     quit: true
     Ranking: 28
   fdf39b77-650f-4ad4-8ad4-271bf12e41d1:
     Character: 70
-    Core: "aquilahelmet"
     Damage:
       Dealt: 10208.965895175923
       Taken: 5207.9069402217865

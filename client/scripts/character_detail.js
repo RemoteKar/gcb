@@ -1,4 +1,4 @@
-// 캐릭터 상세: 스탯(정식 캐릭터 중 순위) · 데스매치 보정 · 실전 통계(모드·기간별 요약·순위 분포·자주 고른 증강/코어) · 성향 · 많이 하는 유저 · 스킬 · 댓글
+// 캐릭터 상세: 스탯(정식 캐릭터 중 순위) · 데스매치 보정 · 실전 통계(모드·기간별 요약·순위 분포·자주 고른 증강) · 성향 · 많이 하는 유저 · 스킬 · 댓글
 const { esc, json, mc, portrait, num, avatar, nicknames, nameOf, userHref, bindTabs, byMode, modeName, modeTabs, cardHead, tile, styleView, pager } = GCB;
 const $ = id => document.getElementById(id);
 const id = Number(location.pathname.split('/').pop());
@@ -48,8 +48,7 @@ function renderLive(c) {
                 ${tile('가한 피해', num(s.avgDamage), `받은 ${num(s.avgTaken)}`)}
             </div>
             ${tierBar(s)}
-            ${picks('자주 고른 증강', s.augments, x => `data-augment-id="${x.id}"`, x => `<img src="/Resource/augment/icon/${x.id}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/augment/icon/0.png'">`)}
-            ${picks('자주 쓴 코어', s.cores, x => `data-core-key="${esc(x.id)}"`, x => `<img src="/Resource/core/${esc(x.id)}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/core/0.png'">`)}`;
+            ${picks('자주 고른 증강', s.augments, x => `data-augment-id="${x.id}"`, x => `<img src="/Resource/augment/icon/${x.id}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='/Resource/augment/icon/0.png'">`)}`;
     };
     bindTabs($('live-mode-tabs'), m => { mode = m; show(); });
     p = bindTabs($('live-tabs'), next => { p = next; show(); });

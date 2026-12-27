@@ -101,11 +101,6 @@
     const augmentIcons = augments => (augments || []).map(id => (id != null
         ? `<img class="aug-icon" src="/Resource/augment/icon/${id}.png" alt="" data-augment-id="${id}" loading="lazy" onerror="this.onerror=null;this.src='/Resource/augment/icon/0.png'">`
         : '<img class="aug-icon empty" src="/Resource/augment/icon/level.png" alt="">')).join('');
-    const coreIcon = core => {
-        if (!core) return '';
-        const key = String(core).replace(/[^\w-]/g, '');
-        return `<img class="core-icon" src="/Resource/core/${key}.png" alt="" data-core-key="${key}" loading="lazy" onerror="this.onerror=null;this.src='/Resource/core/0.png'">`;
-    };
     // 와일드카드는 공용 그림 하나, 마우스를 올리면 이름만
     const cardsIcon = cards => (cards?.length ? `<img class="aug-icon" src="/Resource/wildcard/cards.png" alt="" data-tip="${esc(cards.join(' · '))}" loading="lazy">` : '');
 
@@ -218,5 +213,5 @@
         if (overlay && (e.target === overlay || e.target.closest('.modal-close'))) overlay.style.display = 'none';
     });
 
-    window.GCB = { esc, json, mc, isCreative, isOfficial, portrait, charName, strip, hyphen, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, modeName, byMode, modeTabs, modeTag, augmentIcons, coreIcon, cardsIcon, bindTabs, pager, cardHead, tile, styleView };
+    window.GCB = { esc, json, mc, isCreative, isOfficial, portrait, charName, strip, hyphen, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, modeName, byMode, modeTabs, modeTag, augmentIcons, cardsIcon, bindTabs, pager, cardHead, tile, styleView };
 })();

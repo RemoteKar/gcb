@@ -8,7 +8,6 @@ Game:
 Player:
   f2c91c24-4054-4176-967f-c2c0ee4324c3:
     Character: 22
-    Core: "realengine"
     Damage:
       Dealt: 4920.1688776016235
       Taken: 3145.2818088531494
@@ -28,7 +27,6 @@ Player:
     Ranking: 8
   "62ca1922-ab84-41ec-9966-31f032ef552b":
     Character: 41
-    Core: "deepscope"
     Damage:
       Taken: 3078.0000228881836
       Dealt: 2017.5000066757202
@@ -48,7 +46,6 @@ Player:
     Ranking: 15
   "7e9f5e9b-5008-471f-98eb-807dd3e63b8f":
     Character: 28
-    Core: "superstar"
     Damage:
       Taken: 4965.32630443573
       Dealt: 3535.0578989028927
@@ -68,7 +65,6 @@ Player:
     Ranking: 6
   "25cad6d4-a8e2-4330-93c1-1e07b1d42f5e":
     Character: 72
-    Core: "electrovision"
     Damage:
       Dealt: 4907.571536397933
       Taken: 3612.3502168655396
@@ -88,7 +84,6 @@ Player:
     Ranking: 11
   "839e3db7-eb5c-4935-9b32-81094431e3db":
     Character: 42
-    Core: "deepscope"
     Damage:
       Taken: 1686.8676662445068
       Dealt: 2070.0299682617188
@@ -104,7 +99,6 @@ Player:
     Ranking: 12
   bcb16c70-6973-4f79-9bbc-c278f6ceb75f:
     Character: 27
-    Core: "danteclock"
     Damage:
       Dealt: 1994.28453912735
       Taken: 5908.809873580933
@@ -124,7 +118,6 @@ Player:
     Ranking: 1
   "88ab4f4b-bed0-45ac-a1ce-befcd67fd548":
     Character: 62
-    Core: "aquilahelmet"
     Augment:
       "1": 17
       "2": 8
@@ -144,7 +137,6 @@ Player:
     Ranking: 7
   "990807eb-eba9-45ef-8681-e69604cef1c9":
     Character: 31
-    Core: "patchworkheart"
     Augment:
       "1": 40
       "2": 39
@@ -163,7 +155,6 @@ Player:
     Ranking: 10
   "9cb11ed6-16b6-4eb3-b2d7-79f5e224280e":
     Character: 76
-    Core: "deepscope"
     Damage:
       Dealt: 1370.4500045776367
       Taken: 2565.26602935791
@@ -182,7 +173,6 @@ Player:
     Ranking: 13
   f08eacb0-f8d2-4924-980c-40811346ec5e:
     Character: 12
-    Core: "gearengine"
     Augment:
       "1": 34
       "2": 17
@@ -202,7 +192,6 @@ Player:
     Ranking: 2
   "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
     Character: 6
-    Core: "aquilahelmet"
     Damage:
       Taken: 3093.355532884598
       Dealt: 4273.341470813752
@@ -221,7 +210,6 @@ Player:
     Ranking: 3
   a3aabde4-22bd-4b08-8876-b3312c439d80:
     Character: 50
-    Core: "bangboo"
     Damage:
       Dealt: 10850.48819313049
       Taken: 5845.787799835205
@@ -240,7 +228,6 @@ Player:
     Ranking: 5
   "829af0d3-0f33-404d-aa26-5e56117ac210":
     Character: 20
-    Core: "poro"
     Damage:
       Dealt: 3200.832543659207
       Taken: 5254.397464990616
@@ -260,7 +247,6 @@ Player:
     Ranking: 9
   "947f100b-c289-40e6-9425-4be0186c6824":
     Character: 13
-    Core: "beacon"
     Augment:
       "1": 24
       "2": 36
@@ -280,7 +266,6 @@ Player:
     Ranking: 14
   c4967a2f-f9d4-4882-9ebc-92be79773de5:
     Character: 46
-    Core: "superstar"
     Damage:
       Dealt: 7970.1219327807485
       Taken: 2608.2300543785095
