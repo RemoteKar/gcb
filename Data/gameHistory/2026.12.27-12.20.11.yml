@@ -1,0 +1,1647 @@
+---
+Game:
+  mode: "데스매치"
+  flags:
+    상호작용: "켜기"
+    와일드카드: "켜기"
+  version: "26.3"
+  joinedPlayers: "21887b5e-5490-49a7-96d4-92a8fd2c121c,8781013f-23e8-4036-bd0d-d9d6ebc6b039,3542a486-7ac6-4a1a-9263-df3282bb5f8f,9f0b8316-3011-44d2-9085-4d29b42b5fca,7005bd95-62f1-4ad2-8683-183c49b0c7f8,8ffaa638-94bd-4bd5-b352-675f4f39e80f,f69709e0-cfcb-4912-aba8-0d8aa3a48bba,7e401735-70fa-474b-97e7-1517b8346142,8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2,f7d81136-0070-4986-8bff-f515c5e21820,61e35f0e-0e50-496a-97f9-da50d46940cd,ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f,a321c5c9-0520-45c1-bef5-a8c085e60371,7665b02a-c7dd-43dc-9e66-9979e5d85ced,4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1,9937b375-a6cb-497d-a3c0-1395207ce7ed"
+  amountOfPlayers: 17
+  totalTime: 465
+  timeZone: "UTC+09:00"
+Player:
+  "21887b5e-5490-49a7-96d4-92a8fd2c121c":
+    Character: 76
+    WildcardOffer:
+      "1": "luckydice,mindtomatter,stats"
+      "2": "controlward,guiltypleasure,brutalizer"
+      "3": "outlawsgrit,deepanchor,souleater"
+    Wildcard:
+      "1": "mindtomatter"
+      "2": "brutalizer"
+      "3": "souleater"
+    Augment:
+      "1": 34
+      "2": 2
+      "3": 29
+      "4": 17
+    Damage:
+      Taken: 11066.998222351074
+      Dealt: 5217.834753036499
+      BaseAttack: 1535.5249290466309
+      Skill: 3241.788339614868
+    assist: 6
+    death: 5
+    deaths:
+      "1":
+        t: 37
+        skill: "와일드카드-불을 밝혀"
+        dmg: 8
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 5.9
+        hp: 281
+        near: 2
+        combat: 7.0
+      "2":
+        t: 106
+        skill: "리신1"
+        dmg: 121
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 1.1
+        hp: 331
+        near: 2
+        combat: 28.7
+      "3":
+        t: 244
+        skill: "에이스번4"
+        dmg: 463
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 4.6
+        hp: 195
+        near: 1
+        combat: 3.5
+      "4":
+        t: 310
+        skill: "리신1"
+        dmg: 86
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 13.9
+        hp: 650
+        near: 1
+        combat: 13.7
+      "5":
+        t: 433
+        skill: "엘렌3"
+        dmg: 261
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.0
+        hp: 365
+        near: 1
+        combat: 3.0
+    killedBy:
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 2
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Heal:
+      Taken: 2529.558265762329
+    kill: 5
+    Ranking: 11
+  "8781013f-23e8-4036-bd0d-d9d6ebc6b039":
+    Character: 66
+    WildcardOffer:
+      "1": "outpace,speeddemon,ultimaterecursion"
+      "2": "selfdestruct,controlward,brutalizer"
+      "3": "lightbringer,poro,tankengine"
+    Augment:
+      "1": 19
+      "2": 32
+      "3": 7
+      "4": 17
+    Damage:
+      Taken: 7353.98991394043
+      Dealt: 11058.199136734009
+      Skill: 9904.299364089966
+      BaseAttack: 277.60377502441406
+    death: 7
+    deaths:
+      "1":
+        t: 6
+        skill: "와일드카드-불을 밝혀"
+        dmg: 19
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 10.8
+        hp: 400
+        near: 1
+        combat: 2.6
+      "2":
+        t: 77
+        skill: "탈론0"
+        dmg: 14
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.1
+        hp: 1178
+        near: 1
+        combat: 3.2
+      "3":
+        t: 106
+        skill: "기본공격"
+        dmg: 5
+        by: "9f0b8316-3011-44d2-9085-4d29b42b5fca"
+        dist: 25.2
+        hp: 576
+        near: 1
+        combat: 7.2
+      "4":
+        t: 158
+        skill: "스모커1"
+        dmg: 71
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 0.9
+        hp: 291
+        near: 1
+        combat: 3.1
+      "5":
+        t: 187
+        skill: "웨펀마스터4"
+        dmg: 240
+        by: "7665b02a-c7dd-43dc-9e66-9979e5d85ced"
+        dist: 16.5
+        hp: 716
+        near: 1
+        combat: 2.4
+      "6":
+        t: 383
+        skill: "라이즈3"
+        dmg: 27
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 4.7
+        hp: 500
+        near: 1
+        combat: 3.3
+      "7":
+        t: 452
+        skill: "캬루1"
+        dmg: 689
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 74.8
+        hp: 1125
+        combat: 4.3
+    killedBy:
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "9f0b8316-3011-44d2-9085-4d29b42b5fca": 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "7665b02a-c7dd-43dc-9e66-9979e5d85ced": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    Wildcard:
+      "1": "outpace"
+      "2": "brutalizer"
+      "3": "poro"
+    Heal:
+      Taken: 2412.5
+    kill: 10
+    assist: 3
+    Ranking: 3
+  "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
+    Character: 44
+    WildcardOffer:
+      "1": "windbeneathblade,lightemup,primogem"
+      "2": "closein,slaparound,doublebuff"
+      "3": "outlawsgrit,geovision,slowandsteady"
+    Augment:
+      "1": 44
+      "2": 31
+      "3": 48
+      "4": 12
+    Wildcard:
+      "1": "primogem"
+      "2": "slaparound"
+      "3": "geovision"
+    Damage:
+      Dealt: 12474.110387384892
+      Skill: 12006.516789972782
+      Taken: 7383.650146484375
+      BaseAttack: 467.5935974121094
+    death: 7
+    deaths:
+      "1":
+        t: 26
+        skill: "엘렌1"
+        dmg: 140
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 8.9
+        hp: 831
+        near: 2
+        combat: 6.9
+      "2":
+        t: 73
+        skill: "스모커1"
+        dmg: 137
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 8.8
+        hp: 750
+        near: 2
+        combat: 14.4
+      "3":
+        t: 142
+        skill: "에이스번3"
+        dmg: 675
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 2.8
+        hp: 725
+        near: 2
+        combat: 3.4
+      "4":
+        t: 206
+        skill: "리신1"
+        dmg: 289
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 2.4
+        hp: 650
+        near: 2
+        combat: 5.5
+      "5":
+        t: 278
+        skill: "증강-경계"
+        dmg: 21
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 9.6
+        hp: 400
+        near: 1
+        combat: 4.8
+      "6":
+        t: 399
+        skill: "캬루2"
+        dmg: 423
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 40.6
+        hp: 1125
+        combat: 5.3
+      "7":
+        t: 457
+        skill: "증강-강철심장"
+        dmg: 135
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 0.6
+        hp: 575
+        near: 2
+        combat: 12.9
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+    Heal:
+      Taken: 2700.0
+    kill: 12
+    assist: 2
+    Ranking: 2
+  "9f0b8316-3011-44d2-9085-4d29b42b5fca":
+    Character: 74
+    WildcardOffer:
+      "1": "slaparound,recharge,oceansoul"
+      "2": "patchworkheart,escapade,escapeplan"
+      "3": "kineticfeeder,beacon,gearengine"
+    Wildcard:
+      "1": "recharge"
+      "2": "patchworkheart"
+      "3": "kineticfeeder"
+    Augment:
+      "1": 41
+      "2": 58
+      "3": 51
+      "4": 52
+    Damage:
+      Taken: 6241.054619586561
+      Dealt: 8592.802063390613
+      Skill: 2569.232372686267
+      BaseAttack: 3687.856078863144
+    Heal:
+      Taken: 3987.1887678736516
+    kill: 4
+    assist: 13
+    death: 5
+    deaths:
+      "1":
+        t: 149
+        skill: "기본공격"
+        dmg: 5
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 4.8
+        hp: 59
+        near: 1
+        combat: 7.3
+      "2":
+        t: 200
+        skill: "스페셜리스트1"
+        dmg: 130
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 25.8
+        hp: 900
+        near: 1
+        combat: 5.0
+      "3":
+        t: 329
+        skill: "와일드카드-고문자"
+        dmg: 10
+        by: "7665b02a-c7dd-43dc-9e66-9979e5d85ced"
+        dist: 1.4
+        hp: 825
+        near: 1
+        combat: 22.4
+      "4":
+        t: 399
+        skill: "기본공격"
+        dmg: 54
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 6.1
+        hp: 201
+        near: 1
+        combat: 33.9
+      "5":
+        t: 449
+        skill: "에이스번4"
+        dmg: 363
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 5.9
+        hp: 446
+        near: 1
+        combat: 10.8
+    killedBy:
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "7665b02a-c7dd-43dc-9e66-9979e5d85ced": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 1
+    Ranking: 10
+  "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
+    Character: 31
+    WildcardOffer:
+      "1": "mountainsoul,slaparound,mindtomatter"
+      "2": "homeguard,lichbrain,doublebuff"
+      "3": "redenvelope,beacon,withhaste"
+    Wildcard:
+      "1": "mindtomatter"
+      "2": "lichbrain"
+      "3": "redenvelope"
+    Augment:
+      "1": 27
+      "2": 50
+      "3": 40
+      "4": 41
+    Damage:
+      Taken: 11622.936793729663
+      Dealt: 12592.845420837402
+      Skill: 11325.89542388916
+      BaseAttack: 0.0
+    Heal:
+      Taken: 5576.5
+    kill: 12
+    death: 7
+    deaths:
+      "1":
+        t: 34
+        skill: "에이스번4"
+        dmg: 494
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 9.8
+        hp: 339
+        near: 1
+        combat: 0.0
+      "2":
+        t: 100
+        skill: "엘렌1"
+        dmg: 75
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 11.4
+        hp: 850
+        near: 1
+        combat: 22.5
+      "3":
+        t: 170
+        skill: "런처4"
+        dmg: 23
+        by: "a321c5c9-0520-45c1-bef5-a8c085e60371"
+        dist: 60.3
+        hp: 750
+        near: 2
+        combat: 2.6
+      "4":
+        t: 278
+        skill: "스모커1"
+        dmg: 68
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 6.5
+        hp: 394
+        near: 2
+        combat: 5.6
+      "5":
+        t: 331
+        skill: "에이스번3"
+        dmg: 397
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 3.4
+        hp: 529
+        near: 1
+        combat: 7.2
+      "6":
+        t: 375
+        skill: "마우가0"
+        dmg: 3
+        by: "9f0b8316-3011-44d2-9085-4d29b42b5fca"
+        dist: 21.5
+        hp: 384
+        near: 1
+        combat: 18.0
+      "7":
+        t: 427
+        skill: "증강-크라켄 학살자"
+        dmg: 71
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 9.8
+        hp: 400
+        near: 1
+        combat: 11.3
+    killedBy:
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 2
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      a321c5c9-0520-45c1-bef5-a8c085e60371: 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "9f0b8316-3011-44d2-9085-4d29b42b5fca": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    assist: 2
+    Ranking: 4
+  "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
+    Character: 19
+    WildcardOffer:
+      "1": "puristcaster,fortified,transmutegold"
+      "2": "bluntforce,closein,lonewarrior"
+      "3": "souleater,firebrand,undying"
+    Augment:
+      "1": 5
+      "2": 17
+      "3": 19
+      "4": 8
+    Damage:
+      Dealt: 9577.922719955444
+      BaseAttack: 1587.8484954833984
+      Taken: 11302.006909370422
+      Skill: 7990.074224472046
+    death: 10
+    deaths:
+      "1":
+        t: 4
+        skill: "롤랑1"
+        dmg: 10
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 8.7
+        hp: 747
+        near: 1
+        combat: 3.6
+      "2":
+        t: 112
+        skill: "탈론0"
+        dmg: 25
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 7.8
+        hp: 1260
+        near: 1
+        combat: 4.8
+      "3":
+        t: 160
+        skill: "롤랑2"
+        dmg: 101
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 1.7
+        hp: 695
+        near: 1
+        combat: 5.0
+      "4":
+        t: 198
+        skill: "스페셜리스트4"
+        dmg: 399
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 48.2
+        hp: 900
+        near: 2
+        combat: 9.6
+      "5":
+        t: 240
+        skill: "롤랑2"
+        dmg: 202
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 4.2
+        hp: 144
+        near: 1
+        combat: 5.1
+      "6":
+        t: 271
+        skill: "기본공격"
+        dmg: 24
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 10.7
+        hp: 337
+        near: 1
+        combat: 2.7
+      "7":
+        t: 301
+        skill: "캬루3"
+        dmg: 954
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 7.3
+        hp: 463
+        near: 2
+        combat: 1.3
+      "8":
+        t: 339
+        skill: "스모커1"
+        dmg: 130
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 1.4
+        hp: 703
+        near: 1
+        combat: 1.3
+      "9":
+        t: 385
+        skill: "탈론2"
+        dmg: 128
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 9.0
+        hp: 967
+        near: 2
+        combat: 4.9
+      "10":
+        t: 417
+        skill: "롤랑1"
+        dmg: 19
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 10.9
+        hp: 1233
+        near: 1
+        combat: 3.2
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 4
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+    Wildcard:
+      "1": "puristcaster"
+      "2": "closein"
+      "3": "undying"
+    Heal:
+      Taken: 3260.885184845419
+    assist: 9
+    kill: 5
+    Ranking: 12
+  f69709e0-cfcb-4912-aba8-0d8aa3a48bba:
+    Character: 82
+    WildcardOffer:
+      "1": "shadowrunner,mindtomatter,selfdestruct"
+      "2": "bombardier,doubletime,frostwraith"
+      "3": "perseverance,celestialbody,firebrand"
+    Augment:
+      "1": 40
+      "2": 6
+      "3": 26
+      "4": 59
+    Damage:
+      Taken: 28728.826904296875
+      Dealt: 6970.02650642395
+      BaseAttack: 376.89501190185547
+      Skill: 5510.4564208984375
+    Heal:
+      Taken: 9421.056600000004
+    Wildcard:
+      "1": "mindtomatter"
+      "2": "doubletime"
+      "3": "celestialbody"
+    kill: 5
+    death: 6
+    deaths:
+      "1":
+        t: 127
+        skill: "증강-경계"
+        dmg: 18
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 6.0
+        hp: 400
+        near: 2
+        combat: 14.3
+      "2":
+        t: 195
+        skill: "탈론0"
+        dmg: 29
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 5.6
+        hp: 1412
+        near: 3
+        combat: 9.4
+      "3":
+        t: 295
+        skill: "아처2caladborg"
+        dmg: 1424
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 121.0
+        hp: 650
+        near: 2
+        combat: 18.4
+      "4":
+        t: 362
+        skill: "스페셜리스트2"
+        dmg: 874
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 19.9
+        hp: 892
+        combat: 32.4
+      "5":
+        t: 411
+        skill: "증강-갈라진 하늘"
+        dmg: 45
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 0.2
+        hp: 557
+        near: 1
+        combat: 27.2
+      "6":
+        t: 462
+        skill: "롤랑2"
+        dmg: 509
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 7.0
+        hp: 1482
+        near: 1
+        combat: 1.3
+    killedBy:
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+    assist: 5
+    Ranking: 13
+  "7e401735-70fa-474b-97e7-1517b8346142":
+    Character: 33
+    WildcardOffer:
+      "1": "bluebarrier,craftsmanship,adapt"
+      "2": "transmutegold,brutalizer,puristcaster"
+      "3": "firebrand,souleater,aftershock"
+    Augment:
+      "1": 44
+      "2": 3
+      "3": 31
+      "4": 40
+    Wildcard:
+      "1": "adapt"
+      "2": "brutalizer"
+      "3": "aftershock"
+    Damage:
+      Dealt: 11945.103973388672
+      Skill: 11523.365921020508
+      Taken: 7494.549957275391
+      BaseAttack: 298.96803283691406
+    death: 7
+    deaths:
+      "1":
+        t: 53
+        skill: "에이스번1"
+        dmg: 245
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 2.5
+        hp: 133
+        near: 1
+        combat: 10.3
+      "2":
+        t: 100
+        skill: "라이즈3"
+        dmg: 43
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 3.2
+        hp: 263
+        near: 1
+        combat: 6.9
+      "3":
+        t: 136
+        skill: "롤랑2"
+        dmg: 217
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.5
+        hp: 1219
+        near: 1
+        combat: 3.7
+      "4":
+        t: 212
+        skill: "스모커1"
+        dmg: 180
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 3.5
+        hp: 528
+        near: 1
+        combat: 3.0
+      "5":
+        t: 304
+        skill: "스모커1"
+        dmg: 180
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 2.2
+        hp: 679
+        near: 1
+        combat: 6.0
+      "6":
+        t: 350
+        skill: "스모커1"
+        dmg: 180
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 2.8
+        hp: 679
+        near: 2
+        combat: 4.6
+      "7":
+        t: 415
+        skill: "롤랑5"
+        dmg: 458
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 7.1
+        hp: 846
+        near: 2
+        combat: 3.1
+    killedBy:
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 2
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 3
+    assist: 5
+    Heal:
+      Taken: 2493.75
+    kill: 11
+    Ranking: 1
+  "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152":
+    Character: 25
+    WildcardOffer:
+      "1": "bombardier,lonewarrior,puristcaster"
+      "2": "doublebuff,transmutegold,quickandsafe"
+      "3": "gearengine,geovision,rabblerousing"
+    Wildcard:
+      "1": "puristcaster"
+      "2": "doublebuff"
+      "3": "rabblerousing"
+    Augment:
+      "1": 56
+      "2": 55
+      "3": 53
+      "4": 43
+    Damage:
+      Dealt: 14953.583988189697
+      Skill: 11944.649669647217
+      BaseAttack: 2056.5561599731445
+      Taken: 9997.559371948242
+    Heal:
+      Taken: 9844.144606018064
+    kill: 10
+    assist: 8
+    death: 5
+    deaths:
+      "1":
+        t: 51
+        skill: "런처1"
+        dmg: 142
+        by: "a321c5c9-0520-45c1-bef5-a8c085e60371"
+        dist: 10.6
+        hp: 43
+        near: 1
+        combat: 1.5
+      "2":
+        t: 95
+        skill: "롤랑2"
+        dmg: 34
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 6.0
+        hp: 140
+        near: 2
+        combat: 18.3
+      "3":
+        t: 167
+        skill: "기본공격"
+        dmg: 129
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 2.6
+        hp: 650
+        near: 1
+        combat: 3.1
+      "4":
+        t: 350
+        skill: "캬루4"
+        dmg: 1124
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 0.4
+        hp: 0
+        combat: 22.8
+      "5":
+        t: 415
+        skill: "에이스번4"
+        dmg: 618
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 1.5
+        hp: 672
+        near: 1
+        combat: 13.3
+    killedBy:
+      a321c5c9-0520-45c1-bef5-a8c085e60371: 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 1
+    Ranking: 5
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 14
+    WildcardOffer:
+      "1": "repulsor,legday,mindtomatter"
+      "2": "closein,recharge,bluntforce"
+      "3": "gauntletstrike,getexcited,rabblerousing"
+    Wildcard:
+      "1": "mindtomatter"
+      "2": "bluntforce"
+      "3": "rabblerousing"
+    Augment:
+      "1": 8
+      "2": 26
+      "3": 41
+      "4": 22
+    Damage:
+      Dealt: 13886.510820388794
+      Skill: 11036.664073944092
+      Taken: 13145.888687133789
+      BaseAttack: 2173.2379207611084
+    Heal:
+      Taken: 6606.340121841429
+    kill: 8
+    assist: 9
+    death: 7
+    deaths:
+      "1":
+        t: 48
+        skill: "와일드카드-전부 다 무너뜨려"
+        dmg: 170
+        by: "a321c5c9-0520-45c1-bef5-a8c085e60371"
+        dist: 1.3
+        hp: 384
+        near: 2
+        combat: 14.4
+      "2":
+        t: 82
+        skill: "데스페라도2"
+        dmg: 18
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.5
+        hp: 655
+        near: 1
+        combat: 6.4
+      "3":
+        t: 147
+        skill: "롤랑2"
+        dmg: 96
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 3.2
+        hp: 983
+        near: 2
+        combat: 5.2
+      "4":
+        t: 201
+        skill: "스페셜리스트2"
+        dmg: 230
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 28.7
+        hp: 818
+        combat: 7.3
+      "5":
+        t: 253
+        skill: "장기에프3"
+        dmg: 180
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 1.3
+        hp: 1518
+        near: 1
+        combat: 20.7
+      "6":
+        t: 332
+        skill: "데스페라도3"
+        dmg: 58
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 2.3
+        hp: 160
+        near: 1
+        combat: 8.9
+      "7":
+        t: 392
+        skill: "스페셜리스트1"
+        dmg: 145
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 5.7
+        hp: 900
+        near: 2
+        combat: 11.8
+    killedBy:
+      a321c5c9-0520-45c1-bef5-a8c085e60371: 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 2
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 2
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+    Ranking: 8
+  f7d81136-0070-4986-8bff-f515c5e21820:
+    Character: 37
+    WildcardOffer:
+      "1": "uncoloredcube,legday,brutalizer"
+      "2": "mountainsoul,lichbrain,puristcaster"
+      "3": "ticklemonster,gearengine,deepanchor"
+    Augment:
+      "1": 16
+      "2": 27
+      "3": 38
+      "4": 19
+    Wildcard:
+      "1": "uncoloredcube"
+      "2": "lichbrain"
+      "3": "gearengine"
+    Damage:
+      Dealt: 10180.748306274414
+      Skill: 8107.5455322265625
+      Taken: 4625.9999923706055
+      BaseAttack: 47.59991455078125
+    assist: 5
+    death: 7
+    deaths:
+      "1":
+        t: 97
+        skill: "장기에프2"
+        dmg: 444
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 2.8
+        hp: 2514
+        near: 1
+        combat: 3.8
+      "2":
+        t: 232
+        skill: "증강-신비의 폭발"
+        dmg: 74
+        by: "a321c5c9-0520-45c1-bef5-a8c085e60371"
+        dist: 35.8
+        hp: 184
+        combat: 0.0
+      "3":
+        t: 297
+        skill: "리신3"
+        dmg: 232
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 2.3
+        hp: 650
+        near: 1
+        combat: 1.2
+      "4":
+        t: 368
+        skill: "데스페라도2"
+        dmg: 34
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.9
+        hp: 825
+        near: 1
+        combat: 2.3
+      "5":
+        t: 401
+        skill: "엘렌2"
+        dmg: 123
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.4
+        hp: 771
+        near: 1
+        combat: 2.5
+      "6":
+        t: 431
+        skill: "기본공격"
+        dmg: 8
+        by: "9f0b8316-3011-44d2-9085-4d29b42b5fca"
+        dist: 4.4
+        hp: 751
+        near: 1
+        combat: 4.2
+      "7":
+        t: 465
+        skill: "캬루1"
+        dmg: 1482
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 62.9
+        hp: 1125
+        combat: 0.0
+    killedBy:
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      a321c5c9-0520-45c1-bef5-a8c085e60371: 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "9f0b8316-3011-44d2-9085-4d29b42b5fca": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    Heal:
+      Taken: 325.0
+    kill: 2
+    Ranking: 16
+  "61e35f0e-0e50-496a-97f9-da50d46940cd":
+    Character: 30
+    WildcardOffer:
+      "1": "lightemup,transmutegold,mindtomatter"
+      "2": "legday,escapade,infernalsoul"
+      "3": "aquilahelmet,finalcitytransit,onehitwonder"
+    Wildcard:
+      "1": "lightemup"
+      "2": "escapade"
+      "3": "onehitwonder"
+    Augment:
+      "1": 13
+      "2": 28
+      "3": 37
+      "4": 51
+    Damage:
+      Dealt: 12189.754985785577
+      BaseAttack: 3844.6700419187546
+      Skill: 1190.3330688476562
+      Taken: 5048.879940032959
+    Heal:
+      Taken: 1000.0
+    kill: 7
+    death: 11
+    deaths:
+      "1":
+        t: 11
+        skill: "탈론0"
+        dmg: 19
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 14.5
+        hp: 771
+        near: 1
+        combat: 3.7
+      "2":
+        t: 43
+        skill: "엘렌1"
+        dmg: 109
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 8.4
+        hp: 84
+        near: 1
+        combat: 8.1
+      "3":
+        t: 66
+        skill: "에이스번4"
+        dmg: 631
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 4.0
+        hp: 340
+        near: 1
+        combat: 2.1
+      "4":
+        t: 177
+        skill: "라이즈1"
+        dmg: 45
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 8.2
+        hp: 727
+        near: 1
+        combat: 3.0
+      "5":
+        t: 196
+        skill: "증강-월식"
+        dmg: 57
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 1.5
+        hp: 650
+        near: 1
+        combat: 0.6
+      "6":
+        t: 238
+        skill: "데스페라도1"
+        dmg: 16
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.9
+        hp: 119
+        near: 1
+        combat: 2.9
+      "7":
+        t: 292
+        skill: "에이스번3"
+        dmg: 574
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 3.3
+        hp: 447
+        near: 1
+        combat: 0.0
+      "8":
+        t: 328
+        skill: "스모커1"
+        dmg: 65
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 1.5
+        hp: 615
+        near: 1
+        combat: 4.7
+      "9":
+        t: 353
+        skill: "스페셜리스트1"
+        dmg: 421
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 3.2
+        hp: 640
+        near: 2
+        combat: 1.7
+      "10":
+        t: 384
+        skill: "마우가0"
+        dmg: 5
+        by: "9f0b8316-3011-44d2-9085-4d29b42b5fca"
+        dist: 0.7
+        hp: 304
+        near: 1
+        combat: 9.0
+      "11":
+        t: 446
+        skill: "캬루1"
+        dmg: 896
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 53.0
+        hp: 1125
+        near: 1
+        combat: 1.3
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 2
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "9f0b8316-3011-44d2-9085-4d29b42b5fca": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    assist: 7
+    Ranking: 9
+  ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f:
+    Character: 20
+    WildcardOffer:
+      "1": "selfdestruct,transmutegold,frostwraith"
+      "2": "bombardier,frostwraith,guiltypleasure"
+      "3": "redenvelope,growthspurt,transmuteprism"
+    Augment:
+      "1": 26
+      "2": 59
+      "3": 22
+      "4": 19
+    Damage:
+      Dealt: 2558.5933980941772
+      BaseAttack: 1240.4204015731812
+      Taken: 11430.00048828125
+      Skill: 949.2289810180664
+    death: 5
+    deaths:
+      "1":
+        t: 36
+        skill: "웨펀마스터3"
+        dmg: 225
+        by: "7665b02a-c7dd-43dc-9e66-9979e5d85ced"
+        dist: 5.1
+        hp: 825
+        near: 2
+        combat: 11.8
+      "2":
+        t: 78
+        skill: "롤랑1"
+        dmg: 11
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 14.0
+        hp: 1230
+        near: 1
+        combat: 10.7
+      "3":
+        t: 122
+        skill: "스페셜리스트3"
+        dmg: 451
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 23.7
+        hp: 893
+        combat: 0.7
+      "4":
+        t: 153
+        skill: "엘렌2"
+        dmg: 123
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 5.5
+        hp: 705
+        near: 2
+        combat: 5.7
+      "5":
+        t: 185
+        skill: "와일드카드-고문자"
+        dmg: 119
+        by: "7665b02a-c7dd-43dc-9e66-9979e5d85ced"
+        dist: 12.3
+        hp: 396
+        near: 2
+        combat: 8.0
+    killedBy:
+      "7665b02a-c7dd-43dc-9e66-9979e5d85ced": 2
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Wildcard:
+      "1": "aftershock"
+      "2": "guiltypleasure"
+      "3": "danteclock"
+    assist: 7
+    Heal:
+      Taken: 3849.246997070315
+    Ranking: 17
+  a321c5c9-0520-45c1-bef5-a8c085e60371:
+    Character: 60
+    WildcardOffer:
+      "1": "transmutegold,bluebarrier,mountainsoul"
+      "2": "oceansoul,escapade,shadowrunner"
+      "3": "ticklemonster,nightstalking,bangboo"
+    Wildcard:
+      "1": "breakitalldown"
+      "2": "oceansoul"
+      "3": "bangboo"
+    Augment:
+      "1": 16
+      "2": 23
+      "3": 31
+      "4": 38
+    Damage:
+      Dealt: 4596.740081787109
+      Skill: 3315.1141777038574
+      Taken: 6455.796363830566
+      BaseAttack: 34.22401809692383
+    death: 6
+    deaths:
+      "1":
+        t: 17
+        skill: "롤랑2"
+        dmg: 77
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.0
+        hp: 388
+        near: 1
+        combat: 1.2
+      "2":
+        t: 93
+        skill: "기본공격"
+        dmg: 133
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 20.1
+        hp: 571
+        combat: 1.0
+      "3":
+        t: 184
+        skill: "탈론1"
+        dmg: 384
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 4.9
+        hp: 1083
+        near: 1
+        combat: 9.9
+      "4":
+        t: 236
+        skill: "스페셜리스트3"
+        dmg: 480
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 28.0
+        hp: 900
+        combat: 4.7
+      "5":
+        t: 284
+        skill: "기본공격"
+        dmg: 121
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 0.4
+        hp: 1628
+        near: 1
+        combat: 7.5
+      "6":
+        t: 330
+        skill: "엘렌4"
+        dmg: 19
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 3.5
+        hp: 850
+        near: 2
+        combat: 0.7
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    assist: 2
+    Heal:
+      Taken: 2697.5439937591555
+    kill: 5
+    Ranking: 15
+  "7665b02a-c7dd-43dc-9e66-9979e5d85ced":
+    Character: 39
+    WildcardOffer:
+      "1": "doubletime,tormentor,patchworkheart"
+      "2": "giftofthedrowned,bombardier,quickandsafe"
+      "3": "tankengine,windupbomb,ticklemonster"
+    Augment:
+      "1": 8
+      "2": 4
+      "3": 39
+      "4": 48
+    Damage:
+      Dealt: 9322.708428621292
+      Skill: 7407.445331573486
+      Taken: 9122.15704536438
+      BaseAttack: 92.64999389648438
+    Heal:
+      Taken: 4354.629107058048
+    kill: 5
+    death: 8
+    deaths:
+      "1":
+        t: 42
+        skill: "스모커1"
+        dmg: 77
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 21.6
+        hp: 750
+        near: 1
+        combat: 2.4
+      "2":
+        t: 91
+        skill: "라이즈3"
+        dmg: 24
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 7.3
+        hp: 122
+        near: 1
+        combat: 28.7
+      "3":
+        t: 120
+        skill: "엘렌2"
+        dmg: 71
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.0
+        hp: 427
+        near: 1
+        combat: 8.3
+      "4":
+        t: 198
+        skill: "스페셜리스트4"
+        dmg: 355
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 36.7
+        hp: 900
+        near: 3
+        combat: 9.9
+      "5":
+        t: 236
+        skill: "증강-강철심장"
+        dmg: 121
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 0.8
+        hp: 2360
+        near: 2
+        combat: 7.4
+      "6":
+        t: 306
+        skill: "리신4"
+        dmg: 905
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 11.3
+        hp: 477
+        near: 3
+        combat: 1.1
+      "7":
+        t: 350
+        skill: "캬루4"
+        dmg: 1040
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 1.7
+        hp: 0
+        near: 1
+        combat: 0.2
+      "8":
+        t: 413
+        skill: "캬루1"
+        dmg: 570
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 13.5
+        hp: 1096
+        near: 2
+        combat: 2.6
+    killedBy:
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+    Wildcard:
+      "1": "tormentor"
+      "2": "quickandsafe"
+      "3": "windupbomb"
+    assist: 12
+    Ranking: 14
+  "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1":
+    Character: 62
+    WildcardOffer:
+      "1": "quickandsafe,infernalsoul,windbeneathblade"
+      "2": "quickandsafe,homeguard,escapade"
+      "3": "arcaneprinciple,rabblerousing,lightbringer"
+    Augment:
+      "1": 50
+      "2": 33
+      "3": 32
+      "4": 7
+    Wildcard:
+      "1": "windbeneathblade"
+      "2": "escapade"
+      "3": "arcaneprinciple"
+    Damage:
+      Dealt: 9750.867309570312
+      Skill: 6510.460914611816
+      BaseAttack: 875.8263168334961
+      Taken: 7440.259963989258
+    death: 10
+    deaths:
+      "1":
+        t: 76
+        skill: "장기에프4"
+        dmg: 502
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 1.3
+        hp: 654
+        near: 1
+        combat: 9.4
+      "2":
+        t: 119
+        skill: "스페셜리스트2"
+        dmg: 426
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 12.9
+        hp: 900
+        near: 1
+        combat: 0.0
+      "3":
+        t: 171
+        skill: "증강-신비의 폭발"
+        dmg: 83
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 34.9
+        hp: 650
+        combat: 0.0
+      "4":
+        t: 208
+        skill: "캬루4"
+        dmg: 1275
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 10.8
+        hp: 858
+        near: 2
+        combat: 0.0
+      "5":
+        t: 229
+        skill: "롤랑1"
+        dmg: 22
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 10.7
+        hp: 377
+        near: 4
+        combat: 1.1
+      "6":
+        t: 270
+        skill: "웨펀마스터3"
+        dmg: 12
+        by: "7665b02a-c7dd-43dc-9e66-9979e5d85ced"
+        dist: 2.6
+        hp: 825
+        near: 2
+        combat: 1.9
+      "7":
+        t: 313
+        skill: "에이스번3"
+        dmg: 698
+        by: "8781013f-23e8-4036-bd0d-d9d6ebc6b039"
+        dist: 3.2
+        hp: 725
+        near: 1
+        combat: 8.1
+      "8":
+        t: 353
+        skill: "스페셜리스트1"
+        dmg: 616
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 2.6
+        hp: 415
+        near: 3
+        combat: 4.0
+      "9":
+        t: 387
+        skill: "캬루1"
+        dmg: 932
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 61.7
+        hp: 1125
+        combat: 0.0
+      "10":
+        t: 425
+        skill: "엘렌4"
+        dmg: 339
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.9
+        hp: 136
+        near: 1
+        combat: 3.9
+    killedBy:
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 2
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "7665b02a-c7dd-43dc-9e66-9979e5d85ced": 1
+      "8781013f-23e8-4036-bd0d-d9d6ebc6b039": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Heal:
+      Taken: 1746.2899992465973
+    kill: 9
+    assist: 1
+    Ranking: 6
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 68
+    WildcardOffer:
+      "1": "fortified,giftofthedrowned,brutalizer"
+      "2": "quickandsafe,doubletime,mountainsoul"
+      "3": "jeweledbracelet,redenvelope,deepscope"
+    Wildcard:
+      "1": "brutalizer"
+      "2": "quickandsafe"
+      "3": "jeweledbracelet"
+    Augment:
+      "1": 37
+      "2": 54
+      "3": 51
+      "4": 29
+    Damage:
+      Dealt: 9810.283499717712
+      Skill: 6340.902687072754
+      Taken: 7218.080459594727
+      BaseAttack: 1429.5119886398315
+    Heal:
+      Taken: 2512.5
+    kill: 9
+    assist: 9
+    death: 6
+    deaths:
+      "1":
+        t: 63
+        skill: "기본공격"
+        dmg: 24
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.7
+        hp: 203
+        near: 1
+        combat: 8.4
+      "2":
+        t: 173
+        skill: "와일드카드-전부 다 무너뜨려"
+        dmg: 101
+        by: "a321c5c9-0520-45c1-bef5-a8c085e60371"
+        dist: 36.9
+        hp: 750
+        combat: 4.4
+      "3":
+        t: 265
+        skill: "증강-강철심장"
+        dmg: 138
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 1.3
+        hp: 1828
+        near: 1
+        combat: 6.1
+      "4":
+        t: 308
+        skill: "리신3"
+        dmg: 204
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 6.1
+        hp: 643
+        near: 1
+        combat: 4.5
+      "5":
+        t: 351
+        skill: "증강-징수의 총"
+        dmg: 68
+        by: "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1"
+        dist: 2.9
+        hp: 314
+        near: 1
+        combat: 3.2
+      "6":
+        t: 445
+        skill: "캬루2"
+        dmg: 464
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 48.7
+        hp: 1125
+        near: 2
+        combat: 2.5
+    killedBy:
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      a321c5c9-0520-45c1-bef5-a8c085e60371: 1
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      "4d4bfb20-da9b-4f9a-adda-bc4c4e2e7be1": 2
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    Ranking: 7
+title: "데스매치"

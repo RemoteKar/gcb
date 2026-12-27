@@ -106,6 +106,8 @@
         const key = String(core).replace(/[^\w-]/g, '');
         return `<img class="core-icon" src="/Resource/core/${key}.png" alt="" data-core-key="${key}" loading="lazy" onerror="this.onerror=null;this.src='/Resource/core/0.png'">`;
     };
+    // 와일드카드는 공용 그림 하나, 마우스를 올리면 이름만
+    const cardsIcon = cards => (cards?.length ? `<img class="aug-icon" src="/Resource/wildcard/cards.png" alt="" data-tip="${esc(cards.join(' · '))}" loading="lazy">` : '');
 
     // 기간 탭 (button[data-period]) → cb(period), 처음 활성 탭을 돌려줌
     function bindTabs(el, cb) {
@@ -216,5 +218,5 @@
         if (overlay && (e.target === overlay || e.target.closest('.modal-close'))) overlay.style.display = 'none';
     });
 
-    window.GCB = { esc, json, mc, isCreative, isOfficial, portrait, charName, strip, hyphen, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, modeName, byMode, modeTabs, modeTag, augmentIcons, coreIcon, bindTabs, pager, cardHead, tile, styleView };
+    window.GCB = { esc, json, mc, isCreative, isOfficial, portrait, charName, strip, hyphen, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, modeName, byMode, modeTabs, modeTag, augmentIcons, coreIcon, cardsIcon, bindTabs, pager, cardHead, tile, styleView };
 })();

@@ -1,0 +1,1384 @@
+---
+Game:
+  mode: "데스매치"
+  flags:
+    상호작용: "켜기"
+    와일드카드: "켜기"
+  version: "26.3"
+  joinedPlayers: "172713f0-7e87-46a9-8d3e-d2d942b71d6b,9937b375-a6cb-497d-a3c0-1395207ce7ed,f9784fc5-2626-4028-b920-0cbda4e206cb,f69709e0-cfcb-4912-aba8-0d8aa3a48bba,829af0d3-0f33-404d-aa26-5e56117ac210,61e35f0e-0e50-496a-97f9-da50d46940cd,ff7eea17-4eb2-4a7c-b7de-fe79b1ddf5ad,7005bd95-62f1-4ad2-8683-183c49b0c7f8,ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f,f7d81136-0070-4986-8bff-f515c5e21820,1c7d6ee0-eca8-4347-929b-ad7abfe220eb,9f0b8316-3011-44d2-9085-4d29b42b5fca,c4967a2f-f9d4-4882-9ebc-92be79773de5,7e401735-70fa-474b-97e7-1517b8346142,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2,3542a486-7ac6-4a1a-9263-df3282bb5f8f,c4f5f041-1617-43ce-8b9b-49bfd3b6a2d0,8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+  amountOfPlayers: 18
+  totalTime: 467
+  timeZone: "UTC+09:00"
+Player:
+  "172713f0-7e87-46a9-8d3e-d2d942b71d6b":
+    Character: 13
+    WildcardOffer:
+      "1": "wickedness,lightbringer,proteinshake"
+    Wildcard:
+      "1": "wickedness"
+    Augment:
+      "1": 53
+      "2": 50
+      "3": 15
+      "4": 33
+    Damage:
+      Taken: 1089.8555297851562
+      Dealt: 702.7200012207031
+      Skill: 550.0
+      BaseAttack: 71.0
+    Heal:
+      Taken: 169.85550842285156
+    death: 1
+    deaths:
+      "1":
+        t: 33
+        skill: "죠타로4"
+        dmg: 343
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 4.0
+        hp: 237
+        near: 1
+        combat: 3.9
+    killedBy:
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+    quit: true
+    Ranking: 18
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 82
+    WildcardOffer:
+      "1": "withhaste,growthspurt,warlockjuicebox"
+      "2": "souleater,tankengine,celestialbody"
+      "3": "poro,outlawsgrit,deepscope"
+    Wildcard:
+      "1": "growthspurt"
+      "2": "tankengine"
+      "3": "poro"
+    Augment:
+      "1": 26
+      "2": 6
+      "3": 57
+      "4": 59
+    Damage:
+      Taken: 30638.5
+      Dealt: 8694.474822998047
+      BaseAttack: 972.6797332763672
+      Skill: 5273.782669067383
+    Heal:
+      Taken: 18822.51528
+    assist: 7
+    death: 5
+    deaths:
+      "1":
+        t: 69
+        skill: "폴피닉스1"
+        dmg: 304
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.4
+        hp: 990
+        near: 1
+        combat: 17.4
+      "2":
+        t: 107
+        skill: "증강-크라켄 학살자"
+        dmg: 11
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 1.3
+        hp: 844
+        near: 1
+        combat: 18.3
+      "3":
+        t: 222
+        skill: "와일드카드-장갑 충격"
+        dmg: 187
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 5.8
+        hp: 485
+        near: 2
+        combat: 5.0
+      "4":
+        t: 369
+        skill: "와일드카드-전부 다 무너뜨려"
+        dmg: 735
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 18.0
+        hp: 650
+        near: 2
+        combat: 11.0
+      "5":
+        t: 451
+        skill: "기본공격"
+        dmg: 325
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 13.0
+        hp: 600
+        near: 1
+        combat: 43.0
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    kill: 7
+    Ranking: 4
+  f9784fc5-2626-4028-b920-0cbda4e206cb:
+    Character: 36
+    WildcardOffer:
+      "1": "arcaneprinciple,wickedness,redenvelope"
+    Wildcard:
+      "1": "redenvelope"
+    Augment:
+      "1": 3
+      "2": 12
+      "3": 22
+      "4": 34
+    Damage:
+      Taken: 975.0
+      Dealt: 269.909912109375
+      BaseAttack: 84.489990234375
+      Skill: 185.419921875
+    death: 1
+    deaths:
+      "1":
+        t: 43
+        skill: "기본공격"
+        dmg: 500
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 41.0
+        hp: 600
+        combat: 1.4
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    quit: true
+    Ranking: 17
+  f69709e0-cfcb-4912-aba8-0d8aa3a48bba:
+    Character: 45
+    WildcardOffer:
+      "1": "undying,deepscope,hedgehog"
+      "2": "poro,gauntletstrike,perseverance"
+      "3": "getexcited,rabblerousing,bangboo"
+    Augment:
+      "1": 26
+      "2": 57
+      "3": 58
+      "4": 59
+    Wildcard:
+      "1": "hedgehog"
+      "2": "gauntletstrike"
+      "3": "rabblerousing"
+    Damage:
+      Dealt: 12474.539840698242
+      Skill: 5010.849784851074
+      BaseAttack: 1595.9194412231445
+      Taken: 19073.434436798096
+    Heal:
+      Taken: 9695.756500000007
+    kill: 8
+    assist: 15
+    death: 4
+    deaths:
+      "1":
+        t: 69
+        skill: "carsmg"
+        dmg: 11
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 12.0
+        hp: 650
+        near: 2
+        combat: 17.7
+      "2":
+        t: 326
+        skill: "와일드카드-전부 다 무너뜨려"
+        dmg: 399
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 12.2
+        hp: 650
+        near: 1
+        combat: 36.7
+      "3":
+        t: 390
+        skill: "carsmg"
+        dmg: 41
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 9.7
+        hp: 650
+        near: 1
+        combat: 4.5
+      "4":
+        t: 446
+        skill: "기본공격"
+        dmg: 255
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 25.7
+        hp: 600
+        near: 1
+        combat: 22.5
+    killedBy:
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 3
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    Ranking: 7
+  "829af0d3-0f33-404d-aa26-5e56117ac210":
+    Character: 32
+    WildcardOffer:
+      "1": "geovision,onehitwonder,deepscope"
+      "2": "proteinshake,tankengine,arcaneprinciple"
+      "3": "transmuteprism,proteinshake,warlockjuicebox"
+    Wildcard:
+      "1": "onehitwonder"
+      "2": "arcaneprinciple"
+      "3": "electrovision"
+    Augment:
+      "1": 38
+      "2": 32
+      "3": 3
+      "4": 46
+    Damage:
+      Dealt: 10749.898530960083
+      Skill: 7275.011171340942
+      Taken: 4842.0
+    assist: 3
+    Heal:
+      Taken: 660.0
+    kill: 7
+    death: 11
+    deaths:
+      "1":
+        t: 96
+        skill: "기본공격"
+        dmg: 749
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 1.2
+        hp: 309
+        near: 1
+        combat: 0.0
+      "2":
+        t: 149
+        skill: "와일드카드-방부"
+        dmg: 55
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 2.1
+        hp: 66
+        near: 3
+        combat: 3.3
+      "3":
+        t: 171
+        skill: "크산테0"
+        dmg: 20
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 2.6
+        hp: 1270
+        near: 1
+        combat: 2.5
+      "4":
+        t: 205
+        skill: "기본공격"
+        dmg: 749
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 3.1
+        hp: 200
+        near: 1
+        combat: 0.0
+      "5":
+        t: 227
+        skill: "아처2hrunting"
+        dmg: 77
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 34.1
+        hp: 380
+        near: 2
+        combat: 1.3
+      "6":
+        t: 280
+        skill: "발리스틱3"
+        dmg: 240
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 79.8
+        hp: 650
+        combat: 0.0
+      "7":
+        t: 314
+        skill: "증강-강철심장"
+        dmg: 251
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.6
+        hp: 2985
+        near: 2
+        combat: 1.6
+      "8":
+        t: 357
+        skill: "기본공격"
+        dmg: 487
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 37.2
+        hp: 600
+        combat: 0.0
+      "9":
+        t: 382
+        skill: "아처2hrunting"
+        dmg: 88
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 62.4
+        hp: 393
+        combat: 0.5
+      "10":
+        t: 414
+        skill: "carsmg"
+        dmg: 68
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 18.1
+        hp: 650
+        combat: 0.3
+      "11":
+        t: 467
+        skill: "발리스틱3"
+        dmg: 495
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 74.2
+        hp: 650
+        near: 1
+        combat: 7.4
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 3
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      f7d81136-0070-4986-8bff-f515c5e21820: 2
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 3
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Ranking: 6
+  "61e35f0e-0e50-496a-97f9-da50d46940cd":
+    Character: 40
+    WildcardOffer:
+      "1": "undying,beacon,finalcitytransit"
+      "2": "redenvelope,celestialbody,windupbomb"
+      "3": "transmuteprism,phantomweapon,tankengine"
+    Wildcard:
+      "1": "finalcitytransit"
+      "2": "celestialbody"
+      "3": "tankengine"
+    Augment:
+      "1": 26
+      "2": 6
+      "3": 59
+      "4": 40
+    Damage:
+      Taken: 23540.282077789307
+      Dealt: 5099.476467132568
+      BaseAttack: 434.630126953125
+      Skill: 2342.8899726867676
+    Heal:
+      Taken: 22433.94196799997
+    death: 5
+    deaths:
+      "1":
+        t: 57
+        skill: "기본공격"
+        dmg: 231
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 13.7
+        hp: 83
+        near: 3
+        combat: 5.3
+      "2":
+        t: 120
+        skill: "폴피닉스1"
+        dmg: 744
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 6.4
+        hp: 786
+        near: 1
+        combat: 0.0
+      "3":
+        t: 160
+        skill: "기본공격"
+        dmg: 387
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 17.7
+        hp: 316
+        near: 1
+        combat: 16.7
+      "4":
+        t: 210
+        skill: "기본공격"
+        dmg: 32
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 7.1
+        hp: 200
+        near: 1
+        combat: 11.6
+      "5":
+        t: 317
+        skill: "와일드카드-장갑 충격"
+        dmg: 67
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 3.3
+        hp: 1688
+        near: 2
+        combat: 10.3
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 3
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+    kill: 5
+    assist: 7
+    Ranking: 5
+  ff7eea17-4eb2-4a7c-b7de-fe79b1ddf5ad:
+    Character: 18
+    WildcardOffer:
+      "1": "celestialbody,transmuteprism,hedgehog"
+      "2": "outlawsgrit,firebrand,onehitwonder"
+      "3": "bangboo,poro,undying"
+    Wildcard:
+      "1": "ultimaterevolution"
+      "2": "firebrand"
+      "3": "undying"
+    Augment:
+      "1": 37
+      "2": 56
+      "3": 36
+      "4": 60
+    Damage:
+      Taken: 4126.569732666016
+      Dealt: 3794.9006958007812
+      Skill: 1897.8607788085938
+      BaseAttack: 137.090087890625
+    death: 5
+    deaths:
+      "1":
+        t: 135
+        skill: "아처1"
+        dmg: 229
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 7.2
+        hp: 209
+        near: 1
+        combat: 7.2
+      "2":
+        t: 195
+        skill: "아처2hrunting"
+        dmg: 54
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 63.8
+        hp: 500
+        combat: 1.1
+      "3":
+        t: 226
+        skill: "grenadethermite"
+        dmg: 47
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 8.4
+        hp: 650
+        near: 1
+        combat: 13.0
+      "4":
+        t: 269
+        skill: "와일드카드-고슴도치"
+        dmg: 91
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 1.4
+        hp: 629
+        near: 1
+        combat: 8.7
+      "5":
+        t: 342
+        skill: "grenadearcstar"
+        dmg: 354
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 20.4
+        hp: 650
+        near: 1
+        combat: 1.6
+    killedBy:
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 2
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+    Heal:
+      Taken: 218.56966016103422
+    quit: true
+    Ranking: 15
+  "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
+    Character: 13
+    WildcardOffer:
+      "1": "gauntletstrike,celestialbody,geovision"
+      "2": "slowandsteady,rabblerousing,geovision"
+      "3": "deepanchor,nightstalking,aquilahelmet"
+    Wildcard:
+      "1": "gauntletstrike"
+      "2": "slowandsteady"
+      "3": "aquilahelmet"
+    Augment:
+      "1": 29
+      "2": 2
+      "3": 15
+      "4": 42
+    Damage:
+      Dealt: 22264.114391326904
+      Skill: 12937.173950195312
+      Taken: 5386.104522705078
+      BaseAttack: 1543.8399810791016
+    Heal:
+      Taken: 3465.0
+    kill: 14
+    death: 3
+    deaths:
+      "1":
+        t: 169
+        skill: "증강-신비의 폭발"
+        dmg: 67
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 2.0
+        hp: 224
+        near: 2
+        combat: 7.4
+      "2":
+        t: 227
+        skill: "소닉1"
+        dmg: 61
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 2.8
+        hp: 178
+        near: 3
+        combat: 10.9
+      "3":
+        t: 317
+        skill: "와일드카드-최후의 도시 대중교통"
+        dmg: 444
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 2.7
+        hp: 0
+        near: 1
+        combat: 7.3
+    killedBy:
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 2
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    assist: 5
+    Ranking: 3
+  ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f:
+    Character: 10
+    WildcardOffer:
+      "1": "aftershock,finalcitytransit,steelyourheart"
+      "2": "finalcitytransit,growthspurt,redenvelope"
+      "3": "wickedness,windupbomb,rabblerousing"
+    Wildcard:
+      "1": "steelyourheart"
+      "2": "redenvelope"
+      "3": "rabblerousing"
+    Augment:
+      "1": 26
+      "2": 4
+      "3": 19
+      "4": 12
+    Damage:
+      Dealt: 1728.7198638916016
+      Skill: 1672.9598541259766
+      Taken: 7725.783752441406
+      BaseAttack: 34.1600341796875
+    death: 6
+    deaths:
+      "1":
+        t: 40
+        skill: "증강-강철심장"
+        dmg: 142
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 1.2
+        hp: 1495
+        near: 1
+        combat: 0.8
+      "2":
+        t: 76
+        skill: "발리스틱3"
+        dmg: 218
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 56.5
+        hp: 650
+        combat: 12.5
+      "3":
+        t: 103
+        skill: "가렌3"
+        dmg: 38
+        by: "9f0b8316-3011-44d2-9085-4d29b42b5fca"
+        dist: 4.1
+        hp: 128
+        near: 1
+        combat: 0.9
+      "4":
+        t: 253
+        skill: "와일드카드-번개의 신의 눈"
+        dmg: 265
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 1.4
+        hp: 400
+        near: 1
+        combat: 0.6
+      "5":
+        t: 379
+        skill: "기본공격"
+        dmg: 519
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 0.8
+        hp: 1452
+        near: 1
+        combat: 4.0
+      "6":
+        t: 437
+        skill: "와일드카드-방부"
+        dmg: 65
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 17.4
+        hp: 153
+        combat: 5.8
+    killedBy:
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 2
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+      "9f0b8316-3011-44d2-9085-4d29b42b5fca": 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+    assist: 6
+    Heal:
+      Taken: 4597.700999999998
+    kill: 1
+    Ranking: 12
+  f7d81136-0070-4986-8bff-f515c5e21820:
+    Character: 37
+    WildcardOffer:
+      "1": "bangboo,hedgehog,deepscope"
+      "2": "tankengine,celestialbody,deepanchor"
+      "3": "growthspurt,slowandsteady,poro"
+    Augment:
+      "1": 38
+      "2": 16
+      "3": 50
+      "4": 27
+    Wildcard:
+      "1": "deepscope"
+      "2": "deepanchor"
+      "3": "slowandsteady"
+    Damage:
+      Dealt: 8390.370574951172
+      Skill: 5278.0709228515625
+      Taken: 1869.514892578125
+    Heal:
+      Taken: 625.0
+    kill: 5
+    death: 3
+    deaths:
+      "1":
+        t: 99
+        skill: "carsmg"
+        dmg: 36
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 142.9
+        hp: 650
+        combat: 4.1
+      "2":
+        t: 249
+        skill: "기본공격"
+        dmg: 73
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 65.2
+        hp: 600
+        combat: 5.4
+      "3":
+        t: 405
+        skill: "소닉4"
+        dmg: 18
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 0.7
+        hp: 400
+        near: 1
+        combat: 0.3
+    killedBy:
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+    assist: 4
+    Ranking: 9
+  "1c7d6ee0-eca8-4347-929b-ad7abfe220eb":
+    Character: 12
+    WildcardOffer:
+      "1": "windupbomb,lightbringer,redenvelope"
+      "2": "undying,transmuteprism,rabblerousing"
+      "3": "firebrand,onehitwonder,poro"
+    Augment:
+      "1": 7
+      "2": 8
+      "3": 14
+      "4": 54
+    Damage:
+      Dealt: 1408.1497802734375
+      Skill: 1408.1497802734375
+      Taken: 7075.525939941406
+    Heal:
+      Taken: 675.7698486328125
+    death: 8
+    deaths:
+      "1":
+        t: 63
+        skill: "아처2caladborg"
+        dmg: 529
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 87.4
+        hp: 500
+        combat: 0.0
+      "2":
+        t: 93
+        skill: "장기에프3"
+        dmg: 191
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.3
+        hp: 2292
+        near: 1
+        combat: 3.8
+      "3":
+        t: 131
+        skill: "grenadearcstar"
+        dmg: 267
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 14.7
+        hp: 650
+        near: 1
+        combat: 10.6
+      "4":
+        t: 224
+        skill: "기본공격"
+        dmg: 53
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 0.2
+        hp: 500
+        near: 1
+        combat: 2.1
+      "5":
+        t: 306
+        skill: "폴피닉스1"
+        dmg: 1276
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 5.4
+        hp: 543
+        near: 3
+        combat: 5.6
+      "6":
+        t: 359
+        skill: "폴피닉스1"
+        dmg: 920
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 5.9
+        hp: 990
+        near: 1
+        combat: 0.0
+      "7":
+        t: 397
+        skill: "폴피닉스1"
+        dmg: 1652
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.4
+        hp: 990
+        near: 1
+        combat: 0.0
+      "8":
+        t: 455
+        skill: "폴피닉스1"
+        dmg: 1296
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 3.7
+        hp: 990
+        near: 2
+        combat: 3.4
+    killedBy:
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 4
+    Wildcard:
+      "2": "goldenbough"
+      "1": "redenvelope"
+      "3": "onehitwonder"
+    Ranking: 13
+  "9f0b8316-3011-44d2-9085-4d29b42b5fca":
+    Character: 18
+    WildcardOffer:
+      "1": "proteinshake,sharedhealing,breakitalldown"
+      "2": "undying,onehitwonder,growthspurt"
+      "3": "redenvelope,phantomweapon,rabblerousing"
+    Augment:
+      "1": 5
+      "2": 56
+      "3": 28
+      "4": 21
+    Damage:
+      Taken: 6718.7434005737305
+      Dealt: 7285.092468261719
+      Skill: 3284.0026230812073
+      BaseAttack: 40.1400146484375
+    death: 7
+    deaths:
+      "1":
+        t: 19
+        skill: "호크아이1"
+        dmg: 175
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 14.5
+        hp: 600
+        near: 1
+        combat: 1.3
+      "2":
+        t: 166
+        skill: "기본공격"
+        dmg: 600
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 13.8
+        hp: 400
+        near: 1
+        combat: 0.0
+      "3":
+        t: 230
+        skill: "증강-신비의 폭발"
+        dmg: 111
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 2.5
+        hp: 500
+        near: 1
+        combat: 12.4
+      "4":
+        t: 286
+        skill: "장기에프4"
+        dmg: 618
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.3
+        hp: 1379
+        near: 1
+        combat: 7.0
+      "5":
+        t: 358
+        skill: "죠타로2"
+        dmg: 847
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 2.7
+        hp: 688
+        near: 1
+        combat: 4.9
+      "6":
+        t: 379
+        skill: "기본공격"
+        dmg: 779
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 62.2
+        hp: 600
+        combat: 0.0
+      "7":
+        t: 427
+        skill: "와일드카드-주머니 포로"
+        dmg: 337
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 4.5
+        hp: 3026
+        near: 3
+        combat: 2.3
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 3
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+    Wildcard:
+      "1": "breakitalldown"
+      "2": "undying"
+      "3": "redenvelope"
+    Heal:
+      Taken: 1213.47336773854
+    kill: 2
+    assist: 2
+    Ranking: 11
+  c4967a2f-f9d4-4882-9ebc-92be79773de5:
+    Character: 58
+    WildcardOffer:
+      "1": "vampirism,arcaneprinciple,breakitalldown"
+      "2": "throwreload,kineticfeeder,wickedness"
+      "3": "sharedhealing,onehitwonder,deepanchor"
+    Wildcard:
+      "1": "breakitalldown"
+      "2": "wickedness"
+      "3": "sharedhealing"
+    Augment:
+      "1": 31
+      "2": 11
+      "3": 3
+      "4": 14
+    Damage:
+      Dealt: 21543.577041625977
+      Skill: 16996.299743652344
+      Taken: 4128.500091552734
+    Heal:
+      Taken: 8177.788946594239
+    assist: 5
+    kill: 17
+    death: 6
+    deaths:
+      "1":
+        t: 163
+        skill: "기본공격"
+        dmg: 749
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 25.5
+        hp: 400
+        combat: 0.0
+      "2":
+        t: 194
+        skill: "소닉2"
+        dmg: 301
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 3.6
+        hp: 211
+        near: 1
+        combat: 4.5
+      "3":
+        t: 263
+        skill: "기본공격"
+        dmg: 749
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 35.1
+        hp: 0
+        combat: 0.0
+      "4":
+        t: 290
+        skill: "증강-강철심장"
+        dmg: 188
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 2.2
+        hp: 2227
+        near: 2
+        combat: 7.7
+      "5":
+        t: 392
+        skill: "폴피닉스1"
+        dmg: 3116
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 3.9
+        hp: 990
+        near: 1
+        combat: 0.0
+      "6":
+        t: 421
+        skill: "매그너스4"
+        dmg: 1047
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 3.7
+        hp: 3267
+        near: 1
+        combat: 0.0
+    killedBy:
+      "7e401735-70fa-474b-97e7-1517b8346142": 2
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    Ranking: 1
+  "7e401735-70fa-474b-97e7-1517b8346142":
+    Character: 67
+    WildcardOffer:
+      "1": "deepscope,nightstalking,firebrand"
+      "2": "geovision,transmuteprism,ticklemonster"
+      "3": "aquilahelmet,vampirism,transmuteprism"
+    Wildcard:
+      "1": "nightstalking"
+      "2": "matryoshka"
+      "3": "goldenbough"
+    Augment:
+      "1": 15
+      "2": 53
+      "3": 1
+      "4": 8
+    Damage:
+      Dealt: 22041.04559326172
+      BaseAttack: 17537.875701904297
+      Skill: 1294.3499450683594
+      Taken: 5900.389444351196
+    Heal:
+      Taken: 9499.717184143065
+    kill: 16
+    death: 6
+    deaths:
+      "1":
+        t: 57
+        skill: "와일드카드-최후의 도시 대중교통"
+        dmg: 926
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 14.8
+        hp: 0
+        near: 1
+        combat: 11.1
+      "2":
+        t: 111
+        skill: "carsmg"
+        dmg: 36
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 20.5
+        hp: 650
+        combat: 1.6
+      "3":
+        t: 211
+        skill: "와일드카드-최후의 도시 대중교통"
+        dmg: 1233
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 9.6
+        hp: 0
+        combat: 0.0
+      "4":
+        t: 263
+        skill: "carsmg"
+        dmg: 46
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 35.5
+        hp: 650
+        combat: 6.6
+      "5":
+        t: 299
+        skill: "소닉4"
+        dmg: 18
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 2.8
+        hp: 400
+        near: 1
+        combat: 0.2
+      "6":
+        t: 359
+        skill: "매그너스4"
+        dmg: 1064
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 3.1
+        hp: 3369
+        near: 1
+        combat: 0.0
+    killedBy:
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 3
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 2
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+    assist: 3
+    Ranking: 2
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 22
+    WildcardOffer:
+      "1": "lightbringer,firebrand,gearengine"
+      "2": "jeweledbracelet,warlockjuicebox,phantomweapon"
+      "3": "growthspurt,lightbringer,deepscope"
+    Wildcard:
+      "1": "firebrand"
+      "2": "phantomweapon"
+    Augment:
+      "1": 56
+      "2": 37
+      "3": 28
+      "4": 55
+    Damage:
+      Taken: 4514.0
+      Dealt: 5297.773239135742
+      BaseAttack: 1039.870101928711
+      Skill: 1110.1835021972656
+    death: 6
+    deaths:
+      "1":
+        t: 3
+        skill: "폴피닉스1"
+        dmg: 640
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 5.4
+        hp: 990
+        near: 1
+        combat: 0.0
+      "2":
+        t: 81
+        skill: "소닉1"
+        dmg: 15
+        by: "829af0d3-0f33-404d-aa26-5e56117ac210"
+        dist: 2.0
+        hp: 255
+        near: 1
+        combat: 2.1
+      "3":
+        t: 127
+        skill: "치르노1"
+        dmg: 24
+        by: "ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f"
+        dist: 5.5
+        hp: 909
+        near: 1
+        combat: 8.7
+      "4":
+        t: 176
+        skill: "기본공격"
+        dmg: 55
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 3.9
+        hp: 405
+        near: 1
+        combat: 7.6
+      "5":
+        t: 206
+        skill: "폴피닉스1"
+        dmg: 541
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.8
+        hp: 990
+        near: 1
+        combat: 5.0
+      "6":
+        t: 259
+        skill: "기본공격"
+        dmg: 555
+        by: "7e401735-70fa-474b-97e7-1517b8346142"
+        dist: 16.0
+        hp: 203
+        combat: 6.3
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 2
+      "829af0d3-0f33-404d-aa26-5e56117ac210": 1
+      ef0cee4b-ae7b-44fe-ba7b-f3e0d8f59a1f: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "7e401735-70fa-474b-97e7-1517b8346142": 1
+    assist: 3
+    quit: true
+    Ranking: 16
+  "3542a486-7ac6-4a1a-9263-df3282bb5f8f":
+    Character: 21
+    WildcardOffer:
+      "1": "steelyourheart,jeweledbracelet,bangboo"
+      "2": "wickedness,outlawsgrit,finalcitytransit"
+      "3": "tankengine,outlawsgrit,vampirism"
+    Augment:
+      "1": 51
+      "2": 37
+      "3": 17
+      "4": 58
+    Wildcard:
+      "1": "bangboo"
+      "2": "wickedness"
+      "3": "tankengine"
+    Damage:
+      Dealt: 11767.309677124023
+      Skill: 6096.02897644043
+      BaseAttack: 1472.627447128296
+      Taken: 10063.979545593262
+    Heal:
+      Taken: 2168.5
+    kill: 8
+    death: 7
+    deaths:
+      "1":
+        t: 69
+        skill: "와일드카드-장갑 충격"
+        dmg: 138
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 3.2
+        hp: 808
+        near: 2
+        combat: 6.8
+      "2":
+        t: 201
+        skill: "아처2excalibur"
+        dmg: 621
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 108.1
+        hp: 500
+        near: 1
+        combat: 3.8
+      "3":
+        t: 238
+        skill: "아처2caladborg"
+        dmg: 536
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 101.2
+        hp: 500
+        combat: 3.1
+      "4":
+        t: 274
+        skill: "폴피닉스1"
+        dmg: 1244
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.9
+        hp: 135
+        near: 1
+        combat: 1.9
+      "5":
+        t: 316
+        skill: "와일드카드-주머니 포로"
+        dmg: 202
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.4
+        hp: 3573
+        near: 1
+        combat: 4.8
+      "6":
+        t: 378
+        skill: "carsmg"
+        dmg: 29
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 15.2
+        hp: 650
+        near: 1
+        combat: 9.1
+      "7":
+        t: 441
+        skill: "장기에프2"
+        dmg: 303
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.3
+        hp: 1674
+        near: 2
+        combat: 4.0
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 2
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 2
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 1
+    assist: 4
+    Ranking: 8
+  c4f5f041-1617-43ce-8b9b-49bfd3b6a2d0:
+    Character: 13
+    WildcardOffer:
+      "1": "celestialbody,vampirism,deepscope"
+      "2": "aftershock,windupbomb,rabblerousing"
+      "3": "gauntletstrike,steelyourheart,warlockjuicebox"
+    Augment:
+      "1": 22
+      "2": 59
+      "3": 26
+      "4": 6
+    Wildcard:
+      "1": "celestialbody"
+      "2": "rabblerousing"
+    Heal:
+      Taken: 14102.777799999993
+    Damage:
+      Dealt: 2253.640007019043
+      Skill: 1439.3699951171875
+      BaseAttack: 296.0200424194336
+      Taken: 12952.233459472656
+    assist: 2
+    death: 3
+    deaths:
+      "1":
+        t: 58
+        skill: "크산테2"
+        dmg: 553
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 2.6
+        hp: 582
+        near: 1
+        combat: 10.5
+      "2":
+        t: 168
+        skill: "죠타로4"
+        dmg: 391
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 2.5
+        hp: 240
+        near: 2
+        combat: 12.7
+      "3":
+        t: 220
+        skill: "가렌3"
+        dmg: 38
+        by: "9f0b8316-3011-44d2-9085-4d29b42b5fca"
+        dist: 4.1
+        hp: 322
+        near: 3
+        combat: 6.0
+    killedBy:
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      "9f0b8316-3011-44d2-9085-4d29b42b5fca": 1
+    Ranking: 14
+  "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
+    Character: 37
+    WildcardOffer:
+      "1": "sharedhealing,gauntletstrike,transmuteprism"
+      "2": "lightbringer,wickedness,withhaste"
+      "3": "gearengine,phantomweapon,windupbomb"
+    Augment:
+      "1": 3
+      "2": 38
+      "3": 16
+      "4": 31
+    Wildcard:
+      "1": "ultimaterevolution"
+      "3": "phantomweapon"
+      "2": "wickedness"
+    Damage:
+      Taken: 4408.79997253418
+      Dealt: 9263.503890991211
+      Skill: 7535.040603637695
+      BaseAttack: 145.01000213623047
+    Heal:
+      Taken: 1100.0
+    death: 7
+    deaths:
+      "1":
+        t: 48
+        skill: "폴피닉스1"
+        dmg: 760
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 2.5
+        hp: 990
+        near: 1
+        combat: 0.0
+      "2":
+        t: 155
+        skill: "증강-경계"
+        dmg: 5
+        by: "3542a486-7ac6-4a1a-9263-df3282bb5f8f"
+        dist: 0.9
+        hp: 339
+        near: 2
+        combat: 0.3
+      "3":
+        t: 240
+        skill: "크산테0"
+        dmg: 25
+        by: "f69709e0-cfcb-4912-aba8-0d8aa3a48bba"
+        dist: 3.1
+        hp: 1002
+        near: 1
+        combat: 0.0
+      "4":
+        t: 330
+        skill: "carsmg"
+        dmg: 55
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 42.6
+        hp: 650
+        combat: 0.9
+      "5":
+        t: 384
+        skill: "폴피닉스1"
+        dmg: 2928
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 5.3
+        hp: 990
+        near: 1
+        combat: 0.0
+      "6":
+        t: 418
+        skill: "장기에프2"
+        dmg: 599
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.6
+        hp: 2240
+        near: 1
+        combat: 0.7
+      "7":
+        t: 448
+        skill: "carsmg"
+        dmg: 69
+        by: "c4967a2f-f9d4-4882-9ebc-92be79773de5"
+        dist: 54.9
+        hp: 650
+        combat: 0.2
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 2
+      "3542a486-7ac6-4a1a-9263-df3282bb5f8f": 1
+      f69709e0-cfcb-4912-aba8-0d8aa3a48bba: 1
+      c4967a2f-f9d4-4882-9ebc-92be79773de5: 2
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    assist: 3
+    kill: 4
+    Ranking: 10
+title: "데스매치"

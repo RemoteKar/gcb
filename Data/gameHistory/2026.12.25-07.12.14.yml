@@ -1,0 +1,942 @@
+---
+Game:
+  mode: "데스매치"
+  flags:
+    상호작용: "켜기"
+    와일드카드: "켜기"
+  version: "26.3"
+  joinedPlayers: "7005bd95-62f1-4ad2-8683-183c49b0c7f8,8ffaa638-94bd-4bd5-b352-675f4f39e80f,a4d53782-82e8-4777-b018-b880873f72db,e8f18e2b-6285-46b3-8acc-b2aae7c4dd09,68532cdd-49e8-4eda-9ea9-28b4876989a5,61e35f0e-0e50-496a-97f9-da50d46940cd,8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2,9937b375-a6cb-497d-a3c0-1395207ce7ed,21887b5e-5490-49a7-96d4-92a8fd2c121c,f7d81136-0070-4986-8bff-f515c5e21820"
+  amountOfPlayers: 11
+  totalTime: 375
+  timeZone: "UTC+09:00"
+Player:
+  "7005bd95-62f1-4ad2-8683-183c49b0c7f8":
+    Character: 31
+    WildcardOffer:
+      "1": "slowcooker,cruelty,dropkick"
+      "2": "poro,hedgehog,aftershock"
+      "3": "tapdancer,archmage,quiver"
+    Wildcard:
+      "1": "dropkick"
+      "2": "poro"
+      "3": "archmage"
+    Augment:
+      "1": 17
+      "2": 41
+      "3": 40
+      "4": 27
+    Damage:
+      Dealt: 8249.372024536133
+      Skill: 5667.2224044799805
+      Taken: 7306.476933002472
+      BaseAttack: 86.58000183105469
+    Heal:
+      Taken: 4526.25
+    death: 6
+    deaths:
+      "1":
+        t: 24
+        skill: "기본공격"
+        dmg: 52
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 4.7
+        hp: 388
+        near: 1
+        combat: 18.5
+      "2":
+        t: 89
+        skill: "증강-폭풍 쇄도"
+        dmg: 117
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 74.1
+        hp: 336
+        near: 1
+        combat: 5.5
+      "3":
+        t: 172
+        skill: "아처2caladborg"
+        dmg: 855
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 84.2
+        hp: 500
+        combat: 11.1
+      "4":
+        t: 216
+        skill: "류2"
+        dmg: 91
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 0.7
+        hp: 702
+        near: 1
+        combat: 24.9
+      "5":
+        t: 294
+        skill: "와일드카드-드롭킥"
+        dmg: 758
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 28.1
+        hp: 271
+        combat: 4.8
+      "6":
+        t: 356
+        skill: "요우무4"
+        dmg: 6
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 13.3
+        hp: 512
+        near: 2
+        combat: 12.4
+    killedBy:
+      a4d53782-82e8-4777-b018-b880873f72db: 2
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 2
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+    kill: 8
+    assist: 3
+    Ranking: 5
+  "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
+    Character: 33
+    WildcardOffer:
+      "1": "superstar,paimon,quiver"
+      "2": "deepanchor,souleater,deepscope"
+      "3": "dropkick,dualwield,superstar"
+    Wildcard:
+      "1": "paimon"
+      "2": "deepscope"
+    Augment:
+      "1": 31
+      "2": 44
+      "3": 3
+      "4": 40
+    Damage:
+      Dealt: 4859.749069213867
+      Skill: 4660.265029907227
+      BaseAttack: 59.154022216796875
+      Taken: 4973.9453991651535
+    assist: 1
+    Heal:
+      Taken: 2614.875
+    death: 4
+    deaths:
+      "1":
+        t: 101
+        skill: "트러블슈터3"
+        dmg: 295
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 10.0
+        hp: 825
+        near: 2
+        combat: 5.1
+      "2":
+        t: 143
+        skill: "와일드카드-드롭킥"
+        dmg: 1763
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 5.5
+        hp: 900
+        near: 1
+        combat: 2.6
+      "3":
+        t: 231
+        skill: "증강-크라켄 학살자"
+        dmg: 73
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 10.7
+        hp: 180
+        near: 1
+        combat: 4.3
+      "4":
+        t: 307
+        skill: "요우무2"
+        dmg: 196
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 4.7
+        hp: 1036
+        near: 1
+        combat: 3.1
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+    kill: 8
+    Ranking: 1
+  a4d53782-82e8-4777-b018-b880873f72db:
+    Character: 77
+    WildcardOffer:
+      "1": "circleofdeath,infernalconduit,eureka"
+      "2": "deepanchor,hedgehog,wickedness"
+      "3": "titansresolve,trailblazercan,slowcooker"
+    Augment:
+      "1": 29
+      "2": 42
+      "3": 43
+      "4": 39
+    Damage:
+      Taken: 6645.326610565186
+      Dealt: 8576.2447347641
+      BaseAttack: 1687.9599933624268
+      Skill: 4481.826968193054
+    Wildcard:
+      "1": "infernalconduit"
+      "2": "hedgehog"
+      "3": "slowcooker"
+    Heal:
+      Taken: 4387.5
+    kill: 11
+    assist: 7
+    death: 3
+    deaths:
+      "1":
+        t: 69
+        skill: "와일드카드-드롭킥"
+        dmg: 623
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 26.0
+        hp: 825
+        combat: 12.2
+      "2":
+        t: 165
+        skill: "와일드카드-드롭킥"
+        dmg: 1660
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 21.3
+        hp: 300
+        combat: 5.7
+      "3":
+        t: 250
+        skill: "아처1"
+        dmg: 87
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 5.9
+        hp: 274
+        near: 1
+        combat: 5.8
+    killedBy:
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 2
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+    Ranking: 2
+  e8f18e2b-6285-46b3-8acc-b2aae7c4dd09:
+    Character: 79
+    WildcardOffer:
+      "1": "circleofdeath,backtobasics,bestscope"
+      "2": "getexcited,vampirism,sharedhealing"
+      "3": "dualwield,symphonyofwar,matryoshka"
+    Augment:
+      "1": 34
+      "2": 43
+      "3": 39
+      "4": 2
+    Wildcard:
+      "1": "bestscope"
+      "2": "vampirism"
+      "3": "matryoshka"
+    Damage:
+      Dealt: 1342.0298461914062
+      Skill: 701.9800415039062
+      BaseAttack: 438.4498291015625
+      Taken: 6473.526122093201
+    assist: 2
+    death: 7
+    deaths:
+      "1":
+        t: 9
+        skill: "아처2caladborg"
+        dmg: 454
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 135.4
+        hp: 500
+        near: 1
+        combat: 6.3
+      "2":
+        t: 63
+        skill: "류3"
+        dmg: 54
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 2.4
+        hp: 734
+        near: 2
+        combat: 10.6
+      "3":
+        t: 110
+        skill: "류2"
+        dmg: 42
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 0.9
+        hp: 826
+        near: 1
+        combat: 14.3
+      "4":
+        t: 218
+        skill: "캬루3"
+        dmg: 151
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 64.1
+        hp: 975
+        combat: 0.9
+      "5":
+        t: 242
+        skill: "증강-크라켄 학살자"
+        dmg: 47
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 12.4
+        hp: 302
+        near: 1
+        combat: 5.3
+      "6":
+        t: 312
+        skill: "기본공격"
+        dmg: 17
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 0.9
+        hp: 572
+        near: 1
+        combat: 24.1
+      "7":
+        t: 358
+        skill: "아처2excalibur"
+        dmg: 709
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 74.9
+        hp: 500
+        combat: 0.0
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 2
+      a4d53782-82e8-4777-b018-b880873f72db: 3
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    Heal:
+      Taken: 907.9799499511719
+    Ranking: 10
+  "68532cdd-49e8-4eda-9ea9-28b4876989a5":
+    Character: 37
+    WildcardOffer:
+      "1": "pandorasbox,finalform,ultimateawakening"
+      "2": "wickedness,windupbomb,reboot"
+      "3": "electrovision,goldenbough,dropkick"
+    Augment:
+      "1": 38
+      "2": 3
+      "3": 31
+      "4": 16
+    Wildcard:
+      "1": "ultimateawakening"
+      "2": "wickedness"
+      "3": "electrovision"
+    Damage:
+      Dealt: 10786.157875061035
+      Skill: 1187.3457489013672
+      Taken: 3603.0199432373047
+    Heal:
+      Taken: 1625.0
+    kill: 13
+    assist: 2
+    death: 6
+    deaths:
+      "1":
+        t: 125
+        skill: "캬루3"
+        dmg: 343
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 92.0
+        hp: 825
+        combat: 0.0
+      "2":
+        t: 196
+        skill: "캬루1"
+        dmg: 261
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 18.2
+        hp: 695
+        combat: 7.3
+      "3":
+        t: 251
+        skill: "캬루3"
+        dmg: 639
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 94.3
+        hp: 1050
+        combat: 2.0
+      "4":
+        t: 275
+        skill: "와일드카드-심우주 망원경"
+        dmg: 212
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 86.0
+        hp: 1050
+        combat: 0.1
+      "5":
+        t: 319
+        skill: "제이스1"
+        dmg: 233
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 36.3
+        hp: 753
+        combat: 0.9
+      "6":
+        t: 366
+        skill: "캬루3"
+        dmg: 1007
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 89.6
+        hp: 1125
+        combat: 0.0
+    killedBy:
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 5
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+    Ranking: 4
+  "61e35f0e-0e50-496a-97f9-da50d46940cd":
+    Character: 30
+    WildcardOffer:
+      "1": "tapdancer,orbitallaser,finalform"
+      "2": "aftershock,bangboo,perseverance"
+      "3": "infernalconduit,courage,quiver"
+    Wildcard:
+      "1": "tapdancer"
+      "2": "bangboo"
+      "3": "quiver"
+    Augment:
+      "1": 28
+      "2": 37
+      "3": 13
+      "4": 5
+    Damage:
+      Dealt: 10210.917828917503
+      BaseAttack: 4020.7638759613037
+      Taken: 3843.8099822998047
+      Skill: 196.9393825531006
+    death: 8
+    deaths:
+      "1":
+        t: 5
+        skill: "아처2hrunting"
+        dmg: 92
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 127.4
+        hp: 500
+        near: 2
+        combat: 3.5
+      "2":
+        t: 43
+        skill: "아처2hrunting"
+        dmg: 92
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 116.6
+        hp: 500
+        combat: 0.8
+      "3":
+        t: 102
+        skill: "아처2excalibur"
+        dmg: 657
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 10.0
+        hp: 382
+        near: 1
+        combat: 0.0
+      "4":
+        t: 148
+        skill: "기본공격"
+        dmg: 112
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 11.0
+        hp: 709
+        near: 1
+        combat: 2.7
+      "5":
+        t: 169
+        skill: "데스페라도2"
+        dmg: 32
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 22.8
+        hp: 341
+        combat: 1.5
+      "6":
+        t: 272
+        skill: "요우무4"
+        dmg: 19
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 11.4
+        hp: 324
+        near: 1
+        combat: 4.4
+      "7":
+        t: 327
+        skill: "류2"
+        dmg: 99
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 6.1
+        hp: 371
+        near: 1
+        combat: 7.9
+      "8":
+        t: 363
+        skill: "류3"
+        dmg: 149
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 6.1
+        hp: 46
+        near: 1
+        combat: 7.0
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 3
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      a4d53782-82e8-4777-b018-b880873f72db: 2
+    assist: 7
+    Heal:
+      Taken: 600.0
+    kill: 6
+    Ranking: 6
+  "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152":
+    Character: 19
+    WildcardOffer:
+      "1": "superstar,symphonyofwar,infernalconduit"
+      "2": "finalcitytransit,phantomweapon,heartsteel"
+      "3": "mysticpunch,ultimaterevolution,circleofdeath"
+    Augment:
+      "1": 28
+      "2": 8
+      "3": 19
+      "4": 17
+    Wildcard:
+      "1": "symphonyofwar"
+      "2": "phantomweapon"
+      "3": "mysticpunch"
+    Damage:
+      Taken: 7798.965171813965
+      Dealt: 4585.965533733368
+      BaseAttack: 896.4990386962891
+      Skill: 2652.9285197257996
+    Heal:
+      Taken: 1122.8465041160582
+    death: 8
+    deaths:
+      "1":
+        t: 15
+        skill: "아처2hrunting"
+        dmg: 92
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 121.5
+        hp: 500
+        near: 1
+        combat: 3.5
+      "2":
+        t: 68
+        skill: "증강-마법공학 총검"
+        dmg: 81
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 4.9
+        hp: 557
+        near: 1
+        combat: 5.5
+      "3":
+        t: 94
+        skill: "류4"
+        dmg: 2010
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 2.4
+        hp: 684
+        near: 1
+        combat: 5.7
+      "4":
+        t: 150
+        skill: "류1"
+        dmg: 134
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 4.8
+        hp: 49
+        near: 1
+        combat: 6.3
+      "5":
+        t: 192
+        skill: "와일드카드-드롭킥"
+        dmg: 469
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 1.6
+        hp: 989
+        near: 2
+        combat: 6.0
+      "6":
+        t: 246
+        skill: "증강-폭풍 쇄도"
+        dmg: 379
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 37.1
+        hp: 500
+        near: 1
+        combat: 2.6
+      "7":
+        t: 295
+        skill: "캬루4"
+        dmg: 1265
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 14.7
+        hp: 264
+        near: 1
+        combat: 3.4
+      "8":
+        t: 357
+        skill: "요우무4"
+        dmg: 19
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 7.3
+        hp: 874
+        near: 1
+        combat: 6.0
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 2
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      a4d53782-82e8-4777-b018-b880873f72db: 2
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+    assist: 5
+    kill: 2
+    Ranking: 9
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 4
+    WildcardOffer:
+      "1": "quiver,orbitallaser,tapdancer"
+      "2": "transmuteprism,reboot,undying"
+      "3": "courage,superstar,bestscope"
+    Augment:
+      "1": 8
+      "2": 19
+      "3": 42
+      "4": 41
+    Damage:
+      Dealt: 6547.4270095825195
+      BaseAttack: 3147.449089050293
+      Taken: 5848.262693405151
+      Skill: 2401.9379272460938
+    Heal:
+      Taken: 3018.5482513746115
+    assist: 4
+    death: 5
+    deaths:
+      "1":
+        t: 27
+        skill: "아처2caladborg"
+        dmg: 818
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 123.6
+        hp: 500
+        near: 1
+        combat: 13.5
+      "2":
+        t: 113
+        skill: "요우무2"
+        dmg: 22
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 13.6
+        hp: 297
+        near: 1
+        combat: 15.8
+      "3":
+        t: 208
+        skill: "기본공격"
+        dmg: 33
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 0.8
+        hp: 505
+        near: 1
+        combat: 11.3
+      "4":
+        t: 270
+        skill: "와일드카드-드롭킥"
+        dmg: 1369
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 10.0
+        hp: 142
+        near: 1
+        combat: 17.6
+      "5":
+        t: 359
+        skill: "증강-크라켄 학살자"
+        dmg: 9
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 11.9
+        hp: 346
+        near: 2
+        combat: 14.5
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      a4d53782-82e8-4777-b018-b880873f72db: 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    Wildcard:
+      "1": "orbitallaser"
+      "2": "undying"
+      "3": "superstar"
+    kill: 5
+    Ranking: 8
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 69
+    WildcardOffer:
+      "1": "cruelty,cerberus,infernalconduit"
+      "2": "souleater,poro,undying"
+      "3": "mysticpunch,dropkick,superstar"
+    Wildcard:
+      "1": "infernalconduit"
+      "2": "souleater"
+      "3": "dropkick"
+    Damage:
+      Taken: 8340.500030517578
+      Dealt: 5964.910139083862
+      Skill: 4446.778797149658
+      BaseAttack: 36.03599548339844
+    Augment:
+      "1": 1
+      "2": 27
+      "3": 44
+      "4": 23
+    assist: 6
+    death: 8
+    deaths:
+      "1":
+        t: 31
+        skill: "아처2hrunting"
+        dmg: 97
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 120.9
+        hp: 500
+        combat: 9.9
+      "2":
+        t: 75
+        skill: "롤랑2"
+        dmg: 82
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 4.7
+        hp: 720
+        near: 1
+        combat: 11.0
+      "3":
+        t: 103
+        skill: "기본공격"
+        dmg: 41
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 11.1
+        hp: 56
+        near: 1
+        combat: 2.3
+      "4":
+        t: 168
+        skill: "제이스7"
+        dmg: 195
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 4.3
+        hp: 393
+        near: 1
+        combat: 15.1
+      "5":
+        t: 192
+        skill: "데스페라도4"
+        dmg: 1101
+        by: "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152"
+        dist: 7.1
+        hp: 0
+        near: 1
+        combat: 6.8
+      "6":
+        t: 223
+        skill: "기본공격"
+        dmg: 15
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 9.5
+        hp: 111
+        near: 1
+        combat: 4.1
+      "7":
+        t: 311
+        skill: "요우무1"
+        dmg: 72
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 14.1
+        hp: 665
+        near: 1
+        combat: 3.1
+      "8":
+        t: 375
+        skill: "캬루1"
+        dmg: 736
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 24.1
+        hp: 1125
+        combat: 0.0
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 2
+      "8b99c9e7-d5b2-43ea-ac1b-1eb495cf6152": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+    Heal:
+      Taken: 1592.0
+    kill: 6
+    Ranking: 7
+  "21887b5e-5490-49a7-96d4-92a8fd2c121c":
+    Character: 1
+    WildcardOffer:
+      "1": "eureka,dropkick,finalform"
+      "2": "lead,finalcitytransit,heartsteel"
+      "3": "earthawaken,glasscannon,slowcooker"
+    Wildcard:
+      "1": "eureka"
+      "2": "heartsteel"
+      "3": "earthawaken"
+    Augment:
+      "1": 3
+      "2": 23
+      "3": 40
+      "4": 31
+    Damage:
+      Taken: 7328.479461669922
+      Dealt: 3803.37464761734
+      BaseAttack: 175.5841884613037
+      Skill: 3130.8264241218567
+    death: 4
+    deaths:
+      "1":
+        t: 81
+        skill: "제이스7"
+        dmg: 237
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 0.8
+        hp: 940
+        near: 1
+        combat: 5.6
+      "2":
+        t: 215
+        skill: "증강-크라켄 학살자"
+        dmg: 58
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 26.9
+        hp: 312
+        combat: 4.0
+      "3":
+        t: 280
+        skill: "롤랑2"
+        dmg: 147
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 8.0
+        hp: 614
+        near: 1
+        combat: 1.2
+      "4":
+        t: 315
+        skill: "와일드카드-지옥의 전도체"
+        dmg: 43
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 16.3
+        hp: 945
+        near: 1
+        combat: 9.0
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Heal:
+      Taken: 2526.875
+    kill: 7
+    assist: 1
+    Ranking: 3
+  f7d81136-0070-4986-8bff-f515c5e21820:
+    Character: 30
+    WildcardOffer:
+      "1": "earthawaken,infernalconduit,ultimaterevolution"
+      "2": "outlawsgrit,redenvelope,beacon"
+      "3": "finalform,glasscannon,earthawaken"
+    Wildcard:
+      "1": "ultimaterevolution"
+      "2": "beacon"
+      "3": "earthawaken"
+    Damage:
+      Taken: 5055.651371002197
+      Dealt: 2291.815010070801
+      BaseAttack: 767.8838500976562
+      Skill: 533.7401123046875
+    Augment:
+      "1": 28
+      "2": 8
+      "3": 13
+      "4": 12
+    death: 7
+    deaths:
+      "1":
+        t: 33
+        skill: "기본공격"
+        dmg: 14
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 17.7
+        hp: 400
+        combat: 4.0
+      "2":
+        t: 119
+        skill: "아처1"
+        dmg: 194
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 6.0
+        hp: 193
+        near: 1
+        combat: 0.0
+      "3":
+        t: 163
+        skill: "트러블슈터4"
+        dmg: 29
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 9.4
+        hp: 203
+        near: 2
+        combat: 17.3
+      "4":
+        t: 212
+        skill: "와일드카드-드롭킥"
+        dmg: 759
+        by: "7005bd95-62f1-4ad2-8683-183c49b0c7f8"
+        dist: 13.3
+        hp: 217
+        near: 1
+        combat: 4.1
+      "5":
+        t: 260
+        skill: "기본공격"
+        dmg: 62
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 1.5
+        hp: 1031
+        near: 1
+        combat: 6.6
+      "6":
+        t: 291
+        skill: "트러블슈터4"
+        dmg: 29
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 7.7
+        hp: 184
+        near: 2
+        combat: 5.0
+      "7":
+        t: 333
+        skill: "와일드카드-고슴도치"
+        dmg: 245
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 2.0
+        hp: 519
+        near: 1
+        combat: 6.2
+    killedBy:
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 2
+      "7005bd95-62f1-4ad2-8683-183c49b0c7f8": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      a4d53782-82e8-4777-b018-b880873f72db: 1
+    assist: 5
+    Heal:
+      Taken: 948.3229995727532
+    Ranking: 11
+title: "데스매치"

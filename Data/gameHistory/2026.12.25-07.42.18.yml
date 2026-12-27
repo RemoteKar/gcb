@@ -1,0 +1,750 @@
+---
+Game:
+  mode: "데스매치"
+  flags:
+    상호작용: "켜기"
+    와일드카드: "켜기"
+  version: "26.3"
+  joinedPlayers: "e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85,61e35f0e-0e50-496a-97f9-da50d46940cd,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2,68532cdd-49e8-4eda-9ea9-28b4876989a5,9937b375-a6cb-497d-a3c0-1395207ce7ed,e8f18e2b-6285-46b3-8acc-b2aae7c4dd09,8ffaa638-94bd-4bd5-b352-675f4f39e80f,21887b5e-5490-49a7-96d4-92a8fd2c121c,f7d81136-0070-4986-8bff-f515c5e21820"
+  amountOfPlayers: 9
+  totalTime: 393
+  timeZone: "UTC+09:00"
+Player:
+  e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85:
+    Character: 41
+    WildcardOffer:
+      "1": "sharedhealing,finalcitytransit,magicmissile"
+      "2": "poro,transmuteprism,reboot"
+      "3": "gauntletstrike,wickedness,outlawsgrit"
+    Augment:
+      "1": 39
+      "2": 40
+      "3": 42
+      "4": 4
+    Damage:
+      Taken: 4323.152496337891
+      Dealt: 5507.609775543213
+      Skill: 3923.401268005371
+      BaseAttack: 210.15000915527344
+    Heal:
+      Taken: 1135.9375
+    kill: 4
+    assist: 8
+    death: 3
+    deaths:
+      "1":
+        t: 106
+        skill: "증강-마법사의 최후"
+        dmg: 20
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.1
+        hp: 39
+        near: 3
+        combat: 8.6
+      "2":
+        t: 282
+        skill: "증강-신비의 폭발"
+        dmg: 77
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 20.1
+        hp: 1
+        near: 1
+        combat: 5.3
+      "3":
+        t: 337
+        skill: "샌즈3"
+        dmg: 143
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 47.6
+        hp: 1
+        combat: 11.8
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 2
+    Wildcard:
+      "1": "magicmissile"
+      "2": "courage"
+      "3": "wickedness"
+    Ranking: 7
+  "61e35f0e-0e50-496a-97f9-da50d46940cd":
+    Character: 30
+    WildcardOffer:
+      "1": "bangboo,outlawsgrit,tankengine"
+      "2": "celestialbody,beacon,hedgehog"
+      "3": "aftershock,redenvelope,sharedhealing"
+    Wildcard:
+      "1": "bangboo"
+      "2": "beacon"
+      "3": "redenvelope"
+    Augment:
+      "1": 28
+      "2": 37
+      "3": 13
+      "4": 5
+    Damage:
+      Dealt: 4518.3808007240295
+      Skill: 244.53996419906616
+      Taken: 2988.0
+      BaseAttack: 1835.1207003593445
+    death: 7
+    deaths:
+      "1":
+        t: 72
+        skill: "기본공격"
+        dmg: 35
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 11.6
+        hp: 39
+        near: 1
+        combat: 0.0
+      "2":
+        t: 146
+        skill: "겐지4"
+        dmg: 408
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 5.5
+        hp: 245
+        near: 1
+        combat: 4.6
+      "3":
+        t: 183
+        skill: "기본공격"
+        dmg: 47
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 7.9
+        hp: 451
+        near: 1
+        combat: 3.5
+      "4":
+        t: 221
+        skill: "탈론0"
+        dmg: 19
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 4.0
+        hp: 442
+        near: 1
+        combat: 1.2
+      "5":
+        t: 283
+        skill: "기본공격"
+        dmg: 120
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.8
+        hp: 22
+        near: 1
+        combat: 5.6
+      "6":
+        t: 330
+        skill: "탈론1"
+        dmg: 243
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 3.3
+        hp: 770
+        near: 2
+        combat: 5.3
+      "7":
+        t: 373
+        skill: "엘렌4"
+        dmg: 312
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 10.3
+        hp: 1635
+        near: 1
+        combat: 0.8
+    killedBy:
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 3
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 2
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    assist: 2
+    Heal:
+      Taken: 796.0
+    kill: 5
+    Ranking: 6
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 14
+    WildcardOffer:
+      "1": "gauntletstrike,arcaneprinciple,phantomweapon"
+      "2": "sharedhealing,firebrand,gauntletstrike"
+      "3": "heartsteel,sharedhealing,arcaneprinciple"
+    Wildcard:
+      "1": "phantomweapon"
+      "2": "firebrand"
+      "3": "heartsteel"
+    Augment:
+      "1": 18
+      "2": 37
+      "3": 8
+      "4": 28
+    Damage:
+      Dealt: 5973.993000030518
+      Skill: 3123.9202451705933
+      Taken: 6997.322562217712
+      BaseAttack: 592.0001049041748
+    Heal:
+      Taken: 2963.5944496154757
+    kill: 9
+    death: 7
+    deaths:
+      "1":
+        t: 57
+        skill: "기본공격"
+        dmg: 56
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 0.8
+        hp: 299
+        near: 2
+        combat: 2.9
+      "2":
+        t: 109
+        skill: "기본공격"
+        dmg: 29
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 9.5
+        hp: 334
+        near: 2
+        combat: 10.9
+      "3":
+        t: 172
+        skill: "기본공격"
+        dmg: 14
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 18.0
+        hp: 400
+        near: 1
+        combat: 8.7
+      "4":
+        t: 248
+        skill: "증강-크라켄 학살자"
+        dmg: 59
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.9
+        hp: 1480
+        near: 2
+        combat: 5.1
+      "5":
+        t: 303
+        skill: "히로빈4"
+        dmg: 261
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.2
+        hp: 400
+        near: 1
+        combat: 9.2
+      "6":
+        t: 339
+        skill: "겐지3"
+        dmg: 117
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 4.1
+        hp: 103
+        near: 1
+        combat: 6.9
+      "7":
+        t: 387
+        skill: "샌즈3"
+        dmg: 273
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 19.1
+        hp: 1
+        combat: 0.5
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 2
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 2
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+    Ranking: 2
+  "68532cdd-49e8-4eda-9ea9-28b4876989a5":
+    Character: 11
+    WildcardOffer:
+      "1": "sharedhealing,arcaneprinciple,deepanchor"
+      "2": "poro,outlawsgrit,magicmissile"
+      "3": "undying,vampirism,finalcitytransit"
+    Wildcard:
+      "1": "arcaneprinciple"
+      "2": "magicmissile"
+      "3": "finalcitytransit"
+    Augment:
+      "1": 38
+      "2": 3
+      "3": 31
+      "4": 16
+    Damage:
+      Dealt: 6068.702415466309
+      Skill: 4573.1013259887695
+      BaseAttack: 128.37002563476562
+      Taken: 9.0
+    kill: 7
+    death: 9
+    deaths:
+      "1":
+        t: 17
+        skill: "마리사1"
+        dmg: 6
+        by: "e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85"
+        dist: 14.4
+        hp: 406
+        near: 2
+        combat: 0.0
+      "2":
+        t: 94
+        skill: "사쿠야1"
+        dmg: 12
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 19.6
+        hp: 400
+        near: 2
+        combat: 0.0
+      "3":
+        t: 168
+        skill: "기본공격"
+        dmg: 18
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 23.2
+        hp: 400
+        combat: 0.0
+      "4":
+        t: 203
+        skill: "마리사2"
+        dmg: 117
+        by: "e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85"
+        dist: 16.1
+        hp: 536
+        combat: 0.0
+      "5":
+        t: 226
+        skill: "마리사1"
+        dmg: 8
+        by: "e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85"
+        dist: 14.6
+        hp: 884
+        near: 1
+        combat: 0.0
+      "6":
+        t: 288
+        skill: "기본공격"
+        dmg: 41
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 6.3
+        hp: 586
+        near: 1
+        combat: 0.0
+      "7":
+        t: 307
+        skill: "사쿠야1"
+        dmg: 12
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 42.7
+        hp: 400
+        combat: 0.0
+      "8":
+        t: 352
+        skill: "기본공격"
+        dmg: 133
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 3.7
+        hp: 400
+        near: 1
+        combat: 0.0
+      "9":
+        t: 393
+        skill: "기본공격"
+        dmg: 54
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 27.4
+        hp: 996
+        combat: 0.0
+    killedBy:
+      e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85: 3
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 3
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 2
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+    assist: 3
+    Ranking: 3
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 68
+    WildcardOffer:
+      "1": "outlawsgrit,wickedness,heartsteel"
+      "2": "reboot,tankengine,redenvelope"
+      "3": "hedgehog,redenvelope,deepanchor"
+    Wildcard:
+      "1": "heartsteel"
+      "2": "tankengine"
+    Augment:
+      "1": 22
+      "2": 37
+      "3": 28
+      "4": 39
+    Damage:
+      Taken: 11085.80337524414
+      Dealt: 8644.255794525146
+      Skill: 3535.7704162597656
+      BaseAttack: 1833.8829498291016
+    Heal:
+      Taken: 4172.828125
+    kill: 8
+    death: 4
+    deaths:
+      "1":
+        t: 97
+        skill: "증강-얼어붙은 건틀릿"
+        dmg: 27
+        by: "e8f18e2b-6285-46b3-8acc-b2aae7c4dd09"
+        dist: 0.6
+        hp: 305
+        near: 1
+        combat: 3.8
+      "2":
+        t: 143
+        skill: "겐지3"
+        dmg: 147
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 3.8
+        hp: 125
+        near: 1
+        combat: 3.9
+      "3":
+        t: 284
+        skill: "아처2hrunting"
+        dmg: 71
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 4.1
+        hp: 602
+        near: 1
+        combat: 0.0
+      "4":
+        t: 335
+        skill: "샌즈3"
+        dmg: 244
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 48.3
+        hp: 1
+        near: 1
+        combat: 22.7
+    killedBy:
+      e8f18e2b-6285-46b3-8acc-b2aae7c4dd09: 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+    assist: 2
+    Ranking: 4
+  e8f18e2b-6285-46b3-8acc-b2aae7c4dd09:
+    Character: 79
+    WildcardOffer:
+      "1": "bangboo,outlawsgrit,hedgehog"
+      "2": "gauntletstrike,poro,firebrand"
+      "3": "beacon,windupbomb,gauntletstrike"
+    Wildcard:
+      "1": "hedgehog"
+      "2": "poro"
+    Augment:
+      "1": 34
+      "2": 43
+      "3": 39
+      "4": 29
+    Damage:
+      Dealt: 5052.867546081543
+      Skill: 2714.0240631103516
+      Taken: 7006.546588897705
+      BaseAttack: 192.55988311767578
+    death: 4
+    deaths:
+      "1":
+        t: 48
+        skill: "기본공격"
+        dmg: 13
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 1.8
+        hp: 389
+        near: 1
+        combat: 24.3
+      "2":
+        t: 111
+        skill: "증강-크라켄 학살자"
+        dmg: 47
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 11.1
+        hp: 400
+        near: 1
+        combat: 20.4
+      "3":
+        t: 288
+        skill: "기본공격"
+        dmg: 13
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 4.0
+        hp: 467
+        near: 1
+        combat: 8.6
+      "4":
+        t: 327
+        skill: "와일드카드-마법 미사일"
+        dmg: 10
+        by: "e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85"
+        dist: 4.5
+        hp: 809
+        near: 2
+        combat: 17.2
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 2
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85: 1
+    Heal:
+      Taken: 2016.536916732788
+    kill: 2
+    assist: 3
+    Ranking: 9
+  "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
+    Character: 6
+    WildcardOffer:
+      "1": "transmuteprism,arcaneprinciple,heartsteel"
+      "2": "finalcitytransit,getexcited,beacon"
+      "3": "nightstalking,undying,bangboo"
+    Wildcard:
+      "1": "dancewithdeath"
+      "2": "beacon"
+      "3": "undying"
+    Augment:
+      "1": 1
+      "2": 32
+      "3": 7
+      "4": 9
+    Damage:
+      Dealt: 3682.4537506103516
+      BaseAttack: 2772.071189880371
+      Taken: 3883.7579889297485
+      Skill: 162.47248077392578
+    Heal:
+      Taken: 1985.0985838287652
+    kill: 6
+    assist: 3
+    death: 2
+    deaths:
+      "1":
+        t: 130
+        skill: "와일드카드-죽음의 춤"
+        dmg: 352
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 2.4
+        hp: 309
+        near: 1
+        combat: 0.0
+      "2":
+        t: 199
+        skill: "증강-신비의 폭발"
+        dmg: 77
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 4.5
+        hp: 1
+        near: 1
+        combat: 13.1
+    killedBy:
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+    Ranking: 5
+  "21887b5e-5490-49a7-96d4-92a8fd2c121c":
+    Character: 5
+    WildcardOffer:
+      "1": "vampirism,wickedness,beacon"
+      "2": "lead,transmuteprism,firebrand"
+      "3": "bangboo,gauntletstrike,heartsteel"
+    Wildcard:
+      "1": "wickedness"
+      "2": "goldenbough"
+      "3": "heartsteel"
+    Augment:
+      "1": 28
+      "2": 13
+      "3": 5
+      "4": 8
+    Damage:
+      Taken: 6564.992830276489
+      Dealt: 7172.167022228241
+      BaseAttack: 4162.580859184265
+      Skill: 1160.1758422851562
+    death: 8
+    deaths:
+      "1":
+        t: 18
+        skill: "기본공격"
+        dmg: 80
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.0
+        hp: 596
+        near: 1
+        combat: 1.8
+      "2":
+        t: 79
+        skill: "증강-월식"
+        dmg: 65
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.6
+        hp: 400
+        near: 1
+        combat: 0.8
+      "3":
+        t: 155
+        skill: "탈론1"
+        dmg: 108
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 3.4
+        hp: 512
+        near: 1
+        combat: 2.4
+      "4":
+        t: 190
+        skill: "파이논3"
+        dmg: 250
+        by: "e8f18e2b-6285-46b3-8acc-b2aae7c4dd09"
+        dist: 23.7
+        hp: 363
+        combat: 0.0
+      "5":
+        t: 261
+        skill: "기본공격"
+        dmg: 133
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 9.9
+        hp: 236
+        near: 1
+        combat: 5.5
+      "6":
+        t: 298
+        skill: "기본공격"
+        dmg: 80
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 4.7
+        hp: 183
+        near: 1
+        combat: 3.2
+      "7":
+        t: 340
+        skill: "탈론0"
+        dmg: 21
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 8.6
+        hp: 0
+        combat: 8.4
+      "8":
+        t: 367
+        skill: "증강-크라켄 학살자"
+        dmg: 64
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 8.5
+        hp: 1255
+        near: 1
+        combat: 3.5
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 4
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 2
+      e8f18e2b-6285-46b3-8acc-b2aae7c4dd09: 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Heal:
+      Taken: 2834.7174010276744
+    kill: 9
+    assist: 2
+    Ranking: 1
+  f7d81136-0070-4986-8bff-f515c5e21820:
+    Character: 37
+    WildcardOffer:
+      "1": "beacon,heartsteel,sharedhealing"
+      "2": "perseverance,reboot,wickedness"
+      "3": "outlawsgrit,arcaneprinciple,celestialbody"
+    Augment:
+      "1": 7
+      "2": 24
+      "3": 23
+      "4": 27
+    Damage:
+      Taken: 6004.309997558594
+      Dealt: 2242.4557342529297
+      BaseAttack: 404.3999710083008
+      Skill: 185.80801391601562
+    death: 8
+    deaths:
+      "1":
+        t: 5
+        skill: "증강-폭풍 쇄도"
+        dmg: 258
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 4.5
+        hp: 1
+        near: 1
+        combat: 2.3
+      "2":
+        t: 43
+        skill: "기본공격"
+        dmg: 35
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 5.3
+        hp: 859
+        near: 1
+        combat: 1.7
+      "3":
+        t: 82
+        skill: "증강-크라켄 학살자"
+        dmg: 56
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.7
+        hp: 546
+        near: 1
+        combat: 3.9
+      "4":
+        t: 149
+        skill: "샌즈3"
+        dmg: 301
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 45.5
+        hp: 1
+        combat: 0.3
+      "5":
+        t: 195
+        skill: "증강-크라켄 학살자"
+        dmg: 58
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.5
+        hp: 1220
+        near: 1
+        combat: 2.0
+      "6":
+        t: 235
+        skill: "기본공격"
+        dmg: 52
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 7.5
+        hp: 429
+        near: 1
+        combat: 5.7
+      "7":
+        t: 313
+        skill: "와일드카드-강철심장"
+        dmg: 151
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 3.0
+        hp: 1849
+        near: 2
+        combat: 7.8
+      "8":
+        t: 375
+        skill: "기본공격"
+        dmg: 71
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 36.3
+        hp: 400
+        combat: 0.0
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 2
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 4
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+    Wildcard:
+      "1": "beacon"
+      "2": "wickedness"
+      "3": "arcaneprinciple"
+    assist: 4
+    Heal:
+      Taken: 780.0
+    kill: 2
+    Ranking: 8
+title: "데스매치"

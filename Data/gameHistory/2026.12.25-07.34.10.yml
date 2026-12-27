@@ -1,0 +1,605 @@
+---
+Game:
+  mode: "데스매치"
+  flags:
+    상호작용: "켜기"
+    와일드카드: "켜기"
+  version: "26.3"
+  joinedPlayers: "e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85,9937b375-a6cb-497d-a3c0-1395207ce7ed,21887b5e-5490-49a7-96d4-92a8fd2c121c,61e35f0e-0e50-496a-97f9-da50d46940cd,e8f18e2b-6285-46b3-8acc-b2aae7c4dd09,f7d81136-0070-4986-8bff-f515c5e21820,68532cdd-49e8-4eda-9ea9-28b4876989a5,8ffaa638-94bd-4bd5-b352-675f4f39e80f,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+  amountOfPlayers: 9
+  totalTime: 328
+  timeZone: "UTC+09:00"
+Player:
+  e9c9f6f8-5f42-4fe4-8eaf-af341f0dea85:
+    Character: 41
+    WildcardOffer:
+      "1": "controlward,gearengine,oceansoul"
+      "2": "cruelty,titansresolve,quiver"
+      "3": "getexcited,vampirism,heartsteel"
+    Wildcard:
+      "1": "oceansoul"
+    Augment:
+      "1": 11
+      "2": 4
+      "3": 23
+      "4": 39
+    Damage:
+      Dealt: 173.33096313476562
+      Skill: 173.33096313476562
+      Taken: 3713.0
+    Heal:
+      Taken: 350.625
+    death: 4
+    deaths:
+      "1":
+        t: 186
+        skill: "기본공격"
+        dmg: 75
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.8
+        hp: 207
+        near: 2
+        combat: 13.3
+      "2":
+        t: 234
+        skill: "증강-크라켄 학살자"
+        dmg: 58
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 22.5
+        hp: 400
+        combat: 3.6
+      "3":
+        t: 266
+        skill: "기본공격"
+        dmg: 11
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 6.7
+        hp: 212
+        near: 1
+        combat: 5.9
+      "4":
+        t: 310
+        skill: "기본공격"
+        dmg: 54
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 1.8
+        hp: 900
+        near: 1
+        combat: 8.4
+    killedBy:
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 2
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+    assist: 1
+    Ranking: 9
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 70
+    WildcardOffer:
+      "1": "luckydice,gearengine,frostwraith"
+      "2": "tapdancer,archmage,quiver"
+      "3": "deepanchor,sharedhealing,finalcitytransit"
+    Wildcard:
+      "1": "luckydice"
+      "2": "tapdancer"
+      "3": "finalcitytransit"
+    Augment:
+      "1": 2
+      "2": 29
+      "3": 41
+      "4": 15
+    Damage:
+      Taken: 2728.0717124938965
+      Dealt: 3075.403841972351
+      BaseAttack: 2082.4021492004395
+      Skill: 705.5016927719116
+    Heal:
+      Taken: 750.0
+    kill: 4
+    assist: 2
+    death: 4
+    deaths:
+      "1":
+        t: 47
+        skill: "기본공격"
+        dmg: 10
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.7
+        hp: 720
+        near: 2
+        combat: 11.9
+      "2":
+        t: 179
+        skill: "탈론1"
+        dmg: 50
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 0.5
+        hp: 561
+        near: 1
+        combat: 26.1
+      "3":
+        t: 228
+        skill: "증강-크라켄 학살자"
+        dmg: 44
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 23.7
+        hp: 400
+        combat: 10.2
+      "4":
+        t: 283
+        skill: "겐지4"
+        dmg: 66
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 6.5
+        hp: 194
+        near: 1
+        combat: 13.8
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 2
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+    Ranking: 4
+  "21887b5e-5490-49a7-96d4-92a8fd2c121c":
+    Character: 5
+    WildcardOffer:
+      "1": "lightemup,selfdestruct,uncoloredcube"
+      "2": "circleofdeath,bestscope,glasscannon"
+      "3": "deepanchor,magicmissile,sharedhealing"
+    Wildcard:
+      "1": "lightemup"
+      "2": "bestscope"
+      "3": "magicmissile"
+    Augment:
+      "1": 13
+      "2": 28
+      "3": 8
+      "4": 5
+    Damage:
+      Dealt: 8997.801461219788
+      BaseAttack: 3860.880863904953
+      Skill: 2723.1913261413574
+      Taken: 3549.5615768432617
+    Heal:
+      Taken: 3047.766298103341
+    kill: 10
+    assist: 3
+    death: 3
+    deaths:
+      "1":
+        t: 85
+        skill: "기본공격"
+        dmg: 80
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 3.6
+        hp: 507
+        near: 1
+        combat: 15.9
+      "2":
+        t: 212
+        skill: "파이논2"
+        dmg: 700
+        by: "e8f18e2b-6285-46b3-8acc-b2aae7c4dd09"
+        dist: 10.6
+        hp: 232
+        near: 2
+        combat: 4.8
+      "3":
+        t: 324
+        skill: "아처2hrunting"
+        dmg: 86
+        by: "f7d81136-0070-4986-8bff-f515c5e21820"
+        dist: 94.2
+        hp: 491
+        combat: 0.0
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      e8f18e2b-6285-46b3-8acc-b2aae7c4dd09: 1
+      f7d81136-0070-4986-8bff-f515c5e21820: 1
+    Ranking: 2
+  "61e35f0e-0e50-496a-97f9-da50d46940cd":
+    Character: 30
+    WildcardOffer:
+      "1": "transmutegold,mountainsoul,oceansoul"
+      "2": "tapdancer,trailblazercan,bestscope"
+      "3": "heartsteel,nightstalking,wickedness"
+    Wildcard:
+      "1": "geovision"
+      "2": "tapdancer"
+      "3": "wickedness"
+    Augment:
+      "1": 37
+      "2": 28
+      "3": 13
+      "4": 5
+    Damage:
+      Dealt: 10234.56820011139
+      BaseAttack: 4288.3914086818695
+      Taken: 1910.7699890136719
+      Skill: 435.16683197021484
+    death: 3
+    deaths:
+      "1":
+        t: 33
+        skill: "탈론0"
+        dmg: 19
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.6
+        hp: 246
+        near: 1
+        combat: 5.1
+      "2":
+        t: 65
+        skill: "바리안1"
+        dmg: 50
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 2.0
+        hp: 414
+        near: 2
+        combat: 2.4
+      "3":
+        t: 196
+        skill: "겐지3"
+        dmg: 113
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 4.7
+        hp: 215
+        near: 2
+        combat: 1.5
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+    Heal:
+      Taken: 1220.0
+    kill: 10
+    assist: 1
+    Ranking: 1
+  e8f18e2b-6285-46b3-8acc-b2aae7c4dd09:
+    Character: 79
+    WildcardOffer:
+      "1": "doublebuff,infernalsoul,frostwraith"
+      "2": "dancewithdeath,earthawaken,ultimaterevolution"
+      "3": "redenvelope,geovision,heartsteel"
+    Wildcard:
+      "1": "doublebuff"
+      "2": "ultimaterevolution"
+      "3": "heartsteel"
+    Augment:
+      "1": 34
+      "2": 43
+      "3": 39
+      "4": 29
+    Damage:
+      Dealt: 3379.1939849853516
+      Skill: 2600.4270782470703
+      Taken: 5689.508228302002
+      BaseAttack: 563.1683349609375
+    assist: 7
+    death: 4
+    deaths:
+      "1":
+        t: 37
+        skill: "기본공격"
+        dmg: 6
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 7.0
+        hp: 500
+        near: 3
+        combat: 20.1
+      "2":
+        t: 80
+        skill: "겐지4"
+        dmg: 82
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 2.5
+        hp: 122
+        near: 1
+        combat: 9.0
+      "3":
+        t: 263
+        skill: "기본공격"
+        dmg: 7
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 1.7
+        hp: 229
+        near: 2
+        combat: 9.9
+      "4":
+        t: 323
+        skill: "기본공격"
+        dmg: 3
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 21.3
+        hp: 322
+        near: 1
+        combat: 14.2
+    killedBy:
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 3
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    Heal:
+      Taken: 1199.6480712890625
+    kill: 1
+    Ranking: 6
+  f7d81136-0070-4986-8bff-f515c5e21820:
+    Character: 37
+    WildcardOffer:
+      "1": "stats,mountainsoul,infernalsoul"
+      "2": "eureka,dancewithdeath,archmage"
+      "3": "souleater,finalcitytransit,transmuteprism"
+    Wildcard:
+      "1": "stats"
+      "2": "archmage"
+      "3": "goldenbough"
+    Damage:
+      Taken: 2761.0499725341797
+      Dealt: 862.4674682617188
+      BaseAttack: 19.4110107421875
+    death: 4
+    deaths:
+      "1":
+        t: 11
+        skill: "기본공격"
+        dmg: 56
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.2
+        hp: 638
+        near: 1
+        combat: 3.9
+      "2":
+        t: 167
+        skill: "기본공격"
+        dmg: 22
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 2.5
+        hp: 382
+        near: 1
+        combat: 2.6
+      "3":
+        t: 217
+        skill: "울트라마린4"
+        dmg: 10
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 4.3
+        hp: 699
+        near: 1
+        combat: 8.7
+      "4":
+        t: 290
+        skill: "바리안3"
+        dmg: 211
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.7
+        hp: 2340
+        near: 1
+        combat: 1.4
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+    Augment:
+      "1": 12
+      "2": 15
+      "3": 16
+      "4": 33
+    Heal:
+      Taken: 162.5
+    kill: 1
+    Ranking: 5
+  "68532cdd-49e8-4eda-9ea9-28b4876989a5":
+    Character: 23
+    WildcardOffer:
+      "1": "tormentor,outpace,primogem"
+      "2": "mysticpunch,goliath,pandorasbox"
+      "3": "lightbringer,gauntletstrike,phantomweapon"
+    Wildcard:
+      "1": "tormentor"
+      "2": "goliath"
+      "3": "gauntletstrike"
+    Augment:
+      "1": 2
+      "2": 6
+      "3": 22
+      "4": 34
+    Damage:
+      Dealt: 5034.171980857849
+      Skill: 2408.6294021606445
+      BaseAttack: 1862.9195175170898
+      Taken: 10239.999908447266
+    assist: 5
+    Heal:
+      Taken: 2175.0
+    kill: 2
+    death: 4
+    deaths:
+      "1":
+        t: 73
+        skill: "기본공격"
+        dmg: 20
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 3.4
+        hp: 109
+        near: 2
+        combat: 14.9
+      "2":
+        t: 156
+        skill: "울트라마린4"
+        dmg: 256
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 3.2
+        hp: 668
+        near: 2
+        combat: 20.9
+      "3":
+        t: 247
+        skill: "탈론1"
+        dmg: 138
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 3.0
+        hp: 866
+        near: 1
+        combat: 27.7
+      "4":
+        t: 307
+        skill: "사쿠야4"
+        dmg: 213
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 1.0
+        hp: 302
+        near: 2
+        combat: 10.0
+    killedBy:
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    Ranking: 7
+  "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
+    Character: 6
+    WildcardOffer:
+      "1": "transmutegold,gearengine,speeddemon"
+      "2": "superstar,dropkick,backtobasics"
+      "3": "windupbomb,celestialbody,lead"
+    Wildcard:
+      "1": "growthspurt"
+      "2": "superstar"
+    Augment:
+      "1": 28
+      "2": 7
+      "3": 37
+      "4": 1
+    Damage:
+      Dealt: 1815.8197479248047
+      BaseAttack: 937.4046993255615
+      Taken: 3300.750068664551
+      Skill: 187.36000061035156
+    death: 6
+    deaths:
+      "1":
+        t: 34
+        skill: "기본공격"
+        dmg: 273
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.0
+        hp: 606
+        near: 2
+        combat: 7.1
+      "2":
+        t: 68
+        skill: "기본공격"
+        dmg: 39
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 5.3
+        hp: 500
+        near: 2
+        combat: 3.3
+      "3":
+        t: 100
+        skill: "기본공격"
+        dmg: 16
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 23.6
+        hp: 400
+        combat: 5.5
+      "4":
+        t: 197
+        skill: "겐지4"
+        dmg: 375
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 2.3
+        hp: 421
+        near: 1
+        combat: 0.7
+      "5":
+        t: 237
+        skill: "기본공격"
+        dmg: 16
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 7.8
+        hp: 212
+        near: 1
+        combat: 2.0
+      "6":
+        t: 312
+        skill: "기본공격"
+        dmg: 16
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 7.1
+        hp: 359
+        near: 2
+        combat: 4.1
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 2
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 3
+    assist: 5
+    Heal:
+      Taken: 130.0
+    kill: 1
+    Ranking: 8
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 14
+    WildcardOffer:
+      "1": "mountainsoul,patchworkheart,controlward"
+      "2": "dualwield,slowcooker,infernalconduit"
+      "3": "redenvelope,sharedhealing,hedgehog"
+    Wildcard:
+      "1": "patchworkheart"
+      "2": "infernalconduit"
+      "3": "sharedhealing"
+    Augment:
+      "1": 25
+      "2": 8
+      "3": 41
+      "4": 39
+    Damage:
+      Dealt: 7776.095365524292
+      Skill: 5279.635845184326
+      BaseAttack: 1180.2971515655518
+      Taken: 7456.141557693481
+    Heal:
+      Taken: 7741.6290118694305
+    kill: 7
+    death: 4
+    deaths:
+      "1":
+        t: 54
+        skill: "겐지3"
+        dmg: 39
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 3.9
+        hp: 363
+        near: 2
+        combat: 12.8
+      "2":
+        t: 209
+        skill: "기본공격"
+        dmg: 15
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 1.1
+        hp: 500
+        near: 3
+        combat: 17.1
+      "3":
+        t: 274
+        skill: "울트라마린4"
+        dmg: 138
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 7.2
+        hp: 668
+        near: 2
+        combat: 18.7
+      "4":
+        t: 328
+        skill: "기본공격"
+        dmg: 12
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 18.9
+        hp: 296
+        combat: 5.4
+    killedBy:
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 2
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    assist: 3
+    Ranking: 3
+title: "데스매치"

@@ -1,0 +1,10 @@
+dccon:
+    List:
+    - ojcm
+
+emote:
+    manual: ojcm:18
+    kill: ojcm:17
+    death: ojcm:3
+    end: ojcm:1
+    win: ojcm:6

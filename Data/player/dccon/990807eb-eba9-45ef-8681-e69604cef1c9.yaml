@@ -1,10 +1,11 @@
 dccon:
     List:
     - weird_cat
+    - ojcm
 
 emote:
     kill: weird_cat:7
     death: weird_cat:8
     end: weird_cat:2
     win: weird_cat:1
-    manual: kyaru:1
+    manual: ojcm:9

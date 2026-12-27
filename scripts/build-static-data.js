@@ -23,6 +23,8 @@ const PERIODS = { recent60: 60, recent200: 200, all: Infinity };
 const HOME_RECENT_GAMES = 8;
 const STYLE_MIN_GAMES = 5;
 const GENERATED = ['user-statistics', 'games', 'characters', 'weapons', 'titans', 'recent-games.json'];
+// 지금은 없지만 옛 전적에 남은 와일드카드
+const REMOVED_CARDS = { lead: '끈', heartsteel: '강철심장', reboot: '재시작', magicmissile: '마법 미사일', cerberus: '케르베로스' };
 
 function writeJson(rel, data) {
     const file = path.join(outputDir, rel);
@@ -302,9 +304,15 @@ function main() {
         });
     }
 
+    // 전적에는 고른 와일드카드의 이름만 싣는다
+    const cardName = { ...REMOVED_CARDS, ...Object.fromEntries(desc.wildcards.map(w => [w.id, w.name])) };
+    const cardNames = row => row.wildcards.map(id => cardName[id] || id);
+
     for (const g of games) {
-        const rows = g.rows.slice().sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity))
-            .map(({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, quit }) => round({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, quit }));
+        const rows = g.rows.slice().sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity)).map(row => {
+            const { uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, quit } = row;
+            return round({ uuid, character, rank, kills, deaths, dealt, taken, heal, augments, core, cards: cardNames(row), quit });
+        });
         writeJson(`games/${g.id}.json`, { id: g.id, mode: g.mode, players: g.rows[0].players, duration: g.duration, rows });
     }
 
@@ -337,7 +345,7 @@ function main() {
             games: u.games.slice().reverse().map(({ game, row }) => round({
                 id: game.id, mode: game.mode, players: row.players, duration: game.duration, character: row.character, rank: row.rank,
                 kills: row.kills, deaths: row.deaths, dealt: row.dealt, taken: row.taken, heal: row.heal,
-                augments: row.augments, core: row.core, quit: row.quit,
+                augments: row.augments, core: row.core, cards: cardNames(row), quit: row.quit,
             })),
         });
     }

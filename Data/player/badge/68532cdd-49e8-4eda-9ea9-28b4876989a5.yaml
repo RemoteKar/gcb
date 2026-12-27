@@ -1,0 +1,9 @@
+badge:
+    List:
+    - chain
+    - wrath_1
+    - clutch
+    - wake
+    - wrath_2
+    - undying
+    current: wrath_2

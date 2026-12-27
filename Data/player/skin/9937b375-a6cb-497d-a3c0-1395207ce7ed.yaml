@@ -25,11 +25,7 @@ character18:
     selected: gold
 
 character31:
-    selected:
-        ==: org.bukkit.inventory.ItemStack
-        id: minecraft:air
-        schema_version: 1
-        DataVersion: 5023
+    selected: gold
 
 character54:
     selected: gold
@@ -50,3 +46,10 @@ character9:
 
 character76:
     selected: gold
+
+character67:
+    selected:
+        ==: org.bukkit.inventory.ItemStack
+        DataVersion: 5023
+        id: minecraft:air
+        schema_version: 1

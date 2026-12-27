@@ -1,0 +1,655 @@
+---
+Game:
+  mode: "데스매치"
+  flags:
+    상호작용: "켜기"
+    와일드카드: "켜기"
+  version: "26.3"
+  joinedPlayers: "f7d81136-0070-4986-8bff-f515c5e21820,a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2,8ffaa638-94bd-4bd5-b352-675f4f39e80f,9937b375-a6cb-497d-a3c0-1395207ce7ed,68532cdd-49e8-4eda-9ea9-28b4876989a5,61e35f0e-0e50-496a-97f9-da50d46940cd,21887b5e-5490-49a7-96d4-92a8fd2c121c,e8f18e2b-6285-46b3-8acc-b2aae7c4dd09,a4d53782-82e8-4777-b018-b880873f72db"
+  amountOfPlayers: 9
+  totalTime: 286
+  timeZone: "UTC+09:00"
+Player:
+  f7d81136-0070-4986-8bff-f515c5e21820:
+    Character: 26
+    WildcardOffer:
+      "1": "bombardier,closein,stats"
+      "2": "dropkick,slowcooker,backtobasics"
+      "3": "transmuteprism,tankengine,magicmissile"
+    Augment:
+      "1": 15
+      "2": 16
+      "3": 38
+      "4": 40
+    Damage:
+      Taken: 3589.0
+      Dealt: 417.5600280761719
+      Skill: 271.9600067138672
+    death: 5
+    deaths:
+      "1":
+        t: 73
+        skill: "증강-크라켄 학살자"
+        dmg: 55
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 26.9
+        hp: 575
+        near: 1
+        combat: 3.1
+      "2":
+        t: 167
+        skill: "바리안1"
+        dmg: 48
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.4
+        hp: 659
+        near: 1
+        combat: 3.7
+      "3":
+        t: 193
+        skill: "엘렌3"
+        dmg: 359
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 8.3
+        hp: 367
+        near: 2
+        combat: 3.7
+      "4":
+        t: 243
+        skill: "롤랑2"
+        dmg: 91
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 8.7
+        hp: 900
+        near: 2
+        combat: 0.8
+      "5":
+        t: 283
+        skill: "기본공격"
+        dmg: 31
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 3.8
+        hp: 380
+        near: 2
+        combat: 4.4
+    killedBy:
+      a4d53782-82e8-4777-b018-b880873f72db: 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    Wildcard:
+      "2": "backtobasics"
+      "3": "dualwield"
+    Heal:
+      Taken: 56.37060379028321
+    assist: 1
+    Ranking: 8
+  a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2:
+    Character: 14
+    WildcardOffer:
+      "1": "outpace,closein,controlward"
+      "2": "matryoshka,electrovision,ultimateawakening"
+      "3": "sharedhealing,vampirism,perseverance"
+    Augment:
+      "1": 17
+      "2": 33
+      "3": 34
+      "4": 41
+    Wildcard:
+      "1": "controlward"
+      "2": "ultimateawakening"
+      "3": "vampirism"
+    Damage:
+      Taken: 3670.6529746055603
+      Dealt: 5400.163726806641
+      Skill: 4190.800148010254
+      BaseAttack: 767.399959564209
+    Heal:
+      Taken: 1125.0
+    kill: 7
+    assist: 4
+    death: 4
+    deaths:
+      "1":
+        t: 65
+        skill: "증강-크라켄 학살자"
+        dmg: 6
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 31.3
+        hp: 575
+        combat: 3.2
+      "2":
+        t: 117
+        skill: "롤랑2"
+        dmg: 54
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 2.5
+        hp: 644
+        near: 2
+        combat: 2.4
+      "3":
+        t: 174
+        skill: "기본공격"
+        dmg: 6
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 2.7
+        hp: 137
+        near: 2
+        combat: 14.6
+      "4":
+        t: 218
+        skill: "증강-크라켄 학살자"
+        dmg: 62
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 5.7
+        hp: 74
+        near: 1
+        combat: 1.6
+    killedBy:
+      a4d53782-82e8-4777-b018-b880873f72db: 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+    Ranking: 2
+  "8ffaa638-94bd-4bd5-b352-675f4f39e80f":
+    Character: 31
+    WildcardOffer:
+      "1": "speeddemon,quickandsafe,recharge"
+      "2": "dropkick,mysticpunch,trailblazercan"
+      "3": "heartsteel,beacon,reboot"
+    Wildcard:
+      "1": "quickandsafe"
+      "2": "dropkick"
+      "3": "reboot"
+    Augment:
+      "1": 27
+      "2": 12
+      "3": 23
+      "4": 3
+    Damage:
+      Dealt: 7617.478763580322
+      Skill: 5370.119709014893
+      Taken: 5043.120178222656
+      BaseAttack: 339.0500183105469
+    Heal:
+      Taken: 3860.0
+    kill: 11
+    death: 3
+    deaths:
+      "1":
+        t: 62
+        skill: "기본공격"
+        dmg: 70
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 43.7
+        hp: 575
+        near: 1
+        combat: 2.9
+      "2":
+        t: 153
+        skill: "엘렌3"
+        dmg: 500
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.6
+        hp: 487
+        near: 2
+        combat: 4.5
+      "3":
+        t: 246
+        skill: "증강-징수의 총"
+        dmg: 48
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 8.7
+        hp: 736
+        near: 1
+        combat: 2.7
+    killedBy:
+      a4d53782-82e8-4777-b018-b880873f72db: 1
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+    assist: 3
+    Ranking: 1
+  "9937b375-a6cb-497d-a3c0-1395207ce7ed":
+    Character: 68
+    WildcardOffer:
+      "1": "tormentor,stats,outpace"
+      "2": "ultimaterevolution,paimon,titansresolve"
+      "3": "bangboo,tankengine,phantomweapon"
+    Wildcard:
+      "1": "stats"
+      "2": "ultimaterevolution"
+      "3": "tankengine"
+    Augment:
+      "1": 8
+      "2": 1
+      "3": 37
+      "4": 28
+    Damage:
+      Taken: 4087.2877044677734
+      Dealt: 3719.7226066589355
+      Skill: 2832.053726196289
+      BaseAttack: 391.47504329681396
+    Heal:
+      Taken: 1618.944521331787
+    kill: 7
+    death: 5
+    deaths:
+      "1":
+        t: 54
+        skill: "롤랑2"
+        dmg: 43
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.7
+        hp: 448
+        near: 1
+        combat: 5.4
+      "2":
+        t: 107
+        skill: "증강-징수의 총"
+        dmg: 26
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 6.8
+        hp: 193
+        near: 1
+        combat: 3.0
+      "3":
+        t: 160
+        skill: "기본공격"
+        dmg: 76
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 1.1
+        hp: 700
+        near: 1
+        combat: 6.6
+      "4":
+        t: 195
+        skill: "와일드카드-드롭킥"
+        dmg: 706
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 9.0
+        hp: 632
+        near: 1
+        combat: 2.1
+      "5":
+        t: 220
+        skill: "증강-징수의 총"
+        dmg: 23
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 7.3
+        hp: 0
+        combat: 4.3
+    killedBy:
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 2
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 3
+    assist: 1
+    Ranking: 3
+  "68532cdd-49e8-4eda-9ea9-28b4876989a5":
+    Character: 23
+    WildcardOffer:
+      "1": "heavyhitter,escapeplan,transmutegold"
+      "2": "pandorasbox,trailblazercan,cruelty"
+      "3": "hedgehog,windupbomb,redenvelope"
+    Wildcard:
+      "1": "heavyhitter"
+      "2": "cruelty"
+      "3": "redenvelope"
+    Augment:
+      "1": 2
+      "2": 6
+      "3": 34
+      "4": 17
+    Damage:
+      Taken: 6920.359846115112
+      Dealt: 3711.3141174316406
+      Skill: 1720.5239295959473
+      BaseAttack: 708.5601062774658
+    Heal:
+      Taken: 2505.0
+    kill: 6
+    death: 3
+    deaths:
+      "1":
+        t: 91
+        skill: "엘렌3"
+        dmg: 305
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 1.7
+        hp: 368
+        near: 1
+        combat: 17.1
+      "2":
+        t: 213
+        skill: "와일드카드-드롭킥"
+        dmg: 659
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 13.5
+        hp: 858
+        near: 2
+        combat: 5.7
+      "3":
+        t: 264
+        skill: "롤랑2"
+        dmg: 84
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 1.2
+        hp: 900
+        near: 1
+        combat: 1.1
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 2
+    assist: 2
+    Ranking: 4
+  "61e35f0e-0e50-496a-97f9-da50d46940cd":
+    Character: 30
+    WildcardOffer:
+      "1": "stats,frostwraith,outpace"
+      "2": "paimon,infernalconduit,circleofdeath"
+      "3": "phantomweapon,growthspurt,reboot"
+    Wildcard:
+      "1": "stats"
+      "2": "infernalconduit"
+      "3": "phantomweapon"
+    Augment:
+      "1": 28
+      "2": 37
+      "3": 13
+      "4": 5
+    Damage:
+      Dealt: 3785.9059237241745
+      BaseAttack: 1463.7289808690548
+      Skill: 619.3190689086914
+      Taken: 4326.500045776367
+    death: 7
+    deaths:
+      "1":
+        t: 15
+        skill: "엘렌2"
+        dmg: 122
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.8
+        hp: 173
+        near: 1
+        combat: 1.7
+      "2":
+        t: 87
+        skill: "엘렌2"
+        dmg: 122
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 2.0
+        hp: 500
+        near: 2
+        combat: 1.6
+      "3":
+        t: 136
+        skill: "증강-크라켄 학살자"
+        dmg: 5
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 28.1
+        hp: 403
+        combat: 0.9
+      "4":
+        t: 175
+        skill: "겐지4"
+        dmg: 284
+        by: "21887b5e-5490-49a7-96d4-92a8fd2c121c"
+        dist: 5.6
+        hp: 500
+        near: 1
+        combat: 10.2
+      "5":
+        t: 201
+        skill: "와일드카드-유리 대포"
+        dmg: 14
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 33.8
+        hp: 403
+        combat: 1.8
+      "6":
+        t: 238
+        skill: "롤랑5"
+        dmg: 248
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 3.7
+        hp: 766
+        near: 1
+        combat: 1.8
+      "7":
+        t: 286
+        skill: "와일드카드-드롭킥"
+        dmg: 591
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 15.6
+        hp: 563
+        combat: 2.9
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 2
+      a4d53782-82e8-4777-b018-b880873f72db: 2
+      "21887b5e-5490-49a7-96d4-92a8fd2c121c": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 2
+    assist: 1
+    Heal:
+      Taken: 412.5
+    kill: 3
+    Ranking: 6
+  "21887b5e-5490-49a7-96d4-92a8fd2c121c":
+    Character: 5
+    WildcardOffer:
+      "1": "speeddemon,bombardier,lightemup"
+      "2": "dropkick,finalform,quiver"
+      "3": "finalcitytransit,windupbomb,getexcited"
+    Wildcard:
+      "1": "lightemup"
+      "2": "quiver"
+      "3": "getexcited"
+    Augment:
+      "1": 28
+      "2": 13
+      "3": 37
+      "4": 5
+    Damage:
+      Dealt: 2840.76944732666
+      BaseAttack: 1372.3079833984375
+      Taken: 2037.0
+      Skill: 305.75504302978516
+    death: 4
+    deaths:
+      "1":
+        t: 39
+        skill: "탈론1"
+        dmg: 357
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 4.7
+        hp: 135
+        near: 1
+        combat: 3.4
+      "2":
+        t: 97
+        skill: "롤랑2"
+        dmg: 63
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 18.7
+        hp: 707
+        combat: 8.2
+      "3":
+        t: 149
+        skill: "증강-얼어붙은 건틀릿"
+        dmg: 60
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.1
+        hp: 1470
+        near: 2
+        combat: 4.5
+      "4":
+        t: 269
+        skill: "기본공격"
+        dmg: 16
+        by: "61e35f0e-0e50-496a-97f9-da50d46940cd"
+        dist: 7.4
+        hp: 262
+        near: 1
+        combat: 7.7
+    killedBy:
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "61e35f0e-0e50-496a-97f9-da50d46940cd": 1
+    assist: 3
+    Heal:
+      Taken: 125.0
+    kill: 1
+    Ranking: 7
+  e8f18e2b-6285-46b3-8acc-b2aae7c4dd09:
+    Character: 79
+    WildcardOffer:
+      "1": "escapeplan,transmutegold,lonewarrior"
+      "2": "orbitallaser,trailblazercan,ultimateawakening"
+      "3": "perseverance,geovision,growthspurt"
+    Wildcard:
+      "1": "escapeplan"
+      "2": "orbitallaser"
+      "3": "growthspurt"
+    Augment:
+      "1": 34
+      "2": 43
+      "3": 39
+      "4": 2
+    Damage:
+      Dealt: 2386.770050048828
+      Skill: 1831.3700256347656
+      Taken: 4318.016464233398
+      BaseAttack: 140.4000244140625
+    death: 4
+    deaths:
+      "1":
+        t: 30
+        skill: "바리안1"
+        dmg: 14
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.4
+        hp: 1460
+        near: 1
+        combat: 24.5
+      "2":
+        t: 92
+        skill: "롤랑4"
+        dmg: 68
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 5.1
+        hp: 533
+        near: 1
+        combat: 18.7
+      "3":
+        t: 167
+        skill: "기본공격"
+        dmg: 20
+        by: "a4d53782-82e8-4777-b018-b880873f72db"
+        dist: 45.1
+        hp: 403
+        combat: 2.1
+      "4":
+        t: 268
+        skill: "증강-징수의 총"
+        dmg: 39
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 2.0
+        hp: 520
+        near: 1
+        combat: 16.1
+    killedBy:
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+      a4d53782-82e8-4777-b018-b880873f72db: 1
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+    assist: 6
+    Heal:
+      Taken: 158.75689697265625
+    Ranking: 9
+  a4d53782-82e8-4777-b018-b880873f72db:
+    Character: 54
+    WildcardOffer:
+      "1": "doublebuff,speeddemon,gearengine"
+      "2": "ultimateawakening,glasscannon,goldenbough"
+      "3": "deepanchor,sharedhealing,reboot"
+    Augment:
+      "1": 37
+      "2": 15
+      "3": 28
+      "4": 17
+    Wildcard:
+      "1": "gearengine"
+      "2": "glasscannon"
+      "3": "reboot"
+    Damage:
+      Dealt: 6910.252549767494
+      BaseAttack: 1741.3282022476196
+      Taken: 2798.0
+      Skill: 875.0059661865234
+    death: 6
+    deaths:
+      "1":
+        t: 38
+        skill: "기본공격"
+        dmg: 49
+        by: "9937b375-a6cb-497d-a3c0-1395207ce7ed"
+        dist: 8.2
+        hp: 459
+        near: 1
+        combat: 1.7
+      "2":
+        t: 83
+        skill: "와일드카드-강타자"
+        dmg: 59
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.5
+        hp: 557
+        near: 1
+        combat: 7.4
+      "3":
+        t: 138
+        skill: "기본공격"
+        dmg: 70
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.7
+        hp: 1138
+        near: 1
+        combat: 1.0
+      "4":
+        t: 210
+        skill: "기본공격"
+        dmg: 106
+        by: "a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2"
+        dist: 1.0
+        hp: 126
+        near: 1
+        combat: 0.2
+      "5":
+        t: 243
+        skill: "바리안1"
+        dmg: 48
+        by: "68532cdd-49e8-4eda-9ea9-28b4876989a5"
+        dist: 1.7
+        hp: 36
+        near: 1
+        combat: 7.2
+      "6":
+        t: 279
+        skill: "롤랑2"
+        dmg: 152
+        by: "8ffaa638-94bd-4bd5-b352-675f4f39e80f"
+        dist: 2.7
+        hp: 900
+        near: 1
+        combat: 0.4
+    killedBy:
+      "9937b375-a6cb-497d-a3c0-1395207ce7ed": 1
+      "68532cdd-49e8-4eda-9ea9-28b4876989a5": 3
+      a6476ab8-e7d3-4ac8-8d65-ce03f6d5e6e2: 1
+      "8ffaa638-94bd-4bd5-b352-675f4f39e80f": 1
+    assist: 2
+    Heal:
+      Taken: 733.125
+    kill: 6
+    Ranking: 5
+title: "데스매치"

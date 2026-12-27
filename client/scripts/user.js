@@ -1,6 +1,6 @@
 // 유저 전적: 프로필 · 종합 · 플레이 성향(육각) · 선호 · 상대 · 누적 우승 · 최근 폼 · 전적/캐릭터별 · 게임 상세
 // 두 모드 이상 플레이했으면 프로필 오른쪽 모드 탭(기본 전체)으로 누적 우승 말고 전부 그 모드 판만으로 다시 그린다
-const { esc, json, portrait, charName, isOfficial, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, byMode, modeTabs, modeTag, augmentIcons, coreIcon, bindTabs, hyphen, cardHead, tile, styleView } = GCB;
+const { esc, json, portrait, charName, isOfficial, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, byMode, modeTabs, modeTag, augmentIcons, coreIcon, cardsIcon, bindTabs, hyphen, cardHead, tile, styleView } = GCB;
 const $ = id => document.getElementById(id);
 const PAGE = 15;
 const FORM_GAMES = 20;
@@ -140,7 +140,7 @@ function gameRow(g, names) {
         <span class="game-main"><b>${esc(charName(g.character, names))}</b><small data-tip="${esc(t.short)}">${modeTag(g.mode)}${esc(t.ago)}${g.duration ? ` · ${duration(g.duration)}` : ''}</small></span>
         <span class="game-kda"><b>${g.kills} / ${g.deaths}</b><small>처치 / 사망</small></span>
         <span class="game-dmg"><span><i>가한</i>${num(g.dealt)}</span><span><i>받은</i>${num(g.taken)}</span><span><i>회복</i>${num(g.heal)}</span></span>
-        <span class="game-build">${augmentIcons(g.augments)}${coreIcon(g.core)}</span>
+        <span class="game-build">${augmentIcons(g.augments)}${coreIcon(g.core)}${cardsIcon(g.cards)}</span>
         ${g.quit ? '<span class="tag tag-danger">탈주</span>' : ''}
     </button>`;
 }
@@ -199,7 +199,7 @@ async function openGame(id, me, names) {
     body.innerHTML = `
         <div class="game-modal-head"><h2>${esc(t.short)}</h2><span>${modeTag(game.mode)}${game.players}명${game.duration ? ` · ${duration(game.duration)}` : ''}</span></div>
         <div class="table-wrap"><table class="data-table game-table">
-            <thead><tr><th class="num">순위</th><th>플레이어</th><th class="num">처치/사망</th><th>가한 피해</th><th class="num">받은 피해</th><th class="num">회복</th><th>증강 · 코어</th></tr></thead>
+            <thead><tr><th class="num">순위</th><th>플레이어</th><th class="num">처치/사망</th><th>가한 피해</th><th class="num">받은 피해</th><th class="num">회복</th><th>증강 · ${game.rows.some(r => r.cards.length) ? '카드' : '코어'}</th></tr></thead>
             <tbody>${game.rows.map(r => `<tr class="tone-${tone(r.rank, game.players)}${r.uuid === me ? ' is-me' : ''}">
                 <td class="num rank-cell">${r.rank ?? '-'}</td>
                 <td><span class="entity">${isOfficial(r.character) ? `<a href="/character/${r.character}" data-tip="${esc(charName(r.character, names))}">` : `<span data-tip="${esc(charName(r.character, names))}">`}<img class="portrait" src="${portrait(r.character)}" alt="">${isOfficial(r.character) ? '</a>' : '</span>'}
@@ -208,7 +208,7 @@ async function openGame(id, me, names) {
                 <td><span class="dmg"><i style="width:${(r.dealt / maxDealt * 100).toFixed(1)}%"></i><b>${num(r.dealt)}</b></span></td>
                 <td class="num">${num(r.taken)}</td>
                 <td class="num">${num(r.heal)}</td>
-                <td class="build">${augmentIcons(r.augments)}${coreIcon(r.core)}</td>
+                <td class="build">${augmentIcons(r.augments)}${coreIcon(r.core)}${cardsIcon(r.cards)}</td>
             </tr>`).join('')}</tbody>
         </table></div>`;
 }
