@@ -1,4 +1,4 @@
-// 유저 전적: 프로필 · 종합 · 플레이 성향(육각) · 선호 · 상대 · 누적 우승 · 최근 폼 · 전적/캐릭터별 · 게임 상세
+// 유저 전적: 프로필 · 종합 · 플레이 성향(육각) · 교전 스타일 · 선호 · 상대 · 누적 우승 · 최근 폼 · 전적/캐릭터별 · 게임 상세
 // 두 모드 이상 플레이했으면 프로필 오른쪽 모드 탭(기본 전체)으로 누적 우승 말고 전부 그 모드 판만으로 다시 그린다
 const { esc, json, portrait, charName, isOfficial, avatar, nicknames, nameOf, userHref, num, gameTime, duration, tone, byMode, modeTabs, modeTag, augmentIcons, cardsIcon, bindTabs, hyphen, cardHead, tile, styleView } = GCB;
 const $ = id => document.getElementById(id);
@@ -50,6 +50,46 @@ function renderStyle(style, s) {
     $('style-card').innerHTML = style
         ? cardHead('플레이 성향', `5판 이상 플레이한 ${style.of}명 사이 백분위 (50 = 중간)`) + styleView(style, s)
         : cardHead('플레이 성향') + `<div class="empty">5판 이상 플레이하면 표시됩니다 (현재 ${s.games}판)</div>`;
+}
+
+// 교전 스타일: 처치 거리(가운데 값)와 다른 적이 낀 싸움의 비율로 "원거리 결투형" 처럼 이름을 붙인다
+const FIGHT_MIN_KILLS = 10;
+const CROWD = [['1:1', '둘만 싸움'], ['3명', '15칸 안에 다른 적 1명'], ['4명 이상', '15칸 안에 다른 적 2명 이상']];
+const FIGHT_SPLITS = [
+    ['처치 거리', 'distance', 'o', [['근거리', '5칸 이내'], ['중거리', '15칸 이내'], ['원거리', '15칸 밖']]],
+    ['처치할 때', 'killCrowd', 'o', CROWD],
+    ['죽을 때', 'deathCrowd', 'o', CROWD],
+    ['준 피해', 'damage', 'k', [['기본 공격', ''], ['스킬', ''], ['그 외', '증강·와일드카드 등']]],
+];
+
+function renderFight(f) {
+    const card = $('fight-card');
+    card.hidden = !f;
+    if (!f) return;
+    const sum = list => list.reduce((a, b) => a + b, 0);
+    const kills = sum(f.distance);
+    const head = cardHead('교전 스타일', '처치하고 죽은 순간의 거리와 주변 적 수로 나눈 유형 (2026년 11월 29일부터 기록)');
+    if (kills < FIGHT_MIN_KILLS) {
+        card.innerHTML = head + `<div class="empty">처치 ${FIGHT_MIN_KILLS}회부터 표시됩니다 (현재 ${kills}회)</div>`;
+        return;
+    }
+    const range = f.midDistance <= 5 ? '근거리' : f.midDistance <= 15 ? '중거리' : '원거리';
+    const mixed = (f.killCrowd[1] + f.killCrowd[2]) / kills;
+    const type = mixed >= 0.3 ? ' 난투형' : mixed <= 0.2 ? ' 결투형' : '형';
+    const splitBar = ([label, key, hue, parts]) => {
+        const total = sum(f[key]);
+        if (!total) return '';
+        const cells = parts.map(([name, note], i) => ({ name, n: f[key][i], cls: `${hue}${i}`, pct: Math.round(f[key][i] / total * 100), note: note && ` (${note})` }));
+        const tip = c => `data-tip="${esc(`${label} · ${c.name}${c.note} ${c.pct}%`)}"`;
+        return `<div class="split"><div class="split-head"><span>${label}</span><span class="tier-legend">${cells.map(c => `<span class="${c.cls}" ${tip(c)}>${c.name} ${c.pct}%</span>`).join('')}</span></div>
+            <div class="tier-bar">${cells.filter(c => c.n).map(c => `<i class="${c.cls}" style="flex:${c.n}" ${tip(c)}></i>`).join('')}</div></div>`;
+    };
+    card.innerHTML = head + `<div class="style-type">${range}${type}</div>${FIGHT_SPLITS.map(splitBar).join('')}
+        <div class="tiles">
+            ${tile('처치 거리', `${f.midDistance}칸`, `최장 ${Math.round(f.maxDistance)}칸`, '처치한 순간 상대와의 거리 (가운데 값)')}
+            ${tile('교전 시간', `${f.seconds}초`, '', '상대가 싸움에 들어가 쓰러질 때까지 걸린 시간 (가운데 값)')}
+            ${tile('도움', f.assists, '판당', '다른 유저가 처치하기 전 10초 안에 피해를 준 횟수')}
+        </div>`;
 }
 
 function renderPrefs(data, names) {
@@ -231,6 +271,7 @@ async function main() {
         const games = mode === 'all' ? data.games : data.games.filter(g => g.mode === mode);
         renderSummary(view.stats);
         renderStyle(view.style, view.stats);
+        renderFight(view.fight);
         renderPrefs(view, names);
         renderForm(games, names);
         renderGames(games, names, uuid);

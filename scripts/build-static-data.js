@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
 const { readGameRecords, splitByMode } = require('./read-game-records');
-const { gameRows, rankTier, totals, add, summarize, rate, isStatCharacter, isUserCharacter } = require('./game-stats');
+const { gameRows, rankTier, totals, add, summarize, summarizeFight, rate, isStatCharacter, isUserCharacter } = require('./game-stats');
 
 const root = path.resolve(__dirname, '..');
 const descriptionDir = path.join(root, 'Data', 'description');
@@ -190,8 +190,9 @@ function mainsOf(games) {
 function aggregateUsers(games) {
     const users = new Map();
     for (const game of games) {
+        const deathLog = game.rows.flatMap(r => r.deathLog);
         for (const row of game.rows) {
-            if (!users.has(row.uuid)) users.set(row.uuid, { t: totals(), games: [], characters: {}, augments: {}, nemesis: {}, prey: {}, mates: {} });
+            if (!users.has(row.uuid)) users.set(row.uuid, { t: totals(), games: [], characters: {}, augments: {}, nemesis: {}, prey: {}, mates: {}, fight: { games: 0, assists: 0, damage: [0, 0, 0], kills: [], deaths: [] } });
             const u = users.get(row.uuid);
             u.games.push({ game, row });
             for (const [killer, n] of Object.entries(row.killedBy)) {
@@ -207,6 +208,12 @@ function aggregateUsers(games) {
             add(u.t, row);
             add(bump(u.characters, row.character), row);
             for (const a of row.augments) if (a != null) add(bump(u.augments, a), row);
+            if (!deathLog.length) continue;
+            u.fight.games++;
+            u.fight.assists += row.assists;
+            row.damage.forEach((n, i) => { u.fight.damage[i] += n; });
+            u.fight.kills.push(...deathLog.filter(d => d.by === row.uuid));
+            u.fight.deaths.push(...row.deathLog);
         }
     }
     return users;
@@ -320,6 +327,7 @@ function main() {
         return {
             stats: { ...summarize(u.t), maxKills: u.t.maxKills, maxDealt: Math.round(u.t.maxDealt), maxTaken: Math.round(u.t.maxTaken), mostCharacter: characters[0]?.id ?? null },
             style: styleOf(u),
+            fight: summarizeFight(u.fight),
             characters,
             augments: pick(Object.entries(u.augments), 6, Number),
             people: { nemesis: top(u.nemesis, 3), prey: top(u.prey, 3), mates: top(u.mates, 3) },

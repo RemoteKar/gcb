@@ -420,6 +420,17 @@ a.titan-card:hover { border-color: var(--brand); }
 .radar-label { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; color: var(--muted); font-size: 12px; line-height: 1.15; white-space: nowrap; }
 .radar-label b { color: var(--text); font-size: 13px; font-variant-numeric: tabular-nums; }
 .radar + .chips { justify-content: center; margin-top: 6px; }
+/* 구간 막대 한 줄: 이름 · 범례(비율) · 막대. o = 순서가 있는 구간(어두움 → 밝음), k = 종류 */
+.split { margin-top: 12px; }
+.split-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; margin-bottom: 6px; color: var(--muted); font-size: 12px; font-weight: 700; }
+.split-head .tier-legend { margin: 0; gap: 2px 10px; color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+.split .tier-bar { gap: 2px; background: none; }
+.split + .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 16px; }
+.tier-bar .o0, .tier-legend .o0::before { background: #34599f; }
+.tier-bar .o1, .tier-legend .o1::before, .tier-bar .k1, .tier-legend .k1::before { background: var(--top); }
+.tier-bar .o2, .tier-legend .o2::before { background: #a6c5ff; }
+.tier-bar .k0, .tier-legend .k0::before { background: #d08a00; }
+.tier-bar .k2, .tier-legend .k2::before { background: #55565d; }
 
 .pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); gap: 8px; }
 .pick { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 7px 4px 5px; border: 0; border-radius: var(--radius-sm); background: var(--surface-2); transition: background .15s; }

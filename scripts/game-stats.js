@@ -16,6 +16,8 @@ function gameRows(content) {
     const rows = Game.joinedPlayers.split(',').map(s => s.trim()).filter(u => Player[u]).map(u => {
         const p = Player[u];
         const killedBy = typeof p.killedBy === 'string' ? { [p.killedBy]: 1 } : (p.killedBy || {});
+        const base = num(p.Damage?.BaseAttack);
+        const skill = num(p.Damage?.Skill);
         return {
             uuid: uuidOf(u),
             character: p.Character ?? null,
@@ -29,6 +31,12 @@ function gameRows(content) {
             rank: typeof p.Ranking === 'number' ? p.Ranking : null,
             quit: p.quit === true,
             killedBy: Object.fromEntries(Object.entries(killedBy).map(([k, n]) => [uuidOf(k), Number(n) || 0])),
+            assists: num(p.assist),
+            damage: [base, skill, Math.max(0, num(p.Damage?.Dealt) - base - skill)],
+            // 다른 유저에게 죽은 기록 (2026-11-29 부터). near = 죽은 자리 15칸 안의 적 수라 처치자가 그 안이면 뺀다
+            deathLog: Object.values(p.deaths || {}).filter(d => d.by && d.by !== u).map(d => ({
+                by: uuidOf(d.by), dist: num(d.dist), others: Math.max(0, num(d.near) - (num(d.dist) <= 15 ? 1 : 0)), seconds: num(d.combat),
+            })),
         };
     });
     const total = Number(Game.amountOfPlayers) || rows.length;
@@ -85,4 +93,23 @@ function summarize(t) {
     };
 }
 
-module.exports = { gameRows, rankTier, totals, add, summarize, rate, isStatCharacter, isUserCharacter };
+const median = list => { const s = list.slice().sort((a, b) => a - b); return s.length ? avg(s[(s.length - 1) >> 1] + s[s.length >> 1], 2) : 0; };
+const count3 = (list, slot) => list.reduce((out, x) => { out[slot(x)]++; return out; }, [0, 0, 0]);
+const crowd = d => Math.min(d.others, 2);
+
+// 교전 기록 → 처치 거리(5칸 이내 · 15칸 이내 · 그 밖), 처치·사망 때 곁에 있던 다른 적(없음 · 1명 · 2명 이상), 준 피해(기본 공격 · 스킬 · 그 외)
+function summarizeFight({ games, assists, damage, kills, deaths }) {
+    if (!kills.length) return null;
+    return {
+        distance: count3(kills, d => (d.dist <= 5 ? 0 : d.dist <= 15 ? 1 : 2)),
+        midDistance: median(kills.map(d => d.dist)),
+        maxDistance: Math.max(...kills.map(d => d.dist)),
+        seconds: median(kills.map(d => d.seconds)),
+        killCrowd: count3(kills, crowd),
+        deathCrowd: count3(deaths, crowd),
+        damage: damage.map(Math.round),
+        assists: avg(assists, games),
+    };
+}
+
+module.exports = { gameRows, rankTier, totals, add, summarize, summarizeFight, rate, isStatCharacter, isUserCharacter };
