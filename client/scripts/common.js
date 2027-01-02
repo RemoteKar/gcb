@@ -8,6 +8,7 @@
         ['/augment.html', '증강', /^\/augment/],
         ['/wildcard.html', '와일드카드', /^\/wildcard/],
         ['/patchnotes.html', '패치노트', /^\/patchnotes/],
+        ['/patch.html', '창작 패치', /^\/patch\.html/],
         ['/feedback.html', '건의/버그', /^\/feedback/, 'nav-feedback'],
     ];
     document.currentScript.insertAdjacentHTML('afterend', `

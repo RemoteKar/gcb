@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>창작 패치 - GCB.gg</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <script src="/scripts/character-config.js"></script>
+    <script src="/scripts/common.js"></script>
+    <main class="page page-narrow">
+        <div class="page-head">
+            <h1 class="page-title">창작 패치 <span id="desk-state" class="feedback-label"></span></h1>
+            <button id="write-btn" class="btn btn-primary" hidden>작성하기</button>
+        </div>
+        <p id="desk-note" class="patch-note"></p>
+        <section class="card">
+            <div class="card-head">
+                <div class="tabs tabs-sm status-tabs" role="tablist" aria-label="상태">
+                    <button class="active" data-status="open">열림 <span class="tab-count"></span></button>
+                    <button data-status="closed">닫힘 <span class="tab-count"></span></button>
+                    <button data-status="rejected">거절 <span class="tab-count"></span></button>
+                </div>
+            </div>
+            <div id="patch-list" class="feedback-list"><div class="skeleton row"></div><div class="skeleton row"></div></div>
+            <div class="feedback-admin-row">
+                <span id="desk-admin" class="feedback-admin" hidden>
+                    <button id="desk-open" class="btn btn-xs">새로 열기</button>
+                    <button id="desk-close" class="btn btn-xs">접수 끝내기</button>
+                    <button id="desk-key" class="btn btn-xs">서버 열쇠</button>
+                    <button id="desk-key-renew" class="btn btn-xs">열쇠 새로 만들기</button>
+                </span>
+                <button id="admin-btn" class="btn btn-xs btn-ghost">관리자</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="detail-popup" class="modal-overlay">
+        <div class="modal feedback-detail" role="dialog" aria-modal="true">
+            <button class="modal-close" aria-label="닫기">&times;</button>
+            <div class="feedback-detail-header">
+                <span id="detail-character" class="feedback-label feedback-label-gcbc"></span>
+                <span id="detail-status" class="feedback-label"></span>
+                <span id="detail-date"></span>
+            </div>
+            <h2 id="detail-title" class="feedback-detail-title"></h2>
+            <div id="detail-body" class="feedback-detail-body"></div>
+            <div id="detail-files" class="patch-files"></div>
+            <div id="detail-reply" class="patch-reply" hidden></div>
+            <div id="detail-admin" class="patch-admin" hidden>
+                <textarea id="reply-input" class="input" placeholder="답글 (선택)" maxlength="1000"></textarea>
+                <div class="feedback-admin">
+                    <button class="btn btn-xs" data-status="open">다시 열기</button>
+                    <button class="btn btn-xs" data-status="closed">닫음</button>
+                    <button class="btn btn-xs" data-status="rejected">거절</button>
+                </div>
+            </div>
+            <div class="feedback-detail-author">
+                <span id="detail-author"></span>
+                <button id="detail-delete" class="btn btn-xs btn-ghost">삭제</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="write-popup" class="modal-overlay">
+        <div class="modal" role="dialog" aria-modal="true">
+            <button class="modal-close" aria-label="닫기">&times;</button>
+            <h2 class="modal-title">창작 패치 작성</h2>
+            <form id="patch-form" class="feedback-form">
+                <div id="patch-author" class="patch-author"></div>
+                <div class="feedback-field">
+                    <label for="patch-character">캐릭터 번호와 이름</label>
+                    <input type="text" id="patch-character" class="input" placeholder="예: 312 홍길동" maxlength="40" required>
+                </div>
+                <div class="feedback-field">
+                    <label for="patch-title">제목</label>
+                    <input type="text" id="patch-title" class="input" placeholder="예: 2번 스킬 피해량 하향" maxlength="100" required>
+                </div>
+                <div class="feedback-field">
+                    <label for="patch-content">무엇이 바뀌었나</label>
+                    <textarea id="patch-content" class="input" placeholder="고친 버그나 바꾼 수치를 적어 주세요. 예: 2번 피해 50 → 35" maxlength="3000" required></textarea>
+                </div>
+                <div class="feedback-field">
+                    <label for="patch-files">수정된 스크립트</label>
+                    <input type="file" id="patch-files" class="input patch-file-input" accept=".sk,.yml,.yaml,.json,.txt" multiple>
+                    <p class="patch-hint">바꿀 파일을 이름 그대로 올려 주세요. 8개, 모두 합쳐 40만 자까지. 파일 없이 글로만 설명해도 됩니다.</p>
+                </div>
+                <button type="submit" class="btn btn-primary feedback-submit-btn">제출</button>
+            </form>
+            <p id="patch-status"></p>
+        </div>
+    </div>
+
+    <script src="/scripts/patch.js"></script>
+</body>
+</html>

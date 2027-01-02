@@ -44,3 +44,25 @@ model Feedback {
   status       String   @default("open")
   createdAt    DateTime @default(now())
 }
+
+// 창작 패치 탭은 한 줄(id = 1)뿐. 새로 열면 앞의 글을 모두 지운다
+model PatchDesk {
+  id       Int       @id @default(1)
+  key      String
+  openedAt DateTime?
+  closedAt DateTime?
+}
+
+model PatchRequest {
+  id        Int      @id @default(autoincrement())
+  character String
+  title     String
+  content   String
+  files     Json
+  uuid      String
+  name      String
+  status    String   @default("open")
+  reply     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
